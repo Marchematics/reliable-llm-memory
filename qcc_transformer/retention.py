@@ -992,20 +992,8 @@ def _compile_one(model, input_ids: torch.Tensor, config: RetentionConfig,
     # checkpoint and dies in `update` before selection ever runs
     cache = preallocated_cache_for(model, length, device=input_ids.device)
     mass = None
-    # The fusion only applies to the blend policy.  `policy="observation"` is the historical compiler
-    # and must keep its exact behaviour, which is what tests/test_retention_blend.py asserts; letting
-    # the default fusion leak into it changed the logits and broke that contract.
+    # Only the blend policy accumulates attention mass during prefill.
     if getattr(config, "fuse_blend", True) and config.policy == "blend_lex":
-        # Rank the keys by the observation window *and* by the attention the whole prompt paid them.
-        # The window alone is enough when the question names what it wants and useless when it does
-        # not: on gov_report it kept 0.72 of Full-KV against 0.97 for the fusion.  Using the window
-        # alone as the default is what made the released method report 0.9632 nine-task retention
-        # while the paper reported 0.9961.
-        # One implementation, not two.  `retention_blend.prefill_with_mass` is the one the
-        # benchmarks and their tests exercise; an earlier version of this branch imported a
-        # separately written copy in qcc_transformer/mass.py, which meant the spy in
-        # tests/test_longbench_prompt_accounting.py saw zero calls and the shipped path could drift
-        # from the tested one without anything failing.
         from qcc_transformer.retention_blend import prefill_with_mass
         cache, last_logits, captured, mass = prefill_with_mass(
             model, input_ids, config, cache=cache)
