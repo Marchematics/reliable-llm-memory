@@ -7,3 +7,4 @@ runs/
 figures/
 results/*
 !results/summary.json
+!results/allocator_curves.json

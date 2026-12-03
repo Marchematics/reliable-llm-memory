@@ -1,4 +1,5 @@
 """Render the ICML figure set from the existing scalar measurements."""
+import json
 import numpy as np
 from matplotlib.lines import Line2D
 import make_figures as old
@@ -11,31 +12,50 @@ old.save=lambda fig,name:SAVE(fig,NAMES.get(name,name))
 
 
 def natural():
-    fig,axs=panels(top=.73);a=axs[0]
-    for j,key in enumerate(['q7b','l8b']):
-        p=M['longbench_gate1']['gate1']['test_1c_longbench'][key]['policies']
-        for k,marker,color in [('fixed','o',BLUE),('length_ratio','^',ORANGE)]:
-            v=p[k];a[j].scatter(v['mean_mb'],100*v['test_retention'],s=25,marker=marker,color=color)
-        v=M['longbench_gate1']['composite_capped_M_tau'][key]
-        a[j].scatter(v['mean_mb'],100*v['test_retention'],s=65,marker='*',color=GREEN)
-        a[j].axhline(95,ls='--',color=GREY,lw=.8)
-        a[j].set_xlim((55,120) if key=='q7b' else (75,275));a[j].set_ylim(93,100)
-        a[j].set_xlabel('KV memory (MiB)');a[j].set_ylabel('Score retention (%)')
-        tag(a[j],'ab'[j],'Qwen-7B' if key=='q7b' else 'Llama-8B')
-    for j,key in enumerate(['lme_q7b','lme_q14b'],start=2):
-        pts=D['longmemeval'][key]
-        for i,sel in enumerate(['qcc','snapkv_native']):
-            v=[x for x in pts if x['selector']==sel]
-            a[j].plot([x['mean_mb'] for x in v],[x['mean_score'] for x in v],color=COLORS[i],marker='os^'[i])
-        full=next(x for x in pts if x['selector']=='full');a[j].axhline(full['mean_score'],ls='--',color=GREY,lw=.8)
-        a[j].set_xscale('log');a[j].set_ylim(.29,.44)
-        a[j].set_xlabel('Peak KV (MiB)');a[j].set_ylabel('Lexical answer score')
-        tag(a[j],'cd'[j-2],'Conversation: '+('7B' if j==2 else '14B'))
-    h=[Line2D([],[],color=c,marker=m,ls='none') for c,m in [(BLUE,'o'),(ORANGE,'^'),(GREEN,'*')]]
-    fig.legend(h,['Fixed','Length','Capped'],loc='upper center',bbox_to_anchor=(.27,.995),ncol=3,frameon=True,fancybox=False,borderpad=.25,columnspacing=.75,handlelength=1)
-    h=[Line2D([],[],color=COLORS[i],marker='os'[i]) for i in range(2)]
-    fig.legend(h,['BF16 selection','BF16 SnapKV'],loc='upper center',bbox_to_anchor=(.77,.995),ncol=2,frameon=True,fancybox=False,borderpad=.25,columnspacing=.6,handlelength=1)
-    SAVE(fig,'fig6_natural')
+    allocator = json.loads((ROOT / 'results/allocator_curves.json').read_text())
+    fig, axs = panels(height=2.22, top=.72, bottom=.25)
+    a = axs[0]
+    for j, key in enumerate(['q7b', 'l8b']):
+        result = allocator[key]
+        for method, marker, color in [('fixed', 'o', BLUE), ('length_ratio', '^', ORANGE)]:
+            pts = sorted(result['operating_curves'][method], key=lambda p: p['pooled']['mean_mib'])
+            a[j].plot([p['pooled']['mean_mib'] for p in pts],
+                      [100*p['pooled']['retention'] for p in pts],
+                      marker=marker, color=color, markerfacecolor='white', markeredgewidth=.8)
+            frozen = next(p['pooled'] for p in pts if p['calibration_selected'])
+            a[j].scatter(frozen['mean_mib'], 100*frozen['retention'],
+                         s=22, marker=marker, color=color, zorder=4)
+        capped = result['pooled']['policies']['capped_attention']
+        a[j].scatter(capped['mean_mib'], 100*capped['retention'],
+                     s=65, marker='*', color=GREEN, edgecolor='white', linewidth=.35, zorder=5)
+        a[j].axhline(95, ls='--', color=GREY, lw=.8)
+        a[j].set_xscale('log')
+        a[j].set_ylim(0, 110)
+        a[j].set_xlabel('Peak KV (MiB)')
+        a[j].set_ylabel('Pooled score retention (%)')
+        tag(a[j], 'ab'[j], 'Qwen-7B' if key == 'q7b' else 'Llama-8B')
+    for j, key in enumerate(['lme_q7b', 'lme_q14b'], start=2):
+        pts = D['longmemeval'][key]
+        for i, selector in enumerate(['qcc', 'snapkv_native']):
+            values = sorted([p for p in pts if p['selector'] == selector], key=lambda p: p['mean_mb'])
+            a[j].plot([p['mean_mb'] for p in values], [p['mean_score'] for p in values],
+                      color=[BLUE, GREEN][i], marker='o^'[i])
+        full = next(p for p in pts if p['selector'] == 'full')
+        a[j].axhline(full['mean_score'], ls='--', color=GREY, lw=.8)
+        a[j].set_xscale('log')
+        a[j].set_ylim(.29, .44)
+        a[j].set_xlabel('Peak KV (MiB)')
+        a[j].set_ylabel('Lexical answer score')
+        tag(a[j], 'cd'[j-2], 'Conversation: ' + ('7B' if j == 2 else '14B'))
+    h = [Line2D([], [], color=c, marker=m) for c, m in [(BLUE, 'o'), (ORANGE, '^')]]
+    h.append(Line2D([], [], color=GREEN, marker='*', ls='none'))
+    fig.legend(h, ['Fixed', 'Length', 'Capped'], loc='upper center', bbox_to_anchor=(.27, .995),
+               ncol=3, frameon=True, fancybox=False, borderpad=.25, columnspacing=.75, handlelength=1)
+    h = [Line2D([], [], color=BLUE, marker='o'), Line2D([], [], color=GREEN, marker='^'),
+         Line2D([], [], color=GREY, ls='--')]
+    fig.legend(h, ['Static selection', 'SnapKV', 'Full'], loc='upper center', bbox_to_anchor=(.77, .995),
+               ncol=3, frameon=True, fancybox=False, borderpad=.25, columnspacing=.6, handlelength=1)
+    SAVE(fig, 'fig6_natural')
 
 
 def rereading():
