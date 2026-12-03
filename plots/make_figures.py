@@ -126,4 +126,4 @@ def fig4():
     legend(fig,h,[x.get_label() for x in h],ncol=4)
     save(fig,"fig4_equalbyte")
 
-FIGURES = [fig1,fig2,fig3,fig4,fig5,fig6,fig7]
+FIGURES = [fig1,fig2,fig3,fig4]
