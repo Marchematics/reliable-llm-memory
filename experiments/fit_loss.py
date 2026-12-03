@@ -6,6 +6,12 @@ import math
 from pathlib import Path
 import numpy as np
 
+def canonical_model_name(model: str) -> str:
+    """Resolve the checkpoint-directory alias used by the recorded 1.5B run."""
+    if "989aa798" in model:
+        return "Qwen2.5-1.5B-Instruct"
+    return model
+
 def fit_finite_context_2d(arms: list[dict], ctx_len: int) -> dict:
     """Fit Delta KL(M, b) = C * (M^-aM - L^-aM) + Q * 2^(-2*ab*b) across all 5 bitwidths (16,8,4,3,2)."""
     pts = [a for a in arms if a["selector"] == "snapkv" and not (a["slots"] == ctx_len and a["bits"] == 16)]
@@ -60,7 +66,7 @@ def fit_finite_context_2d(arms: list[dict], ctx_len: int) -> dict:
 
 def fit_joint_4d_qwen(surfaces: list[dict]) -> dict | None:
     """Fit L(N, M, b, L) = L_inf + A N^-aN + C L^gL (M^-aM - L^-aM) + Q 2^(-2*ab*b) across Qwen 0.5B-7B & 4K-32K."""
-    qwen = [s for s in surfaces if s["model"].startswith("Qwen2.5-")]
+    qwen = [s for s in surfaces if canonical_model_name(s["model"]).startswith("Qwen2.5-")]
     if len(qwen) < 4:
         return None
     N_l, M_l, b_l, L_l, y_l = [], [], [], [], []

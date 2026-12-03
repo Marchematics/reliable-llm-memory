@@ -24,17 +24,17 @@ def natural():
         tag(a[j],'ab'[j],'Qwen-7B' if key=='q7b' else 'Llama-8B')
     for j,key in enumerate(['lme_q7b','lme_q14b'],start=2):
         pts=D['longmemeval'][key]
-        for i,sel in enumerate(['qcc','qcc_int8','snapkv_native']):
+        for i,sel in enumerate(['qcc','snapkv_native']):
             v=[x for x in pts if x['selector']==sel]
             a[j].plot([x['mean_mb'] for x in v],[x['mean_score'] for x in v],color=COLORS[i],marker='os^'[i])
         full=next(x for x in pts if x['selector']=='full');a[j].axhline(full['mean_score'],ls='--',color=GREY,lw=.8)
         a[j].set_xscale('log');a[j].set_ylim(.29,.44)
-        a[j].set_xlabel('KV memory (MiB)');a[j].set_ylabel('Lexical answer score')
+        a[j].set_xlabel('Peak KV (MiB)');a[j].set_ylabel('Lexical answer score')
         tag(a[j],'cd'[j-2],'Conversation: '+('7B' if j==2 else '14B'))
     h=[Line2D([],[],color=c,marker=m,ls='none') for c,m in [(BLUE,'o'),(ORANGE,'^'),(GREEN,'*')]]
     fig.legend(h,['Fixed','Length','Capped'],loc='upper center',bbox_to_anchor=(.27,.995),ncol=3,frameon=True,fancybox=False,borderpad=.25,columnspacing=.75,handlelength=1)
-    h=[Line2D([],[],color=COLORS[i],marker='os^'[i]) for i in range(3)]
-    fig.legend(h,['BF16 selection','INT8 selection','SnapKV'],loc='upper center',bbox_to_anchor=(.77,.995),ncol=3,frameon=True,fancybox=False,borderpad=.25,columnspacing=.6,handlelength=1)
+    h=[Line2D([],[],color=COLORS[i],marker='os'[i]) for i in range(2)]
+    fig.legend(h,['BF16 selection','BF16 SnapKV'],loc='upper center',bbox_to_anchor=(.77,.995),ncol=2,frameon=True,fancybox=False,borderpad=.25,columnspacing=.6,handlelength=1)
     SAVE(fig,'fig6_natural')
 
 

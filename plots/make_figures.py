@@ -104,24 +104,27 @@ def fig3():
         axs[1,j].set_ylabel("KL (nats/token)" if j==0 else "")
         axs[1,j].set_xlabel(r"Prompt slots $M_p$")
         tag(axs[0,j],"abcd"[j],title)
-        axs[1,j].text(0.05,0.06,rf"$\alpha_M={f['alpha_M']:.2f}$",transform=axs[1,j].transAxes,fontsize=7)
     h=[Line2D([],[],color=BITS[b],marker="o",label=f"{b}-bit") for b in [16,8,4,3,2]]
     legend(fig,h,[x.get_label() for x in h],ncol=5)
     save(fig,"fig3_precision")
 
 def fig4():
     fig,axs=panels(top=0.74);a=axs[0]
-    for ax,key,letter,title in zip(a,["l1b_quant_W4","l8b_quant_W4","l8b_quant_W16","q7b_quant_W16"],"abcd",["Llama-1B, W4","Llama-8B, W4","Llama-8B, W16","Qwen-7B, W16"]):
+    for ax,key,letter,title in zip(a,["l8b_quant_W4","l8b_quant_W16","q7b_quant_W4","q7b_quant_W16"],"abcd",["Llama-8B, W4","Llama-8B, W16","Qwen-7B, W4","Qwen-7B, W16"]):
         arms=M["quant"][key]["arms"]
         for i,prefix in enumerate(["qcc_bf16@","qcc_int8@","snapkv_bf16@"]):
-            pts=sorted([x for x in arms if x["protocol"]=="continuous" and x["label"].startswith(prefix)],key=lambda x:x["matched_bf16_slots"])
-            ax.plot([x["matched_bf16_slots"] for x in pts],[x["S128"] for x in pts],marker="os^"[i],color=COLORS[i])
+            pts=sorted([x for x in arms if x["protocol"]=="continuous" and x["label"].startswith(prefix)],key=lambda x:x["charged_peak_bytes"])
+            y=np.array([x["S128"] for x in pts])
+            ci=np.array([x["ci95"] for x in pts])
+            ax.errorbar([x["charged_peak_bytes"]/2**20 for x in pts],y,
+                        yerr=np.array([y-ci[:,0],ci[:,1]-y]),marker="os^"[i],
+                        color=COLORS[i],capsize=1.5,elinewidth=.55)
         full=next(x for x in arms if x["protocol"]=="continuous" and x["label"]=="full_bf16")
         ax.axhline(full["S128"],ls="--",color=GREY,lw=0.9)
-        ax.set_xscale("log",base=2);ticks(ax,"x",[256,512,1024,2048]);ax.set_xlim(210,2450);ax.set_ylim(-0.04,1.05)
-        ax.set_xlabel("BF16-equivalent slots");ax.set_ylabel(r"Survival $S_{128}$")
+        ax.set_xscale("log",base=2);ax.set_ylim(-0.04,1.05)
+        ax.set_xlabel("Encoded memory (MiB)");ax.set_ylabel(r"Task success $S_{128}$")
         tag(ax,letter,title)
-    h=[Line2D([],[],color=COLORS[i],marker="os^"[i],label=n) for i,n in enumerate(["BF16 selection","INT8 selection","BF16 SnapKV"])]
+    h=[Line2D([],[],color=COLORS[i],marker="os^"[i],label=n) for i,n in enumerate(["16-bit prompt","8-bit prompt","16-bit SnapKV"])]
     h.append(Line2D([],[],color=GREY,ls="--",label="Full BF16"))
     legend(fig,h,[x.get_label() for x in h],ncol=4)
     save(fig,"fig4_equalbyte")

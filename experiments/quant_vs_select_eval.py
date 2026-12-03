@@ -1,4 +1,4 @@
-"""Equal-byte comparison: INT8 KV quantization (per-token symmetric) vs BF16 QCC/SnapKV selection."""
+"""Compare INT8 prompt archives and BF16 selection with separately charged BF16 history."""
 from __future__ import annotations
 
 import argparse
@@ -24,8 +24,8 @@ from run import (
 def quantize_dequantize_int8(cache) -> int:
     """
     Apply per-(head, token) symmetric INT8 quantization + FP16 scale to every layer's K and V
-    in-place (keeping BF16 storage for exact SDPA execution while faithfully introducing INT8
-    quantization noise) and return exact charged INT8+FP16-scale resident bytes.
+    in-place, reconstruct the values in BF16 for attention, and return the encoded
+    archive bytes, including INT8 values, FP16 scales, and position metadata.
     """
     charged = 8  # scalar position metadata
     for layer in cache.layers:
@@ -55,7 +55,6 @@ def evaluate_session(model, tokenizer, args, seed: int):
     row = {"session": seed, "records": args.records, "length": args.length, "arms": []}
     with fixed_rope_length(model, args.length):
         full, _, tail = prefill_capture(model, tensor, cfg.observation_window, args.chunk)
-        slot_bytes_bf16 = (state_bytes(full) - 8) // args.length
         scores = observation_scores(model, tail, full, args.length, cfg)
         snap = observation_scores(model, tail, full, args.length,
                                   RetentionConfig(observation_window=32, fuse_blend=False, key_chunk=1024,
@@ -64,18 +63,20 @@ def evaluate_session(model, tokenizer, args, seed: int):
         cues = discovered_positions(tokenizer, ids, initial)
         ref = interleave([spans[k] for k in sorted(spans)])
 
-        # Equal-byte pairs: BF16 at B slots vs INT8 at floor(B * 1.88) slots (exact <= byte budget!)
-        arms_spec = [("full_bf16", "full", None, False), ("full_int8", "full", None, True)]
+        # The INT8 grid retains more prompt positions. Total encoded peaks also
+        # include unquantized history and are measured separately for every arm.
+        arms_spec = [("full_bf16", "full", None, False, None),
+                     ("full_int8", "full", None, True, None)]
         for b in args.budgets:
             b_int8 = int((b * 1.88) // 2) * 2
             b_int8 = min(2 * args.length, max(b, b_int8))
             arms_spec.extend([
-                (f"qcc_bf16@{b}", "qcc", b, False),
-                (f"qcc_int8@{b}eq({b_int8}s)", "qcc", b_int8, True),
-                (f"snapkv_bf16@{b}", "snapkv_native", b, False),
+                (f"qcc_bf16@{b}", "qcc", b, False, b),
+                (f"qcc_int8@{b_int8}s(ref{b})", "qcc", b_int8, True, b),
+                (f"snapkv_bf16@{b}", "snapkv_native", b, False, b),
             ])
 
-        for label, sel, cap, use_int8 in arms_spec:
+        for label, sel, cap, use_int8, reference_bf16_slots in arms_spec:
             if cap is None:
                 archive = transient(full)
             elif sel in ("qcc", "support"):
@@ -91,20 +92,20 @@ def evaluate_session(model, tokenizer, args, seed: int):
             for mode in ("reset", "continuous"):
                 res = trajectory(model, tokenizer, archive, args.length, cap, mode,
                                  events, initial, eos, args.max_new, False)
-                # Compute charged peak bytes under INT8 or BF16
-                peak_slots = (res["peak_postcompile_bytes"] - 8) // slot_bytes_bf16
-                if use_int8:
-                    # 1 byte per element + 2 bytes per head_dim (64/128) -> ~0.531x of BF16 per slot
-                    ratio = (arch_bytes - 8) / max(1, state_bytes(archive) - 8)
-                    charged_peak = int(peak_slots * slot_bytes_bf16 * ratio) + 8
-                else:
-                    charged_peak = res["peak_postcompile_bytes"]
+                # Only the pinned archive was quantized. Newly appended query
+                # and answer KV remains BF16 throughout the trajectory.
+                raw_peak = res["peak_postcompile_bytes"]
+                history_bytes = raw_peak - state_bytes(archive)
+                if history_bytes < 0:
+                    raise ValueError("trajectory peak is smaller than its pinned archive")
+                charged_peak = arch_bytes + history_bytes
                 row["arms"].append({
                     "label": label, "selector": sel, "quant": "int8" if use_int8 else "bf16",
-                    "slots": cap, "matched_bf16_slots": (cap if not use_int8 else next(
-                        (b for b in args.budgets if f"@{b}eq(" in label), cap)),
+                    "slots": cap, "reference_bf16_slots": reference_bf16_slots,
+                    "archive_bits": 8 if use_int8 else 16, "history_bits": 16,
                     "protocol": mode, "outcomes": res["outcomes"],
                     "archive_bytes": arch_bytes, "charged_peak_bytes": charged_peak,
+                    "peak_postcompile_bytes": raw_peak,
                 })
             del archive
         del full, scores, snap
@@ -115,17 +116,22 @@ def summarize(rows: list[dict]) -> dict:
     by = defaultdict(list)
     for r in rows:
         for a in r["arms"]:
-            by[(a["protocol"], a["label"], a["quant"], a["slots"], a["matched_bf16_slots"])].append(a)
+            reference = a.get("reference_bf16_slots", a.get("matched_bf16_slots"))
+            by[(a["protocol"], a["label"], a["quant"], a["slots"], reference)].append(a)
     table = []
-    for (proto, label, quant, cap, eq_b), arms in sorted(by.items(), key=lambda x: (x[0][0], x[0][4] or 999999, x[0][1])):
+    for (proto, label, quant, cap, reference), arms in sorted(by.items(), key=lambda x: (x[0][0], x[0][4] or 999999, x[0][1])):
         s32 = float(np.mean(["0" not in a["outcomes"][:32] for a in arms]))
         s128 = float(np.mean(["0" not in a["outcomes"][:128] for a in arms]))
         acc = float(np.mean([a["outcomes"].count("1") / len(a["outcomes"]) for a in arms]))
         peak = int(max(a["charged_peak_bytes"] for a in arms))
         table.append({
             "protocol": proto, "label": label, "quant": quant, "slots": cap,
-            "matched_bf16_slots": eq_b, "n": len(arms),
-            "S32": s32, "S128": s128, "per_event_acc": acc, "charged_peak_bytes": peak,
+            "reference_bf16_slots": reference, "n": len(arms),
+            "archive_bits": 8 if quant == "int8" else 16, "history_bits": 16,
+            "S32": s32, "S128": s128, "per_event_acc": acc,
+            "archive_bytes": max(a["archive_bytes"] for a in arms),
+            "charged_peak_bytes": peak, "encoded_peak_bytes": peak,
+            "peak_postcompile_bytes": max(a["peak_postcompile_bytes"] for a in arms),
         })
     return {"arms": table}
 
@@ -172,7 +178,7 @@ def main():
         print(f"[quant W={args.records}] session={seed} dt={time.monotonic()-t0:.1f}s", flush=True)
 
     summary = {
-        "schema": "qcc-quant-vs-select-v1",
+        "schema": "qcc-quant-vs-select-v2",
         "model": Path(args.model).name,
         "records": args.records,
         "length": args.length,

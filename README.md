@@ -1,4 +1,4 @@
-# Reliable Language Model Memory
+# Memory Requirements for Repeated Language Model Queries
 
 Code and scalar summaries for measuring how cache capacity, relevant facts, task length, and numerical precision affect language model memory.
 
@@ -26,7 +26,7 @@ python experiments/run.py --model "$MODEL" --out runs/session \
   --start 21000 --count 32 --records 4 --length 8192 --horizon 128 \
   --protocols reset continuous --input-manifest runs/input.json
 
-# Slots versus precision; encoded integer values and scales are charged.
+# Prompt slots versus precision, including the BF16 interaction history.
 python experiments/quant_vs_select_eval.py --model "$MODEL" \
   --out runs/quant --records 16 --count 32 --budgets 256 512 1024
 
@@ -51,13 +51,13 @@ python experiments/rag_vs_kv_eval.py --model "$MODEL" \
   --records 4 --count 24 --distractor similar --out runs/rereading
 ```
 
-A slot stores one position's keys and values across all layers and KV heads. The repeated-query protocol initially fills half the resident budget with prompt state. Low-bit probes reconstruct values for attention and record the encoded charge. LongMemEval uses the first answer line's normalized token F1 or gold-answer substring score.
+A slot stores one position's keys and values across all layers and KV heads. The repeated-query protocol pins prompt state in half the resident budget and rotates later query and answer history through the other half. INT8 applies to the prompt archive; new history remains BF16. The encoded peak counts archive values and scales plus BF16 history. Attention uses reconstructed BF16 tensors. LongMemEval uses the first answer line's normalized token F1 or gold-answer substring score.
 
 For short record probes, use `run.py --census --protocols reset --horizon 12` with four records. Repeat the input preparation step for that configuration. Vary `--records`, `--length`, and `--budgets` to collect the capacity grid.
 
 ## Analysis and figures
 
-`results/summary.json` contains the aggregate measurements and saved fits used by the plots.
+`results/summary.json` contains aggregate measurements and saved fits. Repeated-query memory charges account separately for the pinned prompt archive and appended BF16 history. LongMemEval's BF16 entries record peak KV during generation; its INT8 entries record encoded prompt state. The conversation plots compare BF16 entries on the same peak-memory basis.
 
 ```bash
 python plots/render_figures.py
