@@ -29,7 +29,7 @@ def natural():
             a[j].plot([x['mean_mb'] for x in v],[x['mean_score'] for x in v],color=COLORS[i],marker='os^'[i])
         full=next(x for x in pts if x['selector']=='full');a[j].axhline(full['mean_score'],ls='--',color=GREY,lw=.8)
         a[j].set_xscale('log');a[j].set_ylim(.29,.44)
-        a[j].set_xlabel('Recorded KV (MiB)');a[j].set_ylabel('Lexical answer score')
+        a[j].set_xlabel('KV memory (MiB)');a[j].set_ylabel('Lexical answer score')
         tag(a[j],'cd'[j-2],'Conversation: '+('7B' if j==2 else '14B'))
     h=[Line2D([],[],color=c,marker=m,ls='none') for c,m in [(BLUE,'o'),(ORANGE,'^'),(GREEN,'*')]]
     fig.legend(h,['Fixed','Length','Capped'],loc='upper center',bbox_to_anchor=(.27,.995),ncol=3,frameon=True,fancybox=False,borderpad=.25,columnspacing=.75,handlelength=1)
