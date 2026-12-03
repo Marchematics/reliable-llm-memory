@@ -109,24 +109,44 @@ def fig3():
     save(fig,"fig3_precision")
 
 def fig4():
-    fig,axs=panels(top=0.74);a=axs[0]
-    for ax,key,letter,title in zip(a,["l8b_quant_W4","l8b_quant_W16","q7b_quant_W4","q7b_quant_W16"],"abcd",["Llama-8B, W4","Llama-8B, W16","Qwen-7B, W4","Qwen-7B, W16"]):
-        arms=M["quant"][key]["arms"]
-        for i,prefix in enumerate(["qcc_bf16@","qcc_int8@","snapkv_bf16@"]):
-            pts=sorted([x for x in arms if x["protocol"]=="continuous" and x["label"].startswith(prefix)],key=lambda x:x["charged_peak_bytes"])
-            y=np.array([x["S128"] for x in pts])
-            ci=np.array([x["ci95"] for x in pts])
-            ax.errorbar([x["charged_peak_bytes"]/2**20 for x in pts],y,
-                        yerr=np.array([y-ci[:,0],ci[:,1]-y]),marker="os^"[i],
-                        color=COLORS[i],capsize=1.5,elinewidth=.55)
-        full=next(x for x in arms if x["protocol"]=="continuous" and x["label"]=="full_bf16")
-        ax.axhline(full["S128"],ls="--",color=GREY,lw=0.9)
-        ax.set_xscale("log",base=2);ax.set_ylim(-0.04,1.05)
-        ax.set_xlabel("Encoded memory (MiB)");ax.set_ylabel(r"Task success $S_{128}$")
-        tag(ax,letter,title)
-    h=[Line2D([],[],color=COLORS[i],marker="os^"[i],label=n) for i,n in enumerate(["16-bit prompt","8-bit prompt","16-bit SnapKV"])]
-    h.append(Line2D([],[],color=GREY,ls="--",label="Full BF16"))
-    legend(fig,h,[x.get_label() for x in h],ncol=4)
-    save(fig,"fig4_equalbyte")
+    """Plot encoded prompt state plus the recorded BF16 working history."""
+    data = M['quant']
+    fig, axs = panels(height=2.18, top=.74, bottom=.25)
+    specs = [('l8b_quant_W4', 'Llama-8B, W4'),
+             ('l8b_quant_W16', 'Llama-8B, W16'),
+             ('q7b_quant_W4', 'Qwen-7B, W4'),
+             ('q7b_quant_W16', 'Qwen-7B, W16')]
+    for ax, (key, title), letter in zip(axs[0], specs, 'abcd'):
+        arms = data[key]['arms']
+        for i, prefix in enumerate(['qcc_bf16@', 'qcc_int8@', 'snapkv_bf16@']):
+            pts = sorted([p for p in arms if p['protocol'] == 'continuous'
+                          and p['label'].startswith(prefix)],
+                         key=lambda p: p['encoded_peak_bytes'])
+            x = [p['encoded_peak_bytes'] / 2**20 for p in pts]
+            y = np.array([p['S128'] for p in pts])
+            ci = np.array([p['ci95'] for p in pts])
+            ax.errorbar(x, y, yerr=[y - ci[:, 0], ci[:, 1] - y],
+                        color=COLORS[i], marker='os^'[i], capsize=1.5,
+                        elinewidth=.55, capthick=.55, zorder=3-i)
+        full = next(p for p in arms if p['protocol'] == 'continuous'
+                    and p['label'] == 'full_bf16')
+        ax.axhline(full['S128'], ls='--', color=GREY, lw=.9)
+        ax.axhline(.9, ls=':', color='#333333', lw=.8)
+        ax.set_xscale('log', base=2)
+        if key.startswith('l8b'):
+            ticks(ax, 'x', [32, 64, 128, 256])
+            ax.set_xlim(27, 420)
+        else:
+            ticks(ax, 'x', [14, 28, 56, 112])
+            ax.set_xlim(12, 185)
+        ax.set_ylim(-.04, 1.04)
+        ax.set_xlabel('Encoded peak state (MiB)')
+        ax.set_ylabel(r'Task success $S_{128}$')
+        tag(ax, letter, title)
+    handles = [Line2D([], [], color=COLORS[i], marker='os^'[i]) for i in range(3)]
+    handles.extend([Line2D([], [], color=GREY, ls='--'),
+                    Line2D([], [], color='#333333', ls=':')])
+    legend(fig, handles, ['16-bit prompt', '8-bit prompt', 'SnapKV (16-bit)', 'Full (16-bit)', '90% target'], ncol=5)
+    save(fig, 'fig4_equalbyte')
 
 FIGURES = [fig1,fig2,fig3,fig4]
