@@ -23,6 +23,13 @@ python experiments/chinchilla_kv_v2_eval.py --model "$MODEL" \
   --data-dir "$DATA" --out runs/loss --ctx-len 8192 --docs-per-domain 6
 ```
 
+Shared-document Qasper sessions use:
+
+```sh
+python experiments/shared_document_eval.py --model "$MODEL" --data "$DATA" \
+  --task qasper --out runs/shared_qasper
+```
+
 The primary grid uses SnapKV selection and grouped KIVI-style quantization. Stored selectors also include recent positions and final-query attention. Positions count the retained prompt cache. Encoded bytes include quantization metadata; attention uses reconstructed BF16 values. Phi-3.5 measurements remain identified separately from the primary fits.
 
 `analysis/scaling.py` implements the excess-loss fit and prediction. The replay command reports both response metrics and the frozen 32B forecast errors. The `experiments/` directory also retains the session and question-answering evaluation drivers; `results/` retains their compact published summaries.
