@@ -51,3 +51,7 @@ python experiments/hw_tpot_benchmark.py --models "$MODEL" \
 ## Extended loss measurements
 
 `data/extended_surfaces.json` contains the 25 Qwen, Llama and Mistral-Nemo loss grids, including code contexts and 48K prompts. `data/extended_fits.json` contains their individual KL fits, the six-scale complete-loss fit, length-variable comparisons and retrospective scale holdouts. `analysis/extended_scaling.py` implements the original fitting functions. Each row retains its document count and context length.
+
+## Frozen 32B compression forecast
+
+`data/forecast_components.json` separates uncompressed loss, compression penalty, position loss and quantization increments. Each predicted penalty subtracts the forecast’s own Full BF16 value. `analysis/forecast.py` reports these errors from the stored predictions and contains the original smaller-model fitting procedures. The replay command also reports the component errors.
