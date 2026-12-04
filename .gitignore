@@ -1,7 +1,11 @@
 __pycache__/
 *.pyc
 .venv/
-data/
+data/*
+!data/loss_measurements.csv
+!data/measurements.json
+!data/frozen_fits.json
+!data/frozen32b.json
 models/
 runs/
 figures/

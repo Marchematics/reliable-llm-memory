@@ -1,0 +1,106 @@
+[
+  {
+    "surface": "v2_l1b_16k",
+    "checkpoint": "Llama-3.2-1B-Instruct",
+    "n_params_billions": 1.2358144,
+    "length": 16384,
+    "n_docs": 11,
+    "included_in_primary": true
+  },
+  {
+    "surface": "v2_l1b_32k",
+    "checkpoint": "Llama-3.2-1B-Instruct",
+    "n_params_billions": 1.2358144,
+    "length": 32768,
+    "n_docs": 6,
+    "included_in_primary": true
+  },
+  {
+    "surface": "v2_l1b_4k",
+    "checkpoint": "Llama-3.2-1B-Instruct",
+    "n_params_billions": 1.2358144,
+    "length": 4096,
+    "n_docs": 16,
+    "included_in_primary": true
+  },
+  {
+    "surface": "v2_l1b_8k",
+    "checkpoint": "Llama-3.2-1B-Instruct",
+    "n_params_billions": 1.2358144,
+    "length": 8192,
+    "n_docs": 24,
+    "included_in_primary": true
+  },
+  {
+    "surface": "v2_l8b_8k",
+    "checkpoint": "Meta-Llama-3.1-8B-Instruct",
+    "n_params_billions": 8.030261248,
+    "length": 8192,
+    "n_docs": 24,
+    "included_in_primary": true
+  },
+  {
+    "surface": "v2_phi35_8k",
+    "checkpoint": "Phi-3.5-mini-instruct",
+    "n_params_billions": 3.821079552,
+    "length": 8192,
+    "n_docs": 24,
+    "included_in_primary": false
+  },
+  {
+    "surface": "v2_q05b_8k",
+    "checkpoint": "Qwen2.5-0.5B-Instruct",
+    "n_params_billions": 0.494032768,
+    "length": 8192,
+    "n_docs": 24,
+    "included_in_primary": true
+  },
+  {
+    "surface": "v2_q15b_8k",
+    "checkpoint": "Qwen2.5-1.5B-Instruct",
+    "n_params_billions": 1.543714304,
+    "length": 8192,
+    "n_docs": 24,
+    "included_in_primary": true
+  },
+  {
+    "surface": "v2_q3b_16k",
+    "checkpoint": "Qwen2.5-3B-Instruct",
+    "n_params_billions": 3.085938688,
+    "length": 16384,
+    "n_docs": 15,
+    "included_in_primary": true
+  },
+  {
+    "surface": "v2_q3b_32k",
+    "checkpoint": "Qwen2.5-3B-Instruct",
+    "n_params_billions": 3.085938688,
+    "length": 32768,
+    "n_docs": 6,
+    "included_in_primary": true
+  },
+  {
+    "surface": "v2_q3b_4k",
+    "checkpoint": "Qwen2.5-3B-Instruct",
+    "n_params_billions": 3.085938688,
+    "length": 4096,
+    "n_docs": 16,
+    "included_in_primary": true
+  },
+  {
+    "surface": "v2_q3b_8k",
+    "checkpoint": "Qwen2.5-3B-Instruct",
+    "n_params_billions": 3.085938688,
+    "length": 8192,
+    "n_docs": 24,
+    "included_in_primary": true
+  },
+  {
+    "surface": "v2_q7b_8k",
+    "checkpoint": "Qwen2.5-7B-Instruct",
+    "n_params_billions": 7.615616512,
+    "length": 8192,
+    "n_docs": 24,
+    "included_in_primary": true
+  }
+]

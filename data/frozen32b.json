@@ -1,0 +1,494 @@
+{
+  "schema": "frozen32b-evidence-v1",
+  "n_train": 250,
+  "n_test": 50,
+  "n_docs": 16,
+  "prompt_tokens": 8192,
+  "targets": 255,
+  "full_nll": 1.6948809027671814,
+  "train_models": [
+    "v2_q05b_8k",
+    "v2_q15b_8k",
+    "v2_q3b_8k",
+    "v2_q7b_8k",
+    "v2_q14b_8k"
+  ],
+  "points": [
+    {
+      "slots": 64,
+      "bits": 16,
+      "observed": 1.9689984172582626,
+      "uncoupled": 1.9528,
+      "width_aware": 1.9192
+    },
+    {
+      "slots": 64,
+      "bits": 8,
+      "observed": 1.9680720046162605,
+      "uncoupled": 1.9528,
+      "width_aware": 1.9192
+    },
+    {
+      "slots": 64,
+      "bits": 4,
+      "observed": 1.9684637114405632,
+      "uncoupled": 1.9555,
+      "width_aware": 1.9201
+    },
+    {
+      "slots": 64,
+      "bits": 3,
+      "observed": 1.9753378294408321,
+      "uncoupled": 1.9724,
+      "width_aware": 1.9259
+    },
+    {
+      "slots": 64,
+      "bits": 2,
+      "observed": 2.038713686168194,
+      "uncoupled": 2.0991,
+      "width_aware": 1.9691
+    },
+    {
+      "slots": 128,
+      "bits": 16,
+      "observed": 1.9089767038822174,
+      "uncoupled": 1.885,
+      "width_aware": 1.8702
+    },
+    {
+      "slots": 128,
+      "bits": 8,
+      "observed": 1.9088417738676071,
+      "uncoupled": 1.885,
+      "width_aware": 1.8702
+    },
+    {
+      "slots": 128,
+      "bits": 4,
+      "observed": 1.9117322079837322,
+      "uncoupled": 1.8877,
+      "width_aware": 1.8711
+    },
+    {
+      "slots": 128,
+      "bits": 3,
+      "observed": 1.914830781519413,
+      "uncoupled": 1.9046,
+      "width_aware": 1.8768
+    },
+    {
+      "slots": 128,
+      "bits": 2,
+      "observed": 1.9785996079444885,
+      "uncoupled": 2.0313,
+      "width_aware": 1.9201
+    },
+    {
+      "slots": 256,
+      "bits": 16,
+      "observed": 1.8573214076459408,
+      "uncoupled": 1.825,
+      "width_aware": 1.826
+    },
+    {
+      "slots": 256,
+      "bits": 8,
+      "observed": 1.8570879064500332,
+      "uncoupled": 1.825,
+      "width_aware": 1.826
+    },
+    {
+      "slots": 256,
+      "bits": 4,
+      "observed": 1.858442310243845,
+      "uncoupled": 1.8276,
+      "width_aware": 1.8269
+    },
+    {
+      "slots": 256,
+      "bits": 3,
+      "observed": 1.8647195994853973,
+      "uncoupled": 1.8446,
+      "width_aware": 1.8327
+    },
+    {
+      "slots": 256,
+      "bits": 2,
+      "observed": 1.9279667437076569,
+      "uncoupled": 1.9712,
+      "width_aware": 1.8759
+    },
+    {
+      "slots": 384,
+      "bits": 16,
+      "observed": 1.8309593126177788,
+      "uncoupled": 1.7931,
+      "width_aware": 1.8022
+    },
+    {
+      "slots": 384,
+      "bits": 8,
+      "observed": 1.8321903757750988,
+      "uncoupled": 1.7931,
+      "width_aware": 1.8022
+    },
+    {
+      "slots": 384,
+      "bits": 4,
+      "observed": 1.8345317617058754,
+      "uncoupled": 1.7957,
+      "width_aware": 1.8031
+    },
+    {
+      "slots": 384,
+      "bits": 3,
+      "observed": 1.8374756835401058,
+      "uncoupled": 1.8127,
+      "width_aware": 1.8089
+    },
+    {
+      "slots": 384,
+      "bits": 2,
+      "observed": 1.895375333726406,
+      "uncoupled": 1.9393,
+      "width_aware": 1.8521
+    },
+    {
+      "slots": 512,
+      "bits": 16,
+      "observed": 1.8071266412734985,
+      "uncoupled": 1.7718,
+      "width_aware": 1.7861
+    },
+    {
+      "slots": 512,
+      "bits": 8,
+      "observed": 1.8073457144200802,
+      "uncoupled": 1.7718,
+      "width_aware": 1.7861
+    },
+    {
+      "slots": 512,
+      "bits": 4,
+      "observed": 1.8071367554366589,
+      "uncoupled": 1.7744,
+      "width_aware": 1.787
+    },
+    {
+      "slots": 512,
+      "bits": 3,
+      "observed": 1.814364816993475,
+      "uncoupled": 1.7914,
+      "width_aware": 1.7928
+    },
+    {
+      "slots": 512,
+      "bits": 2,
+      "observed": 1.8677713051438332,
+      "uncoupled": 1.918,
+      "width_aware": 1.8361
+    },
+    {
+      "slots": 768,
+      "bits": 16,
+      "observed": 1.7783739902079105,
+      "uncoupled": 1.7435,
+      "width_aware": 1.7647
+    },
+    {
+      "slots": 768,
+      "bits": 8,
+      "observed": 1.778434555977583,
+      "uncoupled": 1.7435,
+      "width_aware": 1.7647
+    },
+    {
+      "slots": 768,
+      "bits": 4,
+      "observed": 1.7793815806508064,
+      "uncoupled": 1.7462,
+      "width_aware": 1.7656
+    },
+    {
+      "slots": 768,
+      "bits": 3,
+      "observed": 1.78413749858737,
+      "uncoupled": 1.7631,
+      "width_aware": 1.7714
+    },
+    {
+      "slots": 768,
+      "bits": 2,
+      "observed": 1.837429717183113,
+      "uncoupled": 1.8898,
+      "width_aware": 1.8146
+    },
+    {
+      "slots": 1024,
+      "bits": 16,
+      "observed": 1.7631485499441624,
+      "uncoupled": 1.7247,
+      "width_aware": 1.7502
+    },
+    {
+      "slots": 1024,
+      "bits": 8,
+      "observed": 1.7628331519663334,
+      "uncoupled": 1.7247,
+      "width_aware": 1.7502
+    },
+    {
+      "slots": 1024,
+      "bits": 4,
+      "observed": 1.7642489708960056,
+      "uncoupled": 1.7273,
+      "width_aware": 1.7511
+    },
+    {
+      "slots": 1024,
+      "bits": 3,
+      "observed": 1.7649097852408886,
+      "uncoupled": 1.7443,
+      "width_aware": 1.7569
+    },
+    {
+      "slots": 1024,
+      "bits": 2,
+      "observed": 1.8141763880848885,
+      "uncoupled": 1.8709,
+      "width_aware": 1.8002
+    },
+    {
+      "slots": 2048,
+      "bits": 16,
+      "observed": 1.725060574710369,
+      "uncoupled": 1.683,
+      "width_aware": 1.7179
+    },
+    {
+      "slots": 2048,
+      "bits": 8,
+      "observed": 1.725738912820816,
+      "uncoupled": 1.683,
+      "width_aware": 1.7179
+    },
+    {
+      "slots": 2048,
+      "bits": 4,
+      "observed": 1.7272663563489914,
+      "uncoupled": 1.6856,
+      "width_aware": 1.7188
+    },
+    {
+      "slots": 2048,
+      "bits": 3,
+      "observed": 1.730576828122139,
+      "uncoupled": 1.7025,
+      "width_aware": 1.7246
+    },
+    {
+      "slots": 2048,
+      "bits": 2,
+      "observed": 1.780088059604168,
+      "uncoupled": 1.8292,
+      "width_aware": 1.7678
+    },
+    {
+      "slots": 4096,
+      "bits": 16,
+      "observed": 1.702941209077835,
+      "uncoupled": 1.646,
+      "width_aware": 1.6887
+    },
+    {
+      "slots": 4096,
+      "bits": 8,
+      "observed": 1.7028017193078995,
+      "uncoupled": 1.646,
+      "width_aware": 1.6887
+    },
+    {
+      "slots": 4096,
+      "bits": 4,
+      "observed": 1.7054101265966892,
+      "uncoupled": 1.6486,
+      "width_aware": 1.6896
+    },
+    {
+      "slots": 4096,
+      "bits": 3,
+      "observed": 1.70708541944623,
+      "uncoupled": 1.6656,
+      "width_aware": 1.6954
+    },
+    {
+      "slots": 4096,
+      "bits": 2,
+      "observed": 1.7572335749864578,
+      "uncoupled": 1.7922,
+      "width_aware": 1.7387
+    },
+    {
+      "slots": 8192,
+      "bits": 16,
+      "observed": 1.6948809027671814,
+      "uncoupled": 1.6132,
+      "width_aware": 1.6625
+    },
+    {
+      "slots": 8192,
+      "bits": 8,
+      "observed": 1.6951615326106548,
+      "uncoupled": 1.6132,
+      "width_aware": 1.6625
+    },
+    {
+      "slots": 8192,
+      "bits": 4,
+      "observed": 1.6969780065119267,
+      "uncoupled": 1.6159,
+      "width_aware": 1.6634
+    },
+    {
+      "slots": 8192,
+      "bits": 3,
+      "observed": 1.7025361992418766,
+      "uncoupled": 1.6328,
+      "width_aware": 1.6691
+    },
+    {
+      "slots": 8192,
+      "bits": 2,
+      "observed": 1.746695227921009,
+      "uncoupled": 1.7595,
+      "width_aware": 1.7124
+    }
+  ],
+  "metrics": {
+    "uncoupled": {
+      "n": 50,
+      "mre_pct": 2.128022274140526,
+      "mae": 0.038152238843202596,
+      "rmse": 0.042116996057194926,
+      "r2": 0.7791581064557476
+    },
+    "width_aware": {
+      "n": 50,
+      "mre_pct": 1.4648901121589484,
+      "mae": 0.02712622462201118,
+      "rmse": 0.03095537905900619,
+      "r2": 0.8807004133457252
+    }
+  },
+  "per_bit": {
+    "2": {
+      "uncoupled": {
+        "n": 10,
+        "mre_pct": 2.433340771973223,
+        "mae": 0.0456450355529785,
+        "rmse": 0.04743844558111191,
+        "r2": 0.7325267526331355
+      },
+      "width_aware": {
+        "n": 10,
+        "mre_pct": 1.8772012316900295,
+        "mae": 0.035704964447021495,
+        "rmse": 0.04030164908521192,
+        "r2": 0.8069520986047739
+      }
+    },
+    "3": {
+      "uncoupled": {
+        "n": 10,
+        "mre_pct": 1.487155441375664,
+        "mae": 0.02619744416177274,
+        "rmse": 0.03146289991945923,
+        "r2": 0.8648444665811187
+      },
+      "width_aware": {
+        "n": 10,
+        "mre_pct": 1.3111278840690213,
+        "mae": 0.024147444161772745,
+        "rmse": 0.02777401041872876,
+        "r2": 0.8946793522673998
+      }
+    },
+    "4": {
+      "uncoupled": {
+        "n": 10,
+        "mre_pct": 2.1983807047085366,
+        "mae": 0.038909178781509415,
+        "rmse": 0.04275490197603955,
+        "r2": 0.7453709692874808
+      },
+      "width_aware": {
+        "n": 10,
+        "mre_pct": 1.402294200708772,
+        "mae": 0.025689178781509402,
+        "rmse": 0.028618763117776745,
+        "r2": 0.8859125675037723
+      }
+    },
+    "8": {
+      "uncoupled": {
+        "n": 10,
+        "mre_pct": 2.262801801891626,
+        "mae": 0.04004076478123666,
+        "rmse": 0.04366710046698329,
+        "r2": 0.7355149981638389
+      },
+      "width_aware": {
+        "n": 10,
+        "mre_pct": 1.36920491552185,
+        "mae": 0.02508076478123662,
+        "rmse": 0.028061072291126272,
+        "r2": 0.8907803289935396
+      }
+    },
+    "16": {
+      "uncoupled": {
+        "n": 10,
+        "mre_pct": 2.258432650753581,
+        "mae": 0.039968770938515676,
+        "rmse": 0.04352113610351271,
+        "r2": 0.7387487280617074
+      },
+      "width_aware": {
+        "n": 10,
+        "mre_pct": 1.3646223288050687,
+        "mae": 0.025008770938515633,
+        "rmse": 0.028090950663645132,
+        "r2": 0.8911594219459696
+      }
+    }
+  },
+  "relative_mre_reduction": 0.3116189948008914,
+  "parameters": {
+    "model_a_additive_3d": {
+      "A": 2.1011253935752747,
+      "C": 1.2288771493862891,
+      "L_inf": 0.2548194368993128,
+      "Q": 8.147858954584503,
+      "alpha_M": 0.17500000000000002,
+      "alpha_N": 0.125,
+      "alpha_b": 1.4500000000000002,
+      "r2_train": 0.9827083764017451,
+      "rmse_train": 0.039995912349338386
+    },
+    "model_b_kv_width_coupled": {
+      "A": 2.239083178621589,
+      "C": 2.1287725223993488,
+      "L_inf": 0.08289920675613978,
+      "Q": 11.23335562962701,
+      "alpha_M": 0.15000000000000002,
+      "alpha_N": 0.1,
+      "alpha_b": 1.45,
+      "gamma_Nb": 0.39999999999999997,
+      "gamma_kv": 0.15000000000000002,
+      "r2_train": 0.9923035698970535,
+      "rmse_train": 0.026683474927280283
+    }
+  },
+  "interpretation": "Frozen full-NLL predictions trained on 0.5B\u201314B; 32B has 16 documents and 50 measured configurations. The primary paper law predicts paired excess loss."
+}
