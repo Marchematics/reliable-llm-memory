@@ -48,6 +48,9 @@ def summarize(evidence, reference=None):
             "scores": scores, "penalty_points": penalty,
             "penalty_by_bit": {str(b): {m: metrics([r for r in penalty if r["bits"] == b], m)
                                         for m in models} for b in (2, 3, 4, 8, 16)},
+            "quantization_by_bit": {str(b): {m: metrics([r for r in quantization if r["bits"] == b], m)
+                                             for m in models} for b in (2, 3, 4, 8)},
+            "quantization_rmse_reduction_vs_copy": 1 - scores["quantization"]["width_aware"]["rmse"] / scores["quantization"]["copy14b"]["rmse"] if reference is not None else None,
             "penalty_rmse_reduction": 1 - scores["compression_penalty"]["width_aware"]["rmse"]
             / scores["compression_penalty"]["uncoupled"]["rmse"],
             "method": "Subtract each forecast's own Full BF16 prediction; observed contrasts use measured Full. Original four-decimal predictions remain fixed.",
