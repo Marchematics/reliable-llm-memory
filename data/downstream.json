@@ -1,0 +1,927 @@
+{
+  "longmemeval": {
+    "q7b": {
+      "schema": "qcc-longmemeval-v1",
+      "model": "Qwen2.5-7B-Instruct",
+      "n": 32,
+      "arms": [
+        {
+          "selector": "full",
+          "slots": null,
+          "n": 32,
+          "mean_score": 0.4053122335890878,
+          "retention_vs_full": 1.0,
+          "mean_mb": 1792.8972244262695
+        },
+        {
+          "selector": "qcc",
+          "slots": 512,
+          "n": 32,
+          "mean_score": 0.35543478260869565,
+          "retention_vs_full": 0.8769406722843734,
+          "mean_mb": 42.89380645751953
+        },
+        {
+          "selector": "qcc",
+          "slots": 1024,
+          "n": 32,
+          "mean_score": 0.3491847826086956,
+          "retention_vs_full": 0.8615204616861007,
+          "mean_mb": 84.57593536376953
+        },
+        {
+          "selector": "qcc",
+          "slots": 2048,
+          "n": 32,
+          "mean_score": 0.38,
+          "retention_vs_full": 0.9375488043749753,
+          "mean_mb": 140.58960723876953
+        },
+        {
+          "selector": "qcc",
+          "slots": 4096,
+          "n": 32,
+          "mean_score": 0.4052541208791209,
+          "retention_vs_full": 0.9998566223638198,
+          "mean_mb": 252.59815216064453
+        },
+        {
+          "selector": "qcc_int8",
+          "slots": 512,
+          "n": 32,
+          "mean_score": 0.3181818181818181,
+          "retention_vs_full": 0.7850289031847878,
+          "mean_mb": 39.98503494262695
+        },
+        {
+          "selector": "qcc_int8",
+          "slots": 1024,
+          "n": 32,
+          "mean_score": 0.3489109848484848,
+          "retention_vs_full": 0.860844938626295,
+          "mean_mb": 67.50782775878906
+        },
+        {
+          "selector": "qcc_int8",
+          "slots": 2048,
+          "n": 32,
+          "mean_score": 0.339453125,
+          "retention_vs_full": 0.8375101881186818,
+          "mean_mb": 120.99476623535156
+        },
+        {
+          "selector": "qcc_int8",
+          "slots": 4096,
+          "n": 32,
+          "mean_score": 0.32125000000000004,
+          "retention_vs_full": 0.7925988247512128,
+          "mean_mb": 227.91310119628906
+        },
+        {
+          "selector": "snapkv_native",
+          "slots": 512,
+          "n": 32,
+          "mean_score": 0.3794642857142857,
+          "retention_vs_full": 0.9362270720379805,
+          "mean_mb": 28.84766387939453
+        },
+        {
+          "selector": "snapkv_native",
+          "slots": 1024,
+          "n": 32,
+          "mean_score": 0.3556818181818182,
+          "retention_vs_full": 0.8775501667744238,
+          "mean_mb": 56.76221466064453
+        },
+        {
+          "selector": "snapkv_native",
+          "slots": 2048,
+          "n": 32,
+          "mean_score": 0.3908653846153846,
+          "retention_vs_full": 0.9643562474150493,
+          "mean_mb": 112.79468536376953
+        },
+        {
+          "selector": "snapkv_native",
+          "slots": 4096,
+          "n": 32,
+          "mean_score": 0.4221153846153846,
+          "retention_vs_full": 1.0414573004064125,
+          "mean_mb": 224.75537872314453
+        }
+      ]
+    },
+    "q14b": {
+      "schema": "qcc-longmemeval-v1",
+      "model": "Qwen2.5-14B-Instruct",
+      "n": 32,
+      "arms": [
+        {
+          "selector": "full",
+          "slots": null,
+          "n": 32,
+          "mean_score": 0.35111289173789173,
+          "retention_vs_full": 1.0,
+          "mean_mb": 6148.4648513793945
+        },
+        {
+          "selector": "qcc",
+          "slots": 512,
+          "n": 32,
+          "mean_score": 0.33754038720016544,
+          "retention_vs_full": 0.9613443286842961,
+          "mean_mb": 149.12696075439453
+        },
+        {
+          "selector": "qcc",
+          "slots": 1024,
+          "n": 32,
+          "mean_score": 0.33680049900891684,
+          "retention_vs_full": 0.9592370628770327,
+          "mean_mb": 291.60938262939453
+        },
+        {
+          "selector": "qcc",
+          "slots": 2048,
+          "n": 32,
+          "mean_score": 0.34353598014888337,
+          "retention_vs_full": 0.9784202979517352,
+          "mean_mb": 483.55664825439453
+        },
+        {
+          "selector": "qcc",
+          "slots": 4096,
+          "n": 32,
+          "mean_score": 0.3657711161387632,
+          "retention_vs_full": 1.041747895750333,
+          "mean_mb": 867.6211013793945
+        },
+        {
+          "selector": "qcc_int8",
+          "slots": 512,
+          "n": 32,
+          "mean_score": 0.3365335644747409,
+          "retention_vs_full": 0.9584768101479043,
+          "mean_mb": 137.0915298461914
+        },
+        {
+          "selector": "qcc_int8",
+          "slots": 1024,
+          "n": 32,
+          "mean_score": 0.3296291208791209,
+          "retention_vs_full": 0.938812355329839,
+          "mean_mb": 231.45539093017578
+        },
+        {
+          "selector": "qcc_int8",
+          "slots": 2048,
+          "n": 32,
+          "mean_score": 0.3499493927125506,
+          "retention_vs_full": 0.9966862537584928,
+          "mean_mb": 414.8391799926758
+        },
+        {
+          "selector": "qcc_int8",
+          "slots": 4096,
+          "n": 32,
+          "mean_score": 0.37477360602360604,
+          "retention_vs_full": 1.0673877685567217,
+          "mean_mb": 781.4163284301758
+        },
+        {
+          "selector": "snapkv_native",
+          "slots": 512,
+          "n": 32,
+          "mean_score": 0.3443593492277703,
+          "retention_vs_full": 0.9807653245749717,
+          "mean_mb": 100.79883575439453
+        },
+        {
+          "selector": "snapkv_native",
+          "slots": 1024,
+          "n": 32,
+          "mean_score": 0.35342770655270656,
+          "retention_vs_full": 1.0065927935694907,
+          "mean_mb": 196.29492950439453
+        },
+        {
+          "selector": "snapkv_native",
+          "slots": 2048,
+          "n": 32,
+          "mean_score": 0.35208755060728747,
+          "retention_vs_full": 1.002775913081891,
+          "mean_mb": 388.01953887939453
+        },
+        {
+          "selector": "snapkv_native",
+          "slots": 4096,
+          "n": 32,
+          "mean_score": 0.3508814102564103,
+          "retention_vs_full": 0.999340720643051,
+          "mean_mb": 772.1601638793945
+        }
+      ]
+    }
+  },
+  "recurrent_retrieval": {
+    "4": {
+      "summary": {
+        "S1": 0.0,
+        "S32": 0.0,
+        "S_end": 0.0,
+        "horizon": 128,
+        "length": 8192,
+        "mean_init_mb": 4.000007629394531,
+        "mean_peak_mb": 4.000007629394531,
+        "model": "Falcon-Mamba-7B-Instruct",
+        "n": 16,
+        "per_event_acc": 0.0,
+        "records": 4,
+        "schema": "qcc-recurrent-v1"
+      },
+      "correct_events": 0,
+      "events": 2048,
+      "successful_sessions": 0
+    },
+    "16": {
+      "summary": {
+        "S1": 0.0,
+        "S32": 0.0,
+        "S_end": 0.0,
+        "horizon": 128,
+        "length": 8192,
+        "mean_init_mb": 4.000007629394531,
+        "mean_peak_mb": 4.000007629394531,
+        "model": "Falcon-Mamba-7B-Instruct",
+        "n": 16,
+        "per_event_acc": 0.0,
+        "records": 16,
+        "schema": "qcc-recurrent-v1"
+      },
+      "correct_events": 0,
+      "events": 2048,
+      "successful_sessions": 0
+    }
+  },
+  "recurrent_language": {
+    "ctx_len": 8192,
+    "mean_bpb": 0.7771233580410701,
+    "mean_nll": 2.3298053542772927,
+    "mean_state_mb": 4.000007629394531,
+    "model": "Falcon-Mamba-7B-Instruct",
+    "n_docs": 24,
+    "n_params": 7272665088,
+    "schema": "qcc-recurrent-bpb-v1"
+  },
+  "hardware": {
+    "schema": "qcc-hw-tpot-v1",
+    "results": [
+      {
+        "model": "Qwen2.5-7B-Instruct",
+        "n_params": 7615616512,
+        "grid": [
+          {
+            "slots": 512,
+            "batch_size": 1,
+            "status": "ok",
+            "tpot_ms": 17.139,
+            "throughput_tok_s": 58.35,
+            "peak_vram_mb": 14631.4
+          },
+          {
+            "slots": 512,
+            "batch_size": 4,
+            "status": "ok",
+            "tpot_ms": 17.909,
+            "throughput_tok_s": 223.35,
+            "peak_vram_mb": 14732.0
+          },
+          {
+            "slots": 512,
+            "batch_size": 8,
+            "status": "ok",
+            "tpot_ms": 17.619,
+            "throughput_tok_s": 454.07,
+            "peak_vram_mb": 14847.0
+          },
+          {
+            "slots": 512,
+            "batch_size": 16,
+            "status": "ok",
+            "tpot_ms": 17.716,
+            "throughput_tok_s": 903.16,
+            "peak_vram_mb": 15093.0
+          },
+          {
+            "slots": 512,
+            "batch_size": 32,
+            "status": "ok",
+            "tpot_ms": 18.81,
+            "throughput_tok_s": 1701.19,
+            "peak_vram_mb": 15637.0
+          },
+          {
+            "slots": 512,
+            "batch_size": 64,
+            "status": "ok",
+            "tpot_ms": 21.083,
+            "throughput_tok_s": 3035.66,
+            "peak_vram_mb": 16570.0
+          },
+          {
+            "slots": 1024,
+            "batch_size": 1,
+            "status": "ok",
+            "tpot_ms": 17.126,
+            "throughput_tok_s": 58.39,
+            "peak_vram_mb": 14686.5
+          },
+          {
+            "slots": 1024,
+            "batch_size": 4,
+            "status": "ok",
+            "tpot_ms": 18.018,
+            "throughput_tok_s": 222.01,
+            "peak_vram_mb": 14838.1
+          },
+          {
+            "slots": 1024,
+            "batch_size": 8,
+            "status": "ok",
+            "tpot_ms": 17.689,
+            "throughput_tok_s": 452.26,
+            "peak_vram_mb": 15075.0
+          },
+          {
+            "slots": 1024,
+            "batch_size": 16,
+            "status": "ok",
+            "tpot_ms": 18.048,
+            "throughput_tok_s": 886.54,
+            "peak_vram_mb": 15549.0
+          },
+          {
+            "slots": 1024,
+            "batch_size": 32,
+            "status": "ok",
+            "tpot_ms": 20.162,
+            "throughput_tok_s": 1587.14,
+            "peak_vram_mb": 16549.1
+          },
+          {
+            "slots": 1024,
+            "batch_size": 64,
+            "status": "ok",
+            "tpot_ms": 24.968,
+            "throughput_tok_s": 2563.24,
+            "peak_vram_mb": 18394.2
+          },
+          {
+            "slots": 2048,
+            "batch_size": 1,
+            "status": "ok",
+            "tpot_ms": 17.016,
+            "throughput_tok_s": 58.77,
+            "peak_vram_mb": 14722.6
+          },
+          {
+            "slots": 2048,
+            "batch_size": 4,
+            "status": "ok",
+            "tpot_ms": 17.91,
+            "throughput_tok_s": 223.34,
+            "peak_vram_mb": 15066.3
+          },
+          {
+            "slots": 2048,
+            "batch_size": 8,
+            "status": "ok",
+            "tpot_ms": 17.712,
+            "throughput_tok_s": 451.67,
+            "peak_vram_mb": 15531.3
+          },
+          {
+            "slots": 2048,
+            "batch_size": 16,
+            "status": "ok",
+            "tpot_ms": 19.595,
+            "throughput_tok_s": 816.53,
+            "peak_vram_mb": 16461.2
+          },
+          {
+            "slots": 2048,
+            "batch_size": 32,
+            "status": "ok",
+            "tpot_ms": 24.344,
+            "throughput_tok_s": 1314.52,
+            "peak_vram_mb": 18373.4
+          },
+          {
+            "slots": 2048,
+            "batch_size": 64,
+            "status": "ok",
+            "tpot_ms": 34.295,
+            "throughput_tok_s": 1866.17,
+            "peak_vram_mb": 22043.2
+          },
+          {
+            "slots": 8192,
+            "batch_size": 1,
+            "status": "ok",
+            "tpot_ms": 17.218,
+            "throughput_tok_s": 58.08,
+            "peak_vram_mb": 15065.1
+          },
+          {
+            "slots": 8192,
+            "batch_size": 4,
+            "status": "ok",
+            "tpot_ms": 18.948,
+            "throughput_tok_s": 211.1,
+            "peak_vram_mb": 16456.6
+          },
+          {
+            "slots": 8192,
+            "batch_size": 8,
+            "status": "ok",
+            "tpot_ms": 23.115,
+            "throughput_tok_s": 346.09,
+            "peak_vram_mb": 18312.6
+          },
+          {
+            "slots": 8192,
+            "batch_size": 16,
+            "status": "ok",
+            "tpot_ms": 33.136,
+            "throughput_tok_s": 482.86,
+            "peak_vram_mb": 22024.6
+          },
+          {
+            "slots": 8192,
+            "batch_size": 32,
+            "status": "ok",
+            "tpot_ms": 51.836,
+            "throughput_tok_s": 617.34,
+            "peak_vram_mb": 29448.6
+          },
+          {
+            "slots": 8192,
+            "batch_size": 64,
+            "status": "ok",
+            "tpot_ms": 89.509,
+            "throughput_tok_s": 715.01,
+            "peak_vram_mb": 44296.6
+          }
+        ],
+        "kivi_overhead_at_ctx": {
+          "8": {
+            "quant_ms": 86.79,
+            "charged_mb": 234.5
+          },
+          "4": {
+            "quant_ms": 6.82,
+            "charged_mb": 122.5
+          },
+          "3": {
+            "quant_ms": 6.72,
+            "charged_mb": 94.5
+          },
+          "2": {
+            "quant_ms": 6.74,
+            "charged_mb": 66.5
+          }
+        }
+      },
+      {
+        "model": "Qwen2.5-14B-Instruct",
+        "n_params": 14770033664,
+        "grid": [
+          {
+            "slots": 512,
+            "batch_size": 1,
+            "status": "ok",
+            "tpot_ms": 29.287,
+            "throughput_tok_s": 34.15,
+            "peak_vram_mb": 28488.0
+          },
+          {
+            "slots": 512,
+            "batch_size": 4,
+            "status": "ok",
+            "tpot_ms": 31.42,
+            "throughput_tok_s": 127.31,
+            "peak_vram_mb": 28766.1
+          },
+          {
+            "slots": 512,
+            "batch_size": 8,
+            "status": "ok",
+            "tpot_ms": 32.561,
+            "throughput_tok_s": 245.69,
+            "peak_vram_mb": 29182.0
+          },
+          {
+            "slots": 512,
+            "batch_size": 16,
+            "status": "ok",
+            "tpot_ms": 34.952,
+            "throughput_tok_s": 457.77,
+            "peak_vram_mb": 30101.0
+          },
+          {
+            "slots": 512,
+            "batch_size": 32,
+            "status": "ok",
+            "tpot_ms": 38.758,
+            "throughput_tok_s": 825.64,
+            "peak_vram_mb": 31676.5
+          },
+          {
+            "slots": 512,
+            "batch_size": 64,
+            "status": "ok",
+            "tpot_ms": 47.072,
+            "throughput_tok_s": 1359.63,
+            "peak_vram_mb": 35003.5
+          },
+          {
+            "slots": 1024,
+            "batch_size": 1,
+            "status": "ok",
+            "tpot_ms": 30.283,
+            "throughput_tok_s": 33.02,
+            "peak_vram_mb": 28550.6
+          },
+          {
+            "slots": 1024,
+            "batch_size": 4,
+            "status": "ok",
+            "tpot_ms": 32.295,
+            "throughput_tok_s": 123.86,
+            "peak_vram_mb": 29153.5
+          },
+          {
+            "slots": 1024,
+            "batch_size": 8,
+            "status": "ok",
+            "tpot_ms": 34.247,
+            "throughput_tok_s": 233.6,
+            "peak_vram_mb": 29957.4
+          },
+          {
+            "slots": 1024,
+            "batch_size": 16,
+            "status": "ok",
+            "tpot_ms": 37.342,
+            "throughput_tok_s": 428.47,
+            "peak_vram_mb": 31653.1
+          },
+          {
+            "slots": 1024,
+            "batch_size": 32,
+            "status": "ok",
+            "tpot_ms": 45.408,
+            "throughput_tok_s": 704.72,
+            "peak_vram_mb": 34780.7
+          },
+          {
+            "slots": 1024,
+            "batch_size": 64,
+            "status": "ok",
+            "tpot_ms": 63.277,
+            "throughput_tok_s": 1011.43,
+            "peak_vram_mb": 41211.7
+          },
+          {
+            "slots": 2048,
+            "batch_size": 1,
+            "status": "ok",
+            "tpot_ms": 29.21,
+            "throughput_tok_s": 34.24,
+            "peak_vram_mb": 28744.6
+          },
+          {
+            "slots": 2048,
+            "batch_size": 4,
+            "status": "ok",
+            "tpot_ms": 33.662,
+            "throughput_tok_s": 118.83,
+            "peak_vram_mb": 29930.1
+          },
+          {
+            "slots": 2048,
+            "batch_size": 8,
+            "status": "ok",
+            "tpot_ms": 36.543,
+            "throughput_tok_s": 218.92,
+            "peak_vram_mb": 31509.4
+          },
+          {
+            "slots": 2048,
+            "batch_size": 16,
+            "status": "ok",
+            "tpot_ms": 44.61,
+            "throughput_tok_s": 358.67,
+            "peak_vram_mb": 34757.2
+          },
+          {
+            "slots": 2048,
+            "batch_size": 32,
+            "status": "ok",
+            "tpot_ms": 61.424,
+            "throughput_tok_s": 520.97,
+            "peak_vram_mb": 40988.9
+          },
+          {
+            "slots": 2048,
+            "batch_size": 64,
+            "status": "ok",
+            "tpot_ms": 99.076,
+            "throughput_tok_s": 645.97,
+            "peak_vram_mb": 53628.9
+          },
+          {
+            "slots": 8192,
+            "batch_size": 1,
+            "status": "ok",
+            "tpot_ms": 31.721,
+            "throughput_tok_s": 31.52,
+            "peak_vram_mb": 29917.6
+          },
+          {
+            "slots": 8192,
+            "batch_size": 4,
+            "status": "ok",
+            "tpot_ms": 43.284,
+            "throughput_tok_s": 92.41,
+            "peak_vram_mb": 34621.6
+          },
+          {
+            "slots": 8192,
+            "batch_size": 8,
+            "status": "ok",
+            "tpot_ms": 60.315,
+            "throughput_tok_s": 132.64,
+            "peak_vram_mb": 40893.6
+          },
+          {
+            "slots": 8192,
+            "batch_size": 16,
+            "status": "ok",
+            "tpot_ms": 91.614,
+            "throughput_tok_s": 174.65,
+            "peak_vram_mb": 53437.6
+          },
+          {
+            "slots": 8192,
+            "batch_size": 32,
+            "status": "ok",
+            "tpot_ms": 155.652,
+            "throughput_tok_s": 205.59,
+            "peak_vram_mb": 78525.6
+          },
+          {
+            "slots": 8192,
+            "batch_size": 64,
+            "status": "oom"
+          }
+        ],
+        "kivi_overhead_at_ctx": {
+          "8": {
+            "quant_ms": 15.48,
+            "charged_mb": 804.0
+          },
+          "4": {
+            "quant_ms": 14.61,
+            "charged_mb": 420.0
+          },
+          "3": {
+            "quant_ms": 14.56,
+            "charged_mb": 324.0
+          },
+          "2": {
+            "quant_ms": 14.54,
+            "charged_mb": 228.0
+          }
+        }
+      },
+      {
+        "model": "Qwen2.5-32B-Instruct",
+        "n_params": 32763876352,
+        "grid": [
+          {
+            "slots": 512,
+            "batch_size": 1,
+            "status": "ok",
+            "tpot_ms": 59.362,
+            "throughput_tok_s": 16.85,
+            "peak_vram_mb": 62684.5
+          },
+          {
+            "slots": 512,
+            "batch_size": 4,
+            "status": "ok",
+            "tpot_ms": 61.753,
+            "throughput_tok_s": 64.77,
+            "peak_vram_mb": 63079.4
+          },
+          {
+            "slots": 512,
+            "batch_size": 8,
+            "status": "ok",
+            "tpot_ms": 63.434,
+            "throughput_tok_s": 126.11,
+            "peak_vram_mb": 63632.0
+          },
+          {
+            "slots": 512,
+            "batch_size": 16,
+            "status": "ok",
+            "tpot_ms": 66.799,
+            "throughput_tok_s": 239.52,
+            "peak_vram_mb": 64853.5
+          },
+          {
+            "slots": 512,
+            "batch_size": 32,
+            "status": "ok",
+            "tpot_ms": 71.68,
+            "throughput_tok_s": 446.43,
+            "peak_vram_mb": 66947.1
+          },
+          {
+            "slots": 512,
+            "batch_size": 64,
+            "status": "ok",
+            "tpot_ms": 86.866,
+            "throughput_tok_s": 736.76,
+            "peak_vram_mb": 71368.0
+          },
+          {
+            "slots": 1024,
+            "batch_size": 1,
+            "status": "ok",
+            "tpot_ms": 59.576,
+            "throughput_tok_s": 16.79,
+            "peak_vram_mb": 62793.3
+          },
+          {
+            "slots": 1024,
+            "batch_size": 4,
+            "status": "ok",
+            "tpot_ms": 62.902,
+            "throughput_tok_s": 63.59,
+            "peak_vram_mb": 63594.8
+          },
+          {
+            "slots": 1024,
+            "batch_size": 8,
+            "status": "ok",
+            "tpot_ms": 65.7,
+            "throughput_tok_s": 121.77,
+            "peak_vram_mb": 64663.4
+          },
+          {
+            "slots": 1024,
+            "batch_size": 16,
+            "status": "ok",
+            "tpot_ms": 70.088,
+            "throughput_tok_s": 228.29,
+            "peak_vram_mb": 66917.6
+          },
+          {
+            "slots": 1024,
+            "batch_size": 32,
+            "status": "ok",
+            "tpot_ms": 81.552,
+            "throughput_tok_s": 392.39,
+            "peak_vram_mb": 71075.2
+          },
+          {
+            "slots": 1024,
+            "batch_size": 64,
+            "status": "oom"
+          },
+          {
+            "slots": 2048,
+            "batch_size": 1,
+            "status": "ok",
+            "tpot_ms": 60.073,
+            "throughput_tok_s": 16.65,
+            "peak_vram_mb": 63051.3
+          },
+          {
+            "slots": 2048,
+            "batch_size": 4,
+            "status": "ok",
+            "tpot_ms": 64.753,
+            "throughput_tok_s": 61.77,
+            "peak_vram_mb": 64627.4
+          },
+          {
+            "slots": 2048,
+            "batch_size": 8,
+            "status": "ok",
+            "tpot_ms": 68.825,
+            "throughput_tok_s": 116.24,
+            "peak_vram_mb": 66727.5
+          },
+          {
+            "slots": 2048,
+            "batch_size": 16,
+            "status": "ok",
+            "tpot_ms": 79.763,
+            "throughput_tok_s": 200.59,
+            "peak_vram_mb": 71045.7
+          },
+          {
+            "slots": 2048,
+            "batch_size": 32,
+            "status": "ok",
+            "tpot_ms": 103.71,
+            "throughput_tok_s": 308.55,
+            "peak_vram_mb": 79331.4
+          },
+          {
+            "slots": 2048,
+            "batch_size": 64,
+            "status": "oom"
+          },
+          {
+            "slots": 8192,
+            "batch_size": 1,
+            "status": "ok",
+            "tpot_ms": 63.79,
+            "throughput_tok_s": 15.68,
+            "peak_vram_mb": 64606.1
+          },
+          {
+            "slots": 8192,
+            "batch_size": 4,
+            "status": "ok",
+            "tpot_ms": 77.533,
+            "throughput_tok_s": 51.59,
+            "peak_vram_mb": 70846.1
+          },
+          {
+            "slots": 8192,
+            "batch_size": 8,
+            "status": "ok",
+            "tpot_ms": 100.507,
+            "throughput_tok_s": 79.6,
+            "peak_vram_mb": 79166.1
+          },
+          {
+            "slots": 8192,
+            "batch_size": 16,
+            "status": "oom"
+          }
+        ],
+        "kivi_overhead_at_ctx": {
+          "8": {
+            "quant_ms": 19.19,
+            "charged_mb": 1072.0
+          },
+          "4": {
+            "quant_ms": 19.29,
+            "charged_mb": 560.0
+          },
+          "3": {
+            "quant_ms": 19.26,
+            "charged_mb": 432.0
+          },
+          "2": {
+            "quant_ms": 19.26,
+            "charged_mb": 304.0
+          }
+        }
+      }
+    ]
+  },
+  "protocols": {
+    "longmemeval": {
+      "examples": 32,
+      "prompt_cap": 32768,
+      "max_generated": 32,
+      "padding": false,
+      "score": "max(normalized first-line token F1, gold substring match)",
+      "bf16_memory": "decoded peak KV",
+      "int8_memory": "encoded prompt KV"
+    },
+    "recurrent": {
+      "seed_start": 21000,
+      "sessions": 16,
+      "prompt_tokens": 8192,
+      "queries": 128,
+      "max_generated": 12,
+      "padding": false,
+      "score": "exact three-digit code"
+    },
+    "hardware": {
+      "cache": "synthetic BF16",
+      "warmup_steps": 3,
+      "timed_steps": 32,
+      "memory_fraction": 0.94
+    }
+  }
+}

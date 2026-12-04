@@ -6,6 +6,7 @@ data/*
 !data/measurements.json
 !data/frozen_fits.json
 !data/frozen32b.json
+!data/downstream.json
 models/
 runs/
 figures/

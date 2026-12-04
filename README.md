@@ -33,3 +33,17 @@ python experiments/shared_document_eval.py --model "$MODEL" --data "$DATA" \
 The primary grid uses SnapKV selection and grouped KIVI-style quantization. Stored selectors also include recent positions and final-query attention. Positions count the retained prompt cache. Encoded bytes include quantization metadata; attention uses reconstructed BF16 values. Phi-3.5 measurements remain identified separately from the primary fits.
 
 `analysis/scaling.py` implements the excess-loss fit and prediction. The replay command reports both response metrics and the frozen 32B forecast errors. The `experiments/` directory also retains the session and question-answering evaluation drivers; `results/` retains their compact published summaries.
+
+## Conversation memory and GPU measurements
+
+`data/downstream.json` contains the recorded LongMemEval, recurrent-retrieval and GPU decoding summaries. LongMemEval uses first-line token F1 and answer-substring matching. Hardware timings use synthetic BF16 KV tensors. Run measurements on a CUDA machine:
+
+```sh
+python experiments/longmemeval_budget_eval.py --model "$MODEL" \
+  --lme-file "$LME" --count 32 --max-length 32768 --max-new 32 --out runs/memory
+python experiments/recurrent_paradigm_eval.py --model "$RECURRENT_MODEL" \
+  --start 21000 --count 16 --length 8192 --records 16 --horizon 128 \
+  --max-new 12 --out runs/recurrent
+python experiments/hw_tpot_benchmark.py --models "$MODEL" \
+  --ctx-len 8192 --decode-steps 32 --memory-fraction 0.94 --out runs/hardware
+```
