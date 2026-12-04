@@ -491,5 +491,2039 @@
     }
   },
   "penalty_rmse_reduction": 0.7806372143497367,
-  "method": "Subtract each forecast's own Full BF16 prediction; observed contrasts use measured Full. Original four-decimal predictions remain fixed."
+  "method": "Subtract each forecast's own Full BF16 prediction; observed contrasts use measured Full. Original four-decimal predictions remain fixed.",
+  "allocation": {
+    "candidates": [
+      {
+        "slots": 64,
+        "bits": 2,
+        "observed": 2.038713686168194,
+        "uncoupled": 2.0991,
+        "width_aware": 1.9691,
+        "bytes": 2490376
+      },
+      {
+        "slots": 64,
+        "bits": 3,
+        "observed": 1.9753378294408321,
+        "uncoupled": 1.9724,
+        "width_aware": 1.9259,
+        "bytes": 3538952
+      },
+      {
+        "slots": 64,
+        "bits": 4,
+        "observed": 1.9684637114405632,
+        "uncoupled": 1.9555,
+        "width_aware": 1.9201,
+        "bytes": 4587528
+      },
+      {
+        "slots": 128,
+        "bits": 2,
+        "observed": 1.9785996079444885,
+        "uncoupled": 2.0313,
+        "width_aware": 1.9201,
+        "bytes": 4980744
+      },
+      {
+        "slots": 128,
+        "bits": 3,
+        "observed": 1.914830781519413,
+        "uncoupled": 1.9046,
+        "width_aware": 1.8768,
+        "bytes": 7077896
+      },
+      {
+        "slots": 64,
+        "bits": 8,
+        "observed": 1.9680720046162605,
+        "uncoupled": 1.9528,
+        "width_aware": 1.9192,
+        "bytes": 8781832
+      },
+      {
+        "slots": 128,
+        "bits": 4,
+        "observed": 1.9117322079837322,
+        "uncoupled": 1.8877,
+        "width_aware": 1.8711,
+        "bytes": 9175048
+      },
+      {
+        "slots": 256,
+        "bits": 2,
+        "observed": 1.9279667437076569,
+        "uncoupled": 1.9712,
+        "width_aware": 1.8759,
+        "bytes": 9961480
+      },
+      {
+        "slots": 256,
+        "bits": 3,
+        "observed": 1.8647195994853973,
+        "uncoupled": 1.8446,
+        "width_aware": 1.8327,
+        "bytes": 14155784
+      },
+      {
+        "slots": 384,
+        "bits": 2,
+        "observed": 1.895375333726406,
+        "uncoupled": 1.9393,
+        "width_aware": 1.8521,
+        "bytes": 14942216
+      },
+      {
+        "slots": 64,
+        "bits": 16,
+        "observed": 1.9689984172582626,
+        "uncoupled": 1.9528,
+        "width_aware": 1.9192,
+        "bytes": 16777224
+      },
+      {
+        "slots": 128,
+        "bits": 8,
+        "observed": 1.9088417738676071,
+        "uncoupled": 1.885,
+        "width_aware": 1.8702,
+        "bytes": 17563656
+      },
+      {
+        "slots": 256,
+        "bits": 4,
+        "observed": 1.858442310243845,
+        "uncoupled": 1.8276,
+        "width_aware": 1.8269,
+        "bytes": 18350088
+      },
+      {
+        "slots": 512,
+        "bits": 2,
+        "observed": 1.8677713051438332,
+        "uncoupled": 1.918,
+        "width_aware": 1.8361,
+        "bytes": 19922952
+      },
+      {
+        "slots": 384,
+        "bits": 3,
+        "observed": 1.8374756835401058,
+        "uncoupled": 1.8127,
+        "width_aware": 1.8089,
+        "bytes": 21233672
+      },
+      {
+        "slots": 384,
+        "bits": 4,
+        "observed": 1.8345317617058754,
+        "uncoupled": 1.7957,
+        "width_aware": 1.8031,
+        "bytes": 27525128
+      },
+      {
+        "slots": 512,
+        "bits": 3,
+        "observed": 1.814364816993475,
+        "uncoupled": 1.7914,
+        "width_aware": 1.7928,
+        "bytes": 28311560
+      },
+      {
+        "slots": 768,
+        "bits": 2,
+        "observed": 1.837429717183113,
+        "uncoupled": 1.8898,
+        "width_aware": 1.8146,
+        "bytes": 29884424
+      },
+      {
+        "slots": 128,
+        "bits": 16,
+        "observed": 1.9089767038822174,
+        "uncoupled": 1.885,
+        "width_aware": 1.8702,
+        "bytes": 33554440
+      },
+      {
+        "slots": 256,
+        "bits": 8,
+        "observed": 1.8570879064500332,
+        "uncoupled": 1.825,
+        "width_aware": 1.826,
+        "bytes": 35127304
+      },
+      {
+        "slots": 512,
+        "bits": 4,
+        "observed": 1.8071367554366589,
+        "uncoupled": 1.7744,
+        "width_aware": 1.787,
+        "bytes": 36700168
+      },
+      {
+        "slots": 1024,
+        "bits": 2,
+        "observed": 1.8141763880848885,
+        "uncoupled": 1.8709,
+        "width_aware": 1.8002,
+        "bytes": 39845896
+      },
+      {
+        "slots": 768,
+        "bits": 3,
+        "observed": 1.78413749858737,
+        "uncoupled": 1.7631,
+        "width_aware": 1.7714,
+        "bytes": 42467336
+      },
+      {
+        "slots": 384,
+        "bits": 8,
+        "observed": 1.8321903757750988,
+        "uncoupled": 1.7931,
+        "width_aware": 1.8022,
+        "bytes": 52690952
+      },
+      {
+        "slots": 768,
+        "bits": 4,
+        "observed": 1.7793815806508064,
+        "uncoupled": 1.7462,
+        "width_aware": 1.7656,
+        "bytes": 55050248
+      },
+      {
+        "slots": 1024,
+        "bits": 3,
+        "observed": 1.7649097852408886,
+        "uncoupled": 1.7443,
+        "width_aware": 1.7569,
+        "bytes": 56623112
+      },
+      {
+        "slots": 256,
+        "bits": 16,
+        "observed": 1.8573214076459408,
+        "uncoupled": 1.825,
+        "width_aware": 1.826,
+        "bytes": 67108872
+      },
+      {
+        "slots": 512,
+        "bits": 8,
+        "observed": 1.8073457144200802,
+        "uncoupled": 1.7718,
+        "width_aware": 1.7861,
+        "bytes": 70254600
+      },
+      {
+        "slots": 1024,
+        "bits": 4,
+        "observed": 1.7642489708960056,
+        "uncoupled": 1.7273,
+        "width_aware": 1.7511,
+        "bytes": 73400328
+      },
+      {
+        "slots": 2048,
+        "bits": 2,
+        "observed": 1.780088059604168,
+        "uncoupled": 1.8292,
+        "width_aware": 1.7678,
+        "bytes": 79691784
+      },
+      {
+        "slots": 384,
+        "bits": 16,
+        "observed": 1.8309593126177788,
+        "uncoupled": 1.7931,
+        "width_aware": 1.8022,
+        "bytes": 100663304
+      },
+      {
+        "slots": 768,
+        "bits": 8,
+        "observed": 1.778434555977583,
+        "uncoupled": 1.7435,
+        "width_aware": 1.7647,
+        "bytes": 105381896
+      },
+      {
+        "slots": 2048,
+        "bits": 3,
+        "observed": 1.730576828122139,
+        "uncoupled": 1.7025,
+        "width_aware": 1.7246,
+        "bytes": 113246216
+      },
+      {
+        "slots": 512,
+        "bits": 16,
+        "observed": 1.8071266412734985,
+        "uncoupled": 1.7718,
+        "width_aware": 1.7861,
+        "bytes": 134217736
+      },
+      {
+        "slots": 1024,
+        "bits": 8,
+        "observed": 1.7628331519663334,
+        "uncoupled": 1.7247,
+        "width_aware": 1.7502,
+        "bytes": 140509192
+      },
+      {
+        "slots": 2048,
+        "bits": 4,
+        "observed": 1.7272663563489914,
+        "uncoupled": 1.6856,
+        "width_aware": 1.7188,
+        "bytes": 146800648
+      },
+      {
+        "slots": 4096,
+        "bits": 2,
+        "observed": 1.7572335749864578,
+        "uncoupled": 1.7922,
+        "width_aware": 1.7387,
+        "bytes": 159383560
+      },
+      {
+        "slots": 768,
+        "bits": 16,
+        "observed": 1.7783739902079105,
+        "uncoupled": 1.7435,
+        "width_aware": 1.7647,
+        "bytes": 201326600
+      },
+      {
+        "slots": 4096,
+        "bits": 3,
+        "observed": 1.70708541944623,
+        "uncoupled": 1.6656,
+        "width_aware": 1.6954,
+        "bytes": 226492424
+      },
+      {
+        "slots": 1024,
+        "bits": 16,
+        "observed": 1.7631485499441624,
+        "uncoupled": 1.7247,
+        "width_aware": 1.7502,
+        "bytes": 268435464
+      },
+      {
+        "slots": 2048,
+        "bits": 8,
+        "observed": 1.725738912820816,
+        "uncoupled": 1.683,
+        "width_aware": 1.7179,
+        "bytes": 281018376
+      },
+      {
+        "slots": 4096,
+        "bits": 4,
+        "observed": 1.7054101265966892,
+        "uncoupled": 1.6486,
+        "width_aware": 1.6896,
+        "bytes": 293601288
+      },
+      {
+        "slots": 8192,
+        "bits": 2,
+        "observed": 1.746695227921009,
+        "uncoupled": 1.7595,
+        "width_aware": 1.7124,
+        "bytes": 318767112
+      },
+      {
+        "slots": 8192,
+        "bits": 3,
+        "observed": 1.7025361992418766,
+        "uncoupled": 1.6328,
+        "width_aware": 1.6691,
+        "bytes": 452984840
+      },
+      {
+        "slots": 2048,
+        "bits": 16,
+        "observed": 1.725060574710369,
+        "uncoupled": 1.683,
+        "width_aware": 1.7179,
+        "bytes": 536870920
+      },
+      {
+        "slots": 4096,
+        "bits": 8,
+        "observed": 1.7028017193078995,
+        "uncoupled": 1.646,
+        "width_aware": 1.6887,
+        "bytes": 562036744
+      },
+      {
+        "slots": 8192,
+        "bits": 4,
+        "observed": 1.6969780065119267,
+        "uncoupled": 1.6159,
+        "width_aware": 1.6634,
+        "bytes": 587202568
+      },
+      {
+        "slots": 4096,
+        "bits": 16,
+        "observed": 1.702941209077835,
+        "uncoupled": 1.646,
+        "width_aware": 1.6887,
+        "bytes": 1073741832
+      },
+      {
+        "slots": 8192,
+        "bits": 8,
+        "observed": 1.6951615326106548,
+        "uncoupled": 1.6132,
+        "width_aware": 1.6625,
+        "bytes": 1124073480
+      },
+      {
+        "slots": 8192,
+        "bits": 16,
+        "observed": 1.6948809027671814,
+        "uncoupled": 1.6132,
+        "width_aware": 1.6625,
+        "bytes": 2147483656
+      }
+    ],
+    "records": [
+      {
+        "ceiling_bytes": 2490376,
+        "oracle": [
+          64,
+          2
+        ],
+        "uncoupled": {
+          "selected": [
+            64,
+            2
+          ],
+          "regret": 0.0
+        },
+        "width_aware": {
+          "selected": [
+            64,
+            2
+          ],
+          "regret": 0.0
+        }
+      },
+      {
+        "ceiling_bytes": 3538952,
+        "oracle": [
+          64,
+          3
+        ],
+        "uncoupled": {
+          "selected": [
+            64,
+            3
+          ],
+          "regret": 0.0
+        },
+        "width_aware": {
+          "selected": [
+            64,
+            3
+          ],
+          "regret": 0.0
+        }
+      },
+      {
+        "ceiling_bytes": 4587528,
+        "oracle": [
+          64,
+          4
+        ],
+        "uncoupled": {
+          "selected": [
+            64,
+            4
+          ],
+          "regret": 0.0
+        },
+        "width_aware": {
+          "selected": [
+            64,
+            4
+          ],
+          "regret": 0.0
+        }
+      },
+      {
+        "ceiling_bytes": 4980744,
+        "oracle": [
+          64,
+          4
+        ],
+        "uncoupled": {
+          "selected": [
+            64,
+            4
+          ],
+          "regret": 0.0
+        },
+        "width_aware": {
+          "selected": [
+            64,
+            4
+          ],
+          "regret": 0.0
+        }
+      },
+      {
+        "ceiling_bytes": 7077896,
+        "oracle": [
+          128,
+          3
+        ],
+        "uncoupled": {
+          "selected": [
+            128,
+            3
+          ],
+          "regret": 0.0
+        },
+        "width_aware": {
+          "selected": [
+            128,
+            3
+          ],
+          "regret": 0.0
+        }
+      },
+      {
+        "ceiling_bytes": 8781832,
+        "oracle": [
+          128,
+          3
+        ],
+        "uncoupled": {
+          "selected": [
+            128,
+            3
+          ],
+          "regret": 0.0
+        },
+        "width_aware": {
+          "selected": [
+            128,
+            3
+          ],
+          "regret": 0.0
+        }
+      },
+      {
+        "ceiling_bytes": 9175048,
+        "oracle": [
+          128,
+          4
+        ],
+        "uncoupled": {
+          "selected": [
+            128,
+            4
+          ],
+          "regret": 0.0
+        },
+        "width_aware": {
+          "selected": [
+            128,
+            4
+          ],
+          "regret": 0.0
+        }
+      },
+      {
+        "ceiling_bytes": 9961480,
+        "oracle": [
+          128,
+          4
+        ],
+        "uncoupled": {
+          "selected": [
+            128,
+            4
+          ],
+          "regret": 0.0
+        },
+        "width_aware": {
+          "selected": [
+            128,
+            4
+          ],
+          "regret": 0.0
+        }
+      },
+      {
+        "ceiling_bytes": 14155784,
+        "oracle": [
+          256,
+          3
+        ],
+        "uncoupled": {
+          "selected": [
+            256,
+            3
+          ],
+          "regret": 0.0
+        },
+        "width_aware": {
+          "selected": [
+            256,
+            3
+          ],
+          "regret": 0.0
+        }
+      },
+      {
+        "ceiling_bytes": 14942216,
+        "oracle": [
+          256,
+          3
+        ],
+        "uncoupled": {
+          "selected": [
+            256,
+            3
+          ],
+          "regret": 0.0
+        },
+        "width_aware": {
+          "selected": [
+            256,
+            3
+          ],
+          "regret": 0.0
+        }
+      },
+      {
+        "ceiling_bytes": 16777224,
+        "oracle": [
+          256,
+          3
+        ],
+        "uncoupled": {
+          "selected": [
+            256,
+            3
+          ],
+          "regret": 0.0
+        },
+        "width_aware": {
+          "selected": [
+            256,
+            3
+          ],
+          "regret": 0.0
+        }
+      },
+      {
+        "ceiling_bytes": 17563656,
+        "oracle": [
+          256,
+          3
+        ],
+        "uncoupled": {
+          "selected": [
+            256,
+            3
+          ],
+          "regret": 0.0
+        },
+        "width_aware": {
+          "selected": [
+            256,
+            3
+          ],
+          "regret": 0.0
+        }
+      },
+      {
+        "ceiling_bytes": 18350088,
+        "oracle": [
+          256,
+          4
+        ],
+        "uncoupled": {
+          "selected": [
+            256,
+            4
+          ],
+          "regret": 0.0
+        },
+        "width_aware": {
+          "selected": [
+            256,
+            4
+          ],
+          "regret": 0.0
+        }
+      },
+      {
+        "ceiling_bytes": 19922952,
+        "oracle": [
+          256,
+          4
+        ],
+        "uncoupled": {
+          "selected": [
+            256,
+            4
+          ],
+          "regret": 0.0
+        },
+        "width_aware": {
+          "selected": [
+            256,
+            4
+          ],
+          "regret": 0.0
+        }
+      },
+      {
+        "ceiling_bytes": 21233672,
+        "oracle": [
+          384,
+          3
+        ],
+        "uncoupled": {
+          "selected": [
+            384,
+            3
+          ],
+          "regret": 0.0
+        },
+        "width_aware": {
+          "selected": [
+            384,
+            3
+          ],
+          "regret": 0.0
+        }
+      },
+      {
+        "ceiling_bytes": 27525128,
+        "oracle": [
+          384,
+          4
+        ],
+        "uncoupled": {
+          "selected": [
+            384,
+            4
+          ],
+          "regret": 0.0
+        },
+        "width_aware": {
+          "selected": [
+            384,
+            4
+          ],
+          "regret": 0.0
+        }
+      },
+      {
+        "ceiling_bytes": 28311560,
+        "oracle": [
+          512,
+          3
+        ],
+        "uncoupled": {
+          "selected": [
+            512,
+            3
+          ],
+          "regret": 0.0
+        },
+        "width_aware": {
+          "selected": [
+            512,
+            3
+          ],
+          "regret": 0.0
+        }
+      },
+      {
+        "ceiling_bytes": 29884424,
+        "oracle": [
+          512,
+          3
+        ],
+        "uncoupled": {
+          "selected": [
+            512,
+            3
+          ],
+          "regret": 0.0
+        },
+        "width_aware": {
+          "selected": [
+            512,
+            3
+          ],
+          "regret": 0.0
+        }
+      },
+      {
+        "ceiling_bytes": 33554440,
+        "oracle": [
+          512,
+          3
+        ],
+        "uncoupled": {
+          "selected": [
+            512,
+            3
+          ],
+          "regret": 0.0
+        },
+        "width_aware": {
+          "selected": [
+            512,
+            3
+          ],
+          "regret": 0.0
+        }
+      },
+      {
+        "ceiling_bytes": 35127304,
+        "oracle": [
+          512,
+          3
+        ],
+        "uncoupled": {
+          "selected": [
+            512,
+            3
+          ],
+          "regret": 0.0
+        },
+        "width_aware": {
+          "selected": [
+            512,
+            3
+          ],
+          "regret": 0.0
+        }
+      },
+      {
+        "ceiling_bytes": 36700168,
+        "oracle": [
+          512,
+          4
+        ],
+        "uncoupled": {
+          "selected": [
+            512,
+            4
+          ],
+          "regret": 0.0
+        },
+        "width_aware": {
+          "selected": [
+            512,
+            4
+          ],
+          "regret": 0.0
+        }
+      },
+      {
+        "ceiling_bytes": 39845896,
+        "oracle": [
+          512,
+          4
+        ],
+        "uncoupled": {
+          "selected": [
+            512,
+            4
+          ],
+          "regret": 0.0
+        },
+        "width_aware": {
+          "selected": [
+            512,
+            4
+          ],
+          "regret": 0.0
+        }
+      },
+      {
+        "ceiling_bytes": 42467336,
+        "oracle": [
+          768,
+          3
+        ],
+        "uncoupled": {
+          "selected": [
+            768,
+            3
+          ],
+          "regret": 0.0
+        },
+        "width_aware": {
+          "selected": [
+            768,
+            3
+          ],
+          "regret": 0.0
+        }
+      },
+      {
+        "ceiling_bytes": 52690952,
+        "oracle": [
+          768,
+          3
+        ],
+        "uncoupled": {
+          "selected": [
+            768,
+            3
+          ],
+          "regret": 0.0
+        },
+        "width_aware": {
+          "selected": [
+            768,
+            3
+          ],
+          "regret": 0.0
+        }
+      },
+      {
+        "ceiling_bytes": 55050248,
+        "oracle": [
+          768,
+          4
+        ],
+        "uncoupled": {
+          "selected": [
+            768,
+            4
+          ],
+          "regret": 0.0
+        },
+        "width_aware": {
+          "selected": [
+            768,
+            4
+          ],
+          "regret": 0.0
+        }
+      },
+      {
+        "ceiling_bytes": 56623112,
+        "oracle": [
+          1024,
+          3
+        ],
+        "uncoupled": {
+          "selected": [
+            1024,
+            3
+          ],
+          "regret": 0.0
+        },
+        "width_aware": {
+          "selected": [
+            1024,
+            3
+          ],
+          "regret": 0.0
+        }
+      },
+      {
+        "ceiling_bytes": 67108872,
+        "oracle": [
+          1024,
+          3
+        ],
+        "uncoupled": {
+          "selected": [
+            1024,
+            3
+          ],
+          "regret": 0.0
+        },
+        "width_aware": {
+          "selected": [
+            1024,
+            3
+          ],
+          "regret": 0.0
+        }
+      },
+      {
+        "ceiling_bytes": 70254600,
+        "oracle": [
+          1024,
+          3
+        ],
+        "uncoupled": {
+          "selected": [
+            1024,
+            3
+          ],
+          "regret": 0.0
+        },
+        "width_aware": {
+          "selected": [
+            1024,
+            3
+          ],
+          "regret": 0.0
+        }
+      },
+      {
+        "ceiling_bytes": 73400328,
+        "oracle": [
+          1024,
+          4
+        ],
+        "uncoupled": {
+          "selected": [
+            1024,
+            4
+          ],
+          "regret": 0.0
+        },
+        "width_aware": {
+          "selected": [
+            1024,
+            4
+          ],
+          "regret": 0.0
+        }
+      },
+      {
+        "ceiling_bytes": 79691784,
+        "oracle": [
+          1024,
+          4
+        ],
+        "uncoupled": {
+          "selected": [
+            1024,
+            4
+          ],
+          "regret": 0.0
+        },
+        "width_aware": {
+          "selected": [
+            1024,
+            4
+          ],
+          "regret": 0.0
+        }
+      },
+      {
+        "ceiling_bytes": 100663304,
+        "oracle": [
+          1024,
+          4
+        ],
+        "uncoupled": {
+          "selected": [
+            1024,
+            4
+          ],
+          "regret": 0.0
+        },
+        "width_aware": {
+          "selected": [
+            1024,
+            4
+          ],
+          "regret": 0.0
+        }
+      },
+      {
+        "ceiling_bytes": 105381896,
+        "oracle": [
+          1024,
+          4
+        ],
+        "uncoupled": {
+          "selected": [
+            1024,
+            4
+          ],
+          "regret": 0.0
+        },
+        "width_aware": {
+          "selected": [
+            1024,
+            4
+          ],
+          "regret": 0.0
+        }
+      },
+      {
+        "ceiling_bytes": 113246216,
+        "oracle": [
+          2048,
+          3
+        ],
+        "uncoupled": {
+          "selected": [
+            2048,
+            3
+          ],
+          "regret": 0.0
+        },
+        "width_aware": {
+          "selected": [
+            2048,
+            3
+          ],
+          "regret": 0.0
+        }
+      },
+      {
+        "ceiling_bytes": 134217736,
+        "oracle": [
+          2048,
+          3
+        ],
+        "uncoupled": {
+          "selected": [
+            2048,
+            3
+          ],
+          "regret": 0.0
+        },
+        "width_aware": {
+          "selected": [
+            2048,
+            3
+          ],
+          "regret": 0.0
+        }
+      },
+      {
+        "ceiling_bytes": 140509192,
+        "oracle": [
+          2048,
+          3
+        ],
+        "uncoupled": {
+          "selected": [
+            2048,
+            3
+          ],
+          "regret": 0.0
+        },
+        "width_aware": {
+          "selected": [
+            2048,
+            3
+          ],
+          "regret": 0.0
+        }
+      },
+      {
+        "ceiling_bytes": 146800648,
+        "oracle": [
+          2048,
+          4
+        ],
+        "uncoupled": {
+          "selected": [
+            2048,
+            4
+          ],
+          "regret": 0.0
+        },
+        "width_aware": {
+          "selected": [
+            2048,
+            4
+          ],
+          "regret": 0.0
+        }
+      },
+      {
+        "ceiling_bytes": 159383560,
+        "oracle": [
+          2048,
+          4
+        ],
+        "uncoupled": {
+          "selected": [
+            2048,
+            4
+          ],
+          "regret": 0.0
+        },
+        "width_aware": {
+          "selected": [
+            2048,
+            4
+          ],
+          "regret": 0.0
+        }
+      },
+      {
+        "ceiling_bytes": 201326600,
+        "oracle": [
+          2048,
+          4
+        ],
+        "uncoupled": {
+          "selected": [
+            2048,
+            4
+          ],
+          "regret": 0.0
+        },
+        "width_aware": {
+          "selected": [
+            2048,
+            4
+          ],
+          "regret": 0.0
+        }
+      },
+      {
+        "ceiling_bytes": 226492424,
+        "oracle": [
+          4096,
+          3
+        ],
+        "uncoupled": {
+          "selected": [
+            4096,
+            3
+          ],
+          "regret": 0.0
+        },
+        "width_aware": {
+          "selected": [
+            4096,
+            3
+          ],
+          "regret": 0.0
+        }
+      },
+      {
+        "ceiling_bytes": 268435464,
+        "oracle": [
+          4096,
+          3
+        ],
+        "uncoupled": {
+          "selected": [
+            4096,
+            3
+          ],
+          "regret": 0.0
+        },
+        "width_aware": {
+          "selected": [
+            4096,
+            3
+          ],
+          "regret": 0.0
+        }
+      },
+      {
+        "ceiling_bytes": 281018376,
+        "oracle": [
+          4096,
+          3
+        ],
+        "uncoupled": {
+          "selected": [
+            4096,
+            3
+          ],
+          "regret": 0.0
+        },
+        "width_aware": {
+          "selected": [
+            4096,
+            3
+          ],
+          "regret": 0.0
+        }
+      },
+      {
+        "ceiling_bytes": 293601288,
+        "oracle": [
+          4096,
+          4
+        ],
+        "uncoupled": {
+          "selected": [
+            4096,
+            4
+          ],
+          "regret": 0.0
+        },
+        "width_aware": {
+          "selected": [
+            4096,
+            4
+          ],
+          "regret": 0.0
+        }
+      },
+      {
+        "ceiling_bytes": 318767112,
+        "oracle": [
+          4096,
+          4
+        ],
+        "uncoupled": {
+          "selected": [
+            4096,
+            4
+          ],
+          "regret": 0.0
+        },
+        "width_aware": {
+          "selected": [
+            4096,
+            4
+          ],
+          "regret": 0.0
+        }
+      },
+      {
+        "ceiling_bytes": 452984840,
+        "oracle": [
+          8192,
+          3
+        ],
+        "uncoupled": {
+          "selected": [
+            8192,
+            3
+          ],
+          "regret": 0.0
+        },
+        "width_aware": {
+          "selected": [
+            8192,
+            3
+          ],
+          "regret": 0.0
+        }
+      },
+      {
+        "ceiling_bytes": 536870920,
+        "oracle": [
+          8192,
+          3
+        ],
+        "uncoupled": {
+          "selected": [
+            8192,
+            3
+          ],
+          "regret": 0.0
+        },
+        "width_aware": {
+          "selected": [
+            8192,
+            3
+          ],
+          "regret": 0.0
+        }
+      },
+      {
+        "ceiling_bytes": 562036744,
+        "oracle": [
+          8192,
+          3
+        ],
+        "uncoupled": {
+          "selected": [
+            8192,
+            3
+          ],
+          "regret": 0.0
+        },
+        "width_aware": {
+          "selected": [
+            8192,
+            3
+          ],
+          "regret": 0.0
+        }
+      },
+      {
+        "ceiling_bytes": 587202568,
+        "oracle": [
+          8192,
+          4
+        ],
+        "uncoupled": {
+          "selected": [
+            8192,
+            4
+          ],
+          "regret": 0.0
+        },
+        "width_aware": {
+          "selected": [
+            8192,
+            4
+          ],
+          "regret": 0.0
+        }
+      },
+      {
+        "ceiling_bytes": 1073741832,
+        "oracle": [
+          8192,
+          4
+        ],
+        "uncoupled": {
+          "selected": [
+            8192,
+            4
+          ],
+          "regret": 0.0
+        },
+        "width_aware": {
+          "selected": [
+            8192,
+            4
+          ],
+          "regret": 0.0
+        }
+      },
+      {
+        "ceiling_bytes": 1124073480,
+        "oracle": [
+          8192,
+          8
+        ],
+        "uncoupled": {
+          "selected": [
+            8192,
+            8
+          ],
+          "regret": 0.0
+        },
+        "width_aware": {
+          "selected": [
+            8192,
+            8
+          ],
+          "regret": 0.0
+        }
+      },
+      {
+        "ceiling_bytes": 2147483656,
+        "oracle": [
+          8192,
+          16
+        ],
+        "uncoupled": {
+          "selected": [
+            8192,
+            8
+          ],
+          "regret": 0.00028062984347343445
+        },
+        "width_aware": {
+          "selected": [
+            8192,
+            8
+          ],
+          "regret": 0.00028062984347343445
+        }
+      }
+    ],
+    "scores": {
+      "uncoupled": {
+        "n": 50,
+        "exact": 49,
+        "mean_regret": 5.6125968694686886e-06,
+        "max_regret": 0.00028062984347343445
+      },
+      "width_aware": {
+        "n": 50,
+        "exact": 49,
+        "mean_regret": 5.6125968694686886e-06,
+        "max_regret": 0.00028062984347343445
+      }
+    },
+    "tie_break": "Predicted loss, encoded bytes, bitwidth, retained width."
+  },
+  "documents": {
+    "ids": {
+      "v2_q05b_8k": [
+        [
+          "narrativeqa",
+          0
+        ],
+        [
+          "narrativeqa",
+          1
+        ],
+        [
+          "narrativeqa",
+          3
+        ],
+        [
+          "narrativeqa",
+          4
+        ],
+        [
+          "narrativeqa",
+          5
+        ],
+        [
+          "narrativeqa",
+          6
+        ],
+        [
+          "gov_report",
+          0
+        ],
+        [
+          "gov_report",
+          1
+        ],
+        [
+          "gov_report",
+          2
+        ],
+        [
+          "gov_report",
+          3
+        ],
+        [
+          "gov_report",
+          4
+        ],
+        [
+          "gov_report",
+          7
+        ],
+        [
+          "qasper",
+          13
+        ],
+        [
+          "qasper",
+          15
+        ],
+        [
+          "qasper",
+          16
+        ],
+        [
+          "qasper",
+          27
+        ],
+        [
+          "qasper",
+          35
+        ],
+        [
+          "qasper",
+          54
+        ],
+        [
+          "hotpotqa",
+          0
+        ],
+        [
+          "hotpotqa",
+          1
+        ],
+        [
+          "hotpotqa",
+          2
+        ],
+        [
+          "hotpotqa",
+          3
+        ],
+        [
+          "hotpotqa",
+          4
+        ],
+        [
+          "hotpotqa",
+          5
+        ]
+      ],
+      "v2_q15b_8k": [
+        [
+          "narrativeqa",
+          0
+        ],
+        [
+          "narrativeqa",
+          1
+        ],
+        [
+          "narrativeqa",
+          3
+        ],
+        [
+          "narrativeqa",
+          4
+        ],
+        [
+          "narrativeqa",
+          5
+        ],
+        [
+          "narrativeqa",
+          6
+        ],
+        [
+          "gov_report",
+          0
+        ],
+        [
+          "gov_report",
+          1
+        ],
+        [
+          "gov_report",
+          2
+        ],
+        [
+          "gov_report",
+          3
+        ],
+        [
+          "gov_report",
+          4
+        ],
+        [
+          "gov_report",
+          7
+        ],
+        [
+          "qasper",
+          13
+        ],
+        [
+          "qasper",
+          15
+        ],
+        [
+          "qasper",
+          16
+        ],
+        [
+          "qasper",
+          27
+        ],
+        [
+          "qasper",
+          35
+        ],
+        [
+          "qasper",
+          54
+        ],
+        [
+          "hotpotqa",
+          0
+        ],
+        [
+          "hotpotqa",
+          1
+        ],
+        [
+          "hotpotqa",
+          2
+        ],
+        [
+          "hotpotqa",
+          3
+        ],
+        [
+          "hotpotqa",
+          4
+        ],
+        [
+          "hotpotqa",
+          5
+        ]
+      ],
+      "v2_q3b_8k": [
+        [
+          "narrativeqa",
+          0
+        ],
+        [
+          "narrativeqa",
+          1
+        ],
+        [
+          "narrativeqa",
+          3
+        ],
+        [
+          "narrativeqa",
+          4
+        ],
+        [
+          "narrativeqa",
+          5
+        ],
+        [
+          "narrativeqa",
+          6
+        ],
+        [
+          "gov_report",
+          0
+        ],
+        [
+          "gov_report",
+          1
+        ],
+        [
+          "gov_report",
+          2
+        ],
+        [
+          "gov_report",
+          3
+        ],
+        [
+          "gov_report",
+          4
+        ],
+        [
+          "gov_report",
+          7
+        ],
+        [
+          "qasper",
+          13
+        ],
+        [
+          "qasper",
+          15
+        ],
+        [
+          "qasper",
+          16
+        ],
+        [
+          "qasper",
+          27
+        ],
+        [
+          "qasper",
+          35
+        ],
+        [
+          "qasper",
+          54
+        ],
+        [
+          "hotpotqa",
+          0
+        ],
+        [
+          "hotpotqa",
+          1
+        ],
+        [
+          "hotpotqa",
+          2
+        ],
+        [
+          "hotpotqa",
+          3
+        ],
+        [
+          "hotpotqa",
+          4
+        ],
+        [
+          "hotpotqa",
+          5
+        ]
+      ],
+      "v2_q7b_8k": [
+        [
+          "narrativeqa",
+          0
+        ],
+        [
+          "narrativeqa",
+          1
+        ],
+        [
+          "narrativeqa",
+          3
+        ],
+        [
+          "narrativeqa",
+          4
+        ],
+        [
+          "narrativeqa",
+          5
+        ],
+        [
+          "narrativeqa",
+          6
+        ],
+        [
+          "gov_report",
+          0
+        ],
+        [
+          "gov_report",
+          1
+        ],
+        [
+          "gov_report",
+          2
+        ],
+        [
+          "gov_report",
+          3
+        ],
+        [
+          "gov_report",
+          4
+        ],
+        [
+          "gov_report",
+          7
+        ],
+        [
+          "qasper",
+          13
+        ],
+        [
+          "qasper",
+          15
+        ],
+        [
+          "qasper",
+          16
+        ],
+        [
+          "qasper",
+          27
+        ],
+        [
+          "qasper",
+          35
+        ],
+        [
+          "qasper",
+          54
+        ],
+        [
+          "hotpotqa",
+          0
+        ],
+        [
+          "hotpotqa",
+          1
+        ],
+        [
+          "hotpotqa",
+          2
+        ],
+        [
+          "hotpotqa",
+          3
+        ],
+        [
+          "hotpotqa",
+          4
+        ],
+        [
+          "hotpotqa",
+          5
+        ]
+      ],
+      "v2_q14b_8k": [
+        [
+          "narrativeqa",
+          0
+        ],
+        [
+          "narrativeqa",
+          1
+        ],
+        [
+          "narrativeqa",
+          3
+        ],
+        [
+          "narrativeqa",
+          4
+        ],
+        [
+          "narrativeqa",
+          5
+        ],
+        [
+          "narrativeqa",
+          6
+        ],
+        [
+          "gov_report",
+          0
+        ],
+        [
+          "gov_report",
+          1
+        ],
+        [
+          "gov_report",
+          2
+        ],
+        [
+          "gov_report",
+          3
+        ],
+        [
+          "gov_report",
+          4
+        ],
+        [
+          "gov_report",
+          7
+        ],
+        [
+          "qasper",
+          13
+        ],
+        [
+          "qasper",
+          15
+        ],
+        [
+          "qasper",
+          16
+        ],
+        [
+          "qasper",
+          27
+        ],
+        [
+          "qasper",
+          35
+        ],
+        [
+          "qasper",
+          54
+        ],
+        [
+          "hotpotqa",
+          0
+        ],
+        [
+          "hotpotqa",
+          1
+        ],
+        [
+          "hotpotqa",
+          2
+        ],
+        [
+          "hotpotqa",
+          3
+        ],
+        [
+          "hotpotqa",
+          4
+        ],
+        [
+          "hotpotqa",
+          5
+        ]
+      ],
+      "v2_q32b_8k": [
+        [
+          "narrativeqa",
+          0
+        ],
+        [
+          "narrativeqa",
+          1
+        ],
+        [
+          "narrativeqa",
+          3
+        ],
+        [
+          "narrativeqa",
+          4
+        ],
+        [
+          "gov_report",
+          0
+        ],
+        [
+          "gov_report",
+          1
+        ],
+        [
+          "gov_report",
+          2
+        ],
+        [
+          "gov_report",
+          3
+        ],
+        [
+          "qasper",
+          13
+        ],
+        [
+          "qasper",
+          15
+        ],
+        [
+          "qasper",
+          16
+        ],
+        [
+          "qasper",
+          27
+        ],
+        [
+          "hotpotqa",
+          0
+        ],
+        [
+          "hotpotqa",
+          1
+        ],
+        [
+          "hotpotqa",
+          2
+        ],
+        [
+          "hotpotqa",
+          3
+        ]
+      ]
+    },
+    "training_documents_per_checkpoint": 24,
+    "test_documents": 16,
+    "shared_with_each_training_checkpoint": 16
+  }
 }

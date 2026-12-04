@@ -54,4 +54,4 @@ python experiments/hw_tpot_benchmark.py --models "$MODEL" \
 
 ## Frozen 32B compression forecast
 
-`data/forecast_components.json` separates uncompressed loss, compression penalty, position loss and quantization increments. Each predicted penalty subtracts the forecast’s own Full BF16 value. `analysis/forecast.py` reports these errors from the stored predictions and contains the original smaller-model fitting procedures. The replay command also reports the component errors.
+`data/forecast_components.json` separates uncompressed loss, compression penalty, position loss and quantization increments. Each predicted penalty subtracts the forecast’s own Full BF16 value. `analysis/forecast.py` reports these errors from the stored predictions and contains the original smaller-model fitting procedures. The replay command also reports the component errors and budget choices at the 50 measured byte charges. The scalar file records which documents are shared across the training and test checkpoints.

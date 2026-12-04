@@ -86,10 +86,37 @@ def fit_model_b(N, M, b, L, kb, y):
         "r2_train": float(1.0 - mse / np.var(y)), "rmse_train": float(np.sqrt(mse)),
     }
 
+def rank_configurations(candidates):
+    """Sort the existing measured byte charges; introduce no new budget grid."""
+    candidates = sorted(candidates, key=lambda r: r["bytes"])
+    records = []
+    for candidate in candidates:
+        feasible = [r for r in candidates if r["bytes"] <= candidate["bytes"]]
+        choices = {key: min(feasible, key=lambda r: (r[key], r["bytes"], r["bits"], r["slots"]))
+                   for key in ("observed", *MODELS)}
+        oracle = choices["observed"]
+        record = dict(ceiling_bytes=candidate["bytes"], oracle=[oracle["slots"], oracle["bits"]])
+        for model in MODELS:
+            selected = choices[model]
+            record[model] = dict(selected=[selected["slots"], selected["bits"]],
+                                 regret=selected["observed"] - oracle["observed"])
+        records.append(record)
+    scores = {}
+    for model in MODELS:
+        regrets = [r[model]["regret"] for r in records]
+        scores[model] = dict(n=len(records), exact=sum(r[model]["selected"] == r["oracle"] for r in records),
+                             mean_regret=sum(regrets) / len(regrets), max_regret=max(regrets))
+    return dict(candidates=candidates, records=records, scores=scores,
+                tie_break="Predicted loss, encoded bytes, bitwidth, retained width.")
+
+
 def main():
     path = Path(__file__).resolve().parents[1] / "data/frozen32b.json"
     report = summarize(json.loads(path.read_text()))
-    print(json.dumps({key: report[key] for key in ("full_signed_errors", "scores", "penalty_rmse_reduction")}, indent=2))
+    components = json.loads((path.parent / "forecast_components.json").read_text())
+    output = {key: report[key] for key in ("full_signed_errors", "scores", "penalty_rmse_reduction")}
+    output["allocation"] = rank_configurations(components["allocation"]["candidates"])["scores"]
+    print(json.dumps(output, indent=2))
 
 
 if __name__ == "__main__":

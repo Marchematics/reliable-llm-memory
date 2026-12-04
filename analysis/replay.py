@@ -5,7 +5,7 @@ from collections import defaultdict
 from pathlib import Path
 import numpy as np
 from scaling import excess_prediction, loss_score
-from forecast import summarize
+from forecast import summarize, rank_configurations
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -39,6 +39,8 @@ def main():
         predicted=np.array([p[key] for p in points])
         result["frozen32b"][key]=loss_score(observed,predicted)|{"mre_pct":float(100*np.mean(np.abs(predicted-observed)/observed))}
     result["frozen32b_components"] = summarize(frozen)["scores"]
+    components = json.loads((ROOT/"data/forecast_components.json").read_text())
+    result["frozen32b_allocation"] = rank_configurations(components["allocation"]["candidates"])["scores"]
     print(json.dumps(result,indent=2))
 
 if __name__=="__main__":
