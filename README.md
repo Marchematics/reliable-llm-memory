@@ -47,3 +47,7 @@ python experiments/recurrent_paradigm_eval.py --model "$RECURRENT_MODEL" \
 python experiments/hw_tpot_benchmark.py --models "$MODEL" \
   --ctx-len 8192 --decode-steps 32 --memory-fraction 0.94 --out runs/hardware
 ```
+
+## Extended loss measurements
+
+`data/extended_surfaces.json` contains the 25 Qwen, Llama and Mistral-Nemo loss grids, including code contexts and 48K prompts. `data/extended_fits.json` contains their individual KL fits, the six-scale complete-loss fit, length-variable comparisons and retrospective scale holdouts. `analysis/extended_scaling.py` implements the original fitting functions. Each row retains its document count and context length.
