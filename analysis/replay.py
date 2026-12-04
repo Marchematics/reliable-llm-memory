@@ -38,7 +38,8 @@ def main():
     for key in ("uncoupled","width_aware"):
         predicted=np.array([p[key] for p in points])
         result["frozen32b"][key]=loss_score(observed,predicted)|{"mre_pct":float(100*np.mean(np.abs(predicted-observed)/observed))}
-    result["frozen32b_components"] = summarize(frozen)["scores"]
+    reference = next(s for s in json.loads((ROOT/"data/extended_surfaces.json").read_text()) if s["job"] == "v2_q14b_8k")
+    result["frozen32b_components"] = summarize(frozen, reference)["scores"]
     components = json.loads((ROOT/"data/forecast_components.json").read_text())
     result["frozen32b_allocation"] = rank_configurations(components["allocation"]["candidates"])["scores"]
     print(json.dumps(result,indent=2))
