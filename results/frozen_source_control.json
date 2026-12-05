@@ -1,0 +1,5144 @@
+{
+  "fitting": false,
+  "metrics": {
+    "coupled": {
+      "budget": {
+        "choices": [
+          {
+            "ceiling_bytes": 350216,
+            "oracle": [
+              64,
+              2
+            ],
+            "regret": 0.0,
+            "selected": [
+              64,
+              2
+            ]
+          },
+          {
+            "ceiling_bytes": 497672,
+            "oracle": [
+              64,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              64,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 645128,
+            "oracle": [
+              64,
+              4
+            ],
+            "regret": 0.0,
+            "selected": [
+              64,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 700424,
+            "oracle": [
+              64,
+              4
+            ],
+            "regret": 0.0,
+            "selected": [
+              64,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 995336,
+            "oracle": [
+              128,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              128,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 1234952,
+            "oracle": [
+              128,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              128,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 1290248,
+            "oracle": [
+              128,
+              4
+            ],
+            "regret": 0.0,
+            "selected": [
+              128,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 1400840,
+            "oracle": [
+              128,
+              4
+            ],
+            "regret": 0.0,
+            "selected": [
+              128,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 1990664,
+            "oracle": [
+              256,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              256,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 2101256,
+            "oracle": [
+              256,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              256,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 2359304,
+            "oracle": [
+              256,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              256,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 2469896,
+            "oracle": [
+              256,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              256,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 2580488,
+            "oracle": [
+              256,
+              4
+            ],
+            "regret": 0.0,
+            "selected": [
+              256,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 2801672,
+            "oracle": [
+              256,
+              4
+            ],
+            "regret": 0.0,
+            "selected": [
+              256,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 2985992,
+            "oracle": [
+              384,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              384,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 3870728,
+            "oracle": [
+              384,
+              4
+            ],
+            "regret": 0.0,
+            "selected": [
+              384,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 3981320,
+            "oracle": [
+              512,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              512,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 4202504,
+            "oracle": [
+              512,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              512,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 4718600,
+            "oracle": [
+              512,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              512,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 4939784,
+            "oracle": [
+              512,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              512,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 5160968,
+            "oracle": [
+              512,
+              4
+            ],
+            "regret": 0.0,
+            "selected": [
+              512,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 5603336,
+            "oracle": [
+              512,
+              4
+            ],
+            "regret": 0.0,
+            "selected": [
+              512,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 5971976,
+            "oracle": [
+              768,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              768,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 7409672,
+            "oracle": [
+              768,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              768,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 7741448,
+            "oracle": [
+              768,
+              4
+            ],
+            "regret": 0.0,
+            "selected": [
+              768,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 7962632,
+            "oracle": [
+              1024,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              1024,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 9437192,
+            "oracle": [
+              1024,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              1024,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 9879560,
+            "oracle": [
+              1024,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              1024,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 10321928,
+            "oracle": [
+              1024,
+              4
+            ],
+            "regret": 0.0,
+            "selected": [
+              1024,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 11206664,
+            "oracle": [
+              1024,
+              4
+            ],
+            "regret": 0.0,
+            "selected": [
+              1024,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 14155784,
+            "oracle": [
+              1024,
+              4
+            ],
+            "regret": 0.0,
+            "selected": [
+              1024,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 14819336,
+            "oracle": [
+              1024,
+              4
+            ],
+            "regret": 0.0,
+            "selected": [
+              1024,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 15925256,
+            "oracle": [
+              2048,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              2048,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 18874376,
+            "oracle": [
+              2048,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              2048,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 19759112,
+            "oracle": [
+              2048,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              2048,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 20643848,
+            "oracle": [
+              2048,
+              4
+            ],
+            "regret": 0.0,
+            "selected": [
+              2048,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 22413320,
+            "oracle": [
+              2048,
+              4
+            ],
+            "regret": 0.0,
+            "selected": [
+              2048,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 28311560,
+            "oracle": [
+              2048,
+              4
+            ],
+            "regret": 0.0,
+            "selected": [
+              2048,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 31850504,
+            "oracle": [
+              4096,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              4096,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 37748744,
+            "oracle": [
+              4096,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              4096,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 39518216,
+            "oracle": [
+              4096,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              4096,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 41287688,
+            "oracle": [
+              4096,
+              4
+            ],
+            "regret": 0.0,
+            "selected": [
+              4096,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 44826632,
+            "oracle": [
+              4096,
+              4
+            ],
+            "regret": 0.0,
+            "selected": [
+              4096,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 63701000,
+            "oracle": [
+              8192,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              8192,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 75497480,
+            "oracle": [
+              8192,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              8192,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 79036424,
+            "oracle": [
+              8192,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              8192,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 82575368,
+            "oracle": [
+              8192,
+              4
+            ],
+            "regret": 0.0,
+            "selected": [
+              8192,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 150994952,
+            "oracle": [
+              8192,
+              4
+            ],
+            "regret": 0.0,
+            "selected": [
+              8192,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 158072840,
+            "oracle": [
+              8192,
+              4
+            ],
+            "regret": 0.00032364577054977417,
+            "selected": [
+              8192,
+              8
+            ]
+          },
+          {
+            "ceiling_bytes": 301989896,
+            "oracle": [
+              8192,
+              4
+            ],
+            "regret": 0.0006104335188865662,
+            "selected": [
+              8192,
+              16
+            ]
+          }
+        ],
+        "exact": 48,
+        "max_regret_millinats": 0.6104335188865662,
+        "mean_regret_millinats": 0.018681585788726807,
+        "n": 50
+      },
+      "complete_nll": {
+        "mae": 0.08804824792125068,
+        "mre_pct": 4.238756102071136,
+        "n": 50,
+        "r2": 0.7151906905473107,
+        "rmse": 0.11311482858262754
+      },
+      "compression_penalty": {
+        "mae": 0.1922350437333324,
+        "mre_pct": 57.87592876019766,
+        "n": 49,
+        "r2": -0.10919649340009152,
+        "rmse": 0.21827835975376553
+      },
+      "coverage": {
+        "mae": 0.20868667129798668,
+        "mre_pct": 54.59296964335518,
+        "n": 9,
+        "r2": -0.5442864868784445,
+        "rmse": 0.22863156715576272
+      },
+      "same_width_quantization": {
+        "mae": 0.007029649513518366,
+        "mre_pct": 168.5285497755007,
+        "n": 40,
+        "r2": 0.9493689380087665,
+        "rmse": 0.012619875412159493
+      }
+    },
+    "coverage_by_N": {
+      "budget": {
+        "choices": [
+          {
+            "ceiling_bytes": 350216,
+            "oracle": [
+              64,
+              2
+            ],
+            "regret": 0.0,
+            "selected": [
+              64,
+              2
+            ]
+          },
+          {
+            "ceiling_bytes": 497672,
+            "oracle": [
+              64,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              64,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 645128,
+            "oracle": [
+              64,
+              4
+            ],
+            "regret": 0.0,
+            "selected": [
+              64,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 700424,
+            "oracle": [
+              64,
+              4
+            ],
+            "regret": 0.0,
+            "selected": [
+              64,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 995336,
+            "oracle": [
+              128,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              128,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 1234952,
+            "oracle": [
+              128,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              128,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 1290248,
+            "oracle": [
+              128,
+              4
+            ],
+            "regret": 0.0,
+            "selected": [
+              128,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 1400840,
+            "oracle": [
+              128,
+              4
+            ],
+            "regret": 0.0,
+            "selected": [
+              128,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 1990664,
+            "oracle": [
+              256,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              256,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 2101256,
+            "oracle": [
+              256,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              256,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 2359304,
+            "oracle": [
+              256,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              256,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 2469896,
+            "oracle": [
+              256,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              256,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 2580488,
+            "oracle": [
+              256,
+              4
+            ],
+            "regret": 0.0,
+            "selected": [
+              256,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 2801672,
+            "oracle": [
+              256,
+              4
+            ],
+            "regret": 0.0,
+            "selected": [
+              256,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 2985992,
+            "oracle": [
+              384,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              384,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 3870728,
+            "oracle": [
+              384,
+              4
+            ],
+            "regret": 0.0,
+            "selected": [
+              384,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 3981320,
+            "oracle": [
+              512,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              512,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 4202504,
+            "oracle": [
+              512,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              512,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 4718600,
+            "oracle": [
+              512,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              512,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 4939784,
+            "oracle": [
+              512,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              512,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 5160968,
+            "oracle": [
+              512,
+              4
+            ],
+            "regret": 0.0,
+            "selected": [
+              512,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 5603336,
+            "oracle": [
+              512,
+              4
+            ],
+            "regret": 0.0,
+            "selected": [
+              512,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 5971976,
+            "oracle": [
+              768,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              768,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 7409672,
+            "oracle": [
+              768,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              768,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 7741448,
+            "oracle": [
+              768,
+              4
+            ],
+            "regret": 0.0,
+            "selected": [
+              768,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 7962632,
+            "oracle": [
+              1024,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              1024,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 9437192,
+            "oracle": [
+              1024,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              1024,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 9879560,
+            "oracle": [
+              1024,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              1024,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 10321928,
+            "oracle": [
+              1024,
+              4
+            ],
+            "regret": 0.0,
+            "selected": [
+              1024,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 11206664,
+            "oracle": [
+              1024,
+              4
+            ],
+            "regret": 0.0,
+            "selected": [
+              1024,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 14155784,
+            "oracle": [
+              1024,
+              4
+            ],
+            "regret": 0.0,
+            "selected": [
+              1024,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 14819336,
+            "oracle": [
+              1024,
+              4
+            ],
+            "regret": 0.0,
+            "selected": [
+              1024,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 15925256,
+            "oracle": [
+              2048,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              2048,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 18874376,
+            "oracle": [
+              2048,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              2048,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 19759112,
+            "oracle": [
+              2048,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              2048,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 20643848,
+            "oracle": [
+              2048,
+              4
+            ],
+            "regret": 0.0,
+            "selected": [
+              2048,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 22413320,
+            "oracle": [
+              2048,
+              4
+            ],
+            "regret": 0.0,
+            "selected": [
+              2048,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 28311560,
+            "oracle": [
+              2048,
+              4
+            ],
+            "regret": 0.0,
+            "selected": [
+              2048,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 31850504,
+            "oracle": [
+              4096,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              4096,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 37748744,
+            "oracle": [
+              4096,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              4096,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 39518216,
+            "oracle": [
+              4096,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              4096,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 41287688,
+            "oracle": [
+              4096,
+              4
+            ],
+            "regret": 0.0,
+            "selected": [
+              4096,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 44826632,
+            "oracle": [
+              4096,
+              4
+            ],
+            "regret": 0.0,
+            "selected": [
+              4096,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 63701000,
+            "oracle": [
+              8192,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              8192,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 75497480,
+            "oracle": [
+              8192,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              8192,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 79036424,
+            "oracle": [
+              8192,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              8192,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 82575368,
+            "oracle": [
+              8192,
+              4
+            ],
+            "regret": 0.0,
+            "selected": [
+              8192,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 150994952,
+            "oracle": [
+              8192,
+              4
+            ],
+            "regret": 0.0,
+            "selected": [
+              8192,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 158072840,
+            "oracle": [
+              8192,
+              4
+            ],
+            "regret": 0.00032364577054977417,
+            "selected": [
+              8192,
+              8
+            ]
+          },
+          {
+            "ceiling_bytes": 301989896,
+            "oracle": [
+              8192,
+              4
+            ],
+            "regret": 0.0006104335188865662,
+            "selected": [
+              8192,
+              16
+            ]
+          }
+        ],
+        "exact": 48,
+        "max_regret_millinats": 0.6104335188865662,
+        "mean_regret_millinats": 0.018681585788726807,
+        "n": 50
+      },
+      "complete_nll": {
+        "mae": 0.09181732666396704,
+        "mre_pct": 4.41994370347863,
+        "n": 50,
+        "r2": 0.690003104345891,
+        "rmse": 0.11801062859598126
+      },
+      "compression_penalty": {
+        "mae": 0.2018085243117052,
+        "mre_pct": 61.362302802328884,
+        "n": 49,
+        "r2": -0.2192820454479325,
+        "rmse": 0.2288540102144838
+      },
+      "coverage": {
+        "mae": 0.2195389494696676,
+        "mre_pct": 57.86228205684934,
+        "n": 9,
+        "r2": -0.7022650694158696,
+        "rmse": 0.24004123436121744
+      },
+      "same_width_quantization": {
+        "mae": 0.007112528337704848,
+        "mre_pct": 181.4931390259186,
+        "n": 40,
+        "r2": 0.9492606378012339,
+        "rmse": 0.012633365204680034
+      }
+    },
+    "hybrid_nearest": {
+      "budget": {
+        "choices": [
+          {
+            "ceiling_bytes": 350216,
+            "oracle": [
+              64,
+              2
+            ],
+            "regret": 0.0,
+            "selected": [
+              64,
+              2
+            ]
+          },
+          {
+            "ceiling_bytes": 497672,
+            "oracle": [
+              64,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              64,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 645128,
+            "oracle": [
+              64,
+              4
+            ],
+            "regret": 0.0,
+            "selected": [
+              64,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 700424,
+            "oracle": [
+              64,
+              4
+            ],
+            "regret": 0.0,
+            "selected": [
+              64,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 995336,
+            "oracle": [
+              128,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              128,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 1234952,
+            "oracle": [
+              128,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              128,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 1290248,
+            "oracle": [
+              128,
+              4
+            ],
+            "regret": 0.0,
+            "selected": [
+              128,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 1400840,
+            "oracle": [
+              128,
+              4
+            ],
+            "regret": 0.0,
+            "selected": [
+              128,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 1990664,
+            "oracle": [
+              256,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              256,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 2101256,
+            "oracle": [
+              256,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              256,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 2359304,
+            "oracle": [
+              256,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              256,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 2469896,
+            "oracle": [
+              256,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              256,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 2580488,
+            "oracle": [
+              256,
+              4
+            ],
+            "regret": 0.0,
+            "selected": [
+              256,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 2801672,
+            "oracle": [
+              256,
+              4
+            ],
+            "regret": 0.0,
+            "selected": [
+              256,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 2985992,
+            "oracle": [
+              384,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              384,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 3870728,
+            "oracle": [
+              384,
+              4
+            ],
+            "regret": 0.0,
+            "selected": [
+              384,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 3981320,
+            "oracle": [
+              512,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              512,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 4202504,
+            "oracle": [
+              512,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              512,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 4718600,
+            "oracle": [
+              512,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              512,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 4939784,
+            "oracle": [
+              512,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              512,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 5160968,
+            "oracle": [
+              512,
+              4
+            ],
+            "regret": 0.0,
+            "selected": [
+              512,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 5603336,
+            "oracle": [
+              512,
+              4
+            ],
+            "regret": 0.0,
+            "selected": [
+              512,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 5971976,
+            "oracle": [
+              768,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              768,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 7409672,
+            "oracle": [
+              768,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              768,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 7741448,
+            "oracle": [
+              768,
+              4
+            ],
+            "regret": 0.0,
+            "selected": [
+              768,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 7962632,
+            "oracle": [
+              1024,
+              3
+            ],
+            "regret": 0.0385461300611496,
+            "selected": [
+              768,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 9437192,
+            "oracle": [
+              1024,
+              3
+            ],
+            "regret": 0.0385461300611496,
+            "selected": [
+              768,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 9879560,
+            "oracle": [
+              1024,
+              3
+            ],
+            "regret": 0.0385461300611496,
+            "selected": [
+              768,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 10321928,
+            "oracle": [
+              1024,
+              4
+            ],
+            "regret": 0.0,
+            "selected": [
+              1024,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 11206664,
+            "oracle": [
+              1024,
+              4
+            ],
+            "regret": 0.0,
+            "selected": [
+              1024,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 14155784,
+            "oracle": [
+              1024,
+              4
+            ],
+            "regret": 0.0,
+            "selected": [
+              1024,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 14819336,
+            "oracle": [
+              1024,
+              4
+            ],
+            "regret": 0.0,
+            "selected": [
+              1024,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 15925256,
+            "oracle": [
+              2048,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              2048,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 18874376,
+            "oracle": [
+              2048,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              2048,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 19759112,
+            "oracle": [
+              2048,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              2048,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 20643848,
+            "oracle": [
+              2048,
+              4
+            ],
+            "regret": 0.0,
+            "selected": [
+              2048,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 22413320,
+            "oracle": [
+              2048,
+              4
+            ],
+            "regret": 0.0,
+            "selected": [
+              2048,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 28311560,
+            "oracle": [
+              2048,
+              4
+            ],
+            "regret": 0.0,
+            "selected": [
+              2048,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 31850504,
+            "oracle": [
+              4096,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              4096,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 37748744,
+            "oracle": [
+              4096,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              4096,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 39518216,
+            "oracle": [
+              4096,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              4096,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 41287688,
+            "oracle": [
+              4096,
+              4
+            ],
+            "regret": 0.0,
+            "selected": [
+              4096,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 44826632,
+            "oracle": [
+              4096,
+              4
+            ],
+            "regret": 0.0,
+            "selected": [
+              4096,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 63701000,
+            "oracle": [
+              8192,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              8192,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 75497480,
+            "oracle": [
+              8192,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              8192,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 79036424,
+            "oracle": [
+              8192,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              8192,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 82575368,
+            "oracle": [
+              8192,
+              4
+            ],
+            "regret": 0.0,
+            "selected": [
+              8192,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 150994952,
+            "oracle": [
+              8192,
+              4
+            ],
+            "regret": 0.0,
+            "selected": [
+              8192,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 158072840,
+            "oracle": [
+              8192,
+              4
+            ],
+            "regret": 0.00032364577054977417,
+            "selected": [
+              8192,
+              8
+            ]
+          },
+          {
+            "ceiling_bytes": 301989896,
+            "oracle": [
+              8192,
+              4
+            ],
+            "regret": 0.0006104335188865662,
+            "selected": [
+              8192,
+              16
+            ]
+          }
+        ],
+        "exact": 45,
+        "max_regret_millinats": 38.5461300611496,
+        "mean_regret_millinats": 2.3314493894577026,
+        "n": 50
+      },
+      "complete_nll": {
+        "mae": 0.08743699401414051,
+        "mre_pct": 4.215695908620131,
+        "n": 50,
+        "r2": 0.7122975853724505,
+        "rmse": 0.11368788960402688
+      },
+      "compression_penalty": {
+        "mae": 0.1841554044156661,
+        "mre_pct": 74.95199114627667,
+        "n": 49,
+        "r2": -0.0234025473082633,
+        "rmse": 0.20966680848109032
+      },
+      "coverage": {
+        "mae": 0.21245686047607026,
+        "mre_pct": 57.367420055623285,
+        "n": 9,
+        "r2": -0.5786913124850777,
+        "rmse": 0.23116435469604166
+      },
+      "same_width_quantization": {
+        "mae": 0.01695357927431662,
+        "mre_pct": 321.4042526450895,
+        "n": 40,
+        "r2": 0.7565835806020864,
+        "rmse": 0.027670785251198326
+      }
+    },
+    "nearest_checkpoint_curve": {
+      "budget": {
+        "choices": [
+          {
+            "ceiling_bytes": 350216,
+            "oracle": [
+              64,
+              2
+            ],
+            "regret": 0.0,
+            "selected": [
+              64,
+              2
+            ]
+          },
+          {
+            "ceiling_bytes": 497672,
+            "oracle": [
+              64,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              64,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 645128,
+            "oracle": [
+              64,
+              4
+            ],
+            "regret": 0.0,
+            "selected": [
+              64,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 700424,
+            "oracle": [
+              64,
+              4
+            ],
+            "regret": 0.0,
+            "selected": [
+              64,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 995336,
+            "oracle": [
+              128,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              128,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 1234952,
+            "oracle": [
+              128,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              128,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 1290248,
+            "oracle": [
+              128,
+              4
+            ],
+            "regret": 0.0,
+            "selected": [
+              128,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 1400840,
+            "oracle": [
+              128,
+              4
+            ],
+            "regret": 0.0,
+            "selected": [
+              128,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 1990664,
+            "oracle": [
+              256,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              256,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 2101256,
+            "oracle": [
+              256,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              256,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 2359304,
+            "oracle": [
+              256,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              256,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 2469896,
+            "oracle": [
+              256,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              256,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 2580488,
+            "oracle": [
+              256,
+              4
+            ],
+            "regret": 0.0,
+            "selected": [
+              256,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 2801672,
+            "oracle": [
+              256,
+              4
+            ],
+            "regret": 0.0,
+            "selected": [
+              256,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 2985992,
+            "oracle": [
+              384,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              384,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 3870728,
+            "oracle": [
+              384,
+              4
+            ],
+            "regret": 0.0,
+            "selected": [
+              384,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 3981320,
+            "oracle": [
+              512,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              512,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 4202504,
+            "oracle": [
+              512,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              512,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 4718600,
+            "oracle": [
+              512,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              512,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 4939784,
+            "oracle": [
+              512,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              512,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 5160968,
+            "oracle": [
+              512,
+              4
+            ],
+            "regret": 0.0,
+            "selected": [
+              512,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 5603336,
+            "oracle": [
+              512,
+              4
+            ],
+            "regret": 0.0,
+            "selected": [
+              512,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 5971976,
+            "oracle": [
+              768,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              768,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 7409672,
+            "oracle": [
+              768,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              768,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 7741448,
+            "oracle": [
+              768,
+              4
+            ],
+            "regret": 0.0,
+            "selected": [
+              768,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 7962632,
+            "oracle": [
+              1024,
+              3
+            ],
+            "regret": 0.0385461300611496,
+            "selected": [
+              768,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 9437192,
+            "oracle": [
+              1024,
+              3
+            ],
+            "regret": 0.0385461300611496,
+            "selected": [
+              768,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 9879560,
+            "oracle": [
+              1024,
+              3
+            ],
+            "regret": 0.0385461300611496,
+            "selected": [
+              768,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 10321928,
+            "oracle": [
+              1024,
+              4
+            ],
+            "regret": 0.0,
+            "selected": [
+              1024,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 11206664,
+            "oracle": [
+              1024,
+              4
+            ],
+            "regret": 0.0,
+            "selected": [
+              1024,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 14155784,
+            "oracle": [
+              1024,
+              4
+            ],
+            "regret": 0.0,
+            "selected": [
+              1024,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 14819336,
+            "oracle": [
+              1024,
+              4
+            ],
+            "regret": 0.0,
+            "selected": [
+              1024,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 15925256,
+            "oracle": [
+              2048,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              2048,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 18874376,
+            "oracle": [
+              2048,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              2048,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 19759112,
+            "oracle": [
+              2048,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              2048,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 20643848,
+            "oracle": [
+              2048,
+              4
+            ],
+            "regret": 0.0,
+            "selected": [
+              2048,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 22413320,
+            "oracle": [
+              2048,
+              4
+            ],
+            "regret": 0.0,
+            "selected": [
+              2048,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 28311560,
+            "oracle": [
+              2048,
+              4
+            ],
+            "regret": 0.0,
+            "selected": [
+              2048,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 31850504,
+            "oracle": [
+              4096,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              4096,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 37748744,
+            "oracle": [
+              4096,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              4096,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 39518216,
+            "oracle": [
+              4096,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              4096,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 41287688,
+            "oracle": [
+              4096,
+              4
+            ],
+            "regret": 0.0,
+            "selected": [
+              4096,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 44826632,
+            "oracle": [
+              4096,
+              4
+            ],
+            "regret": 0.0,
+            "selected": [
+              4096,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 63701000,
+            "oracle": [
+              8192,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              8192,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 75497480,
+            "oracle": [
+              8192,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              8192,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 79036424,
+            "oracle": [
+              8192,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              8192,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 82575368,
+            "oracle": [
+              8192,
+              4
+            ],
+            "regret": 0.0,
+            "selected": [
+              8192,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 150994952,
+            "oracle": [
+              8192,
+              4
+            ],
+            "regret": 0.0,
+            "selected": [
+              8192,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 158072840,
+            "oracle": [
+              8192,
+              4
+            ],
+            "regret": 0.00032364577054977417,
+            "selected": [
+              8192,
+              8
+            ]
+          },
+          {
+            "ceiling_bytes": 301989896,
+            "oracle": [
+              8192,
+              4
+            ],
+            "regret": 0.0006104335188865662,
+            "selected": [
+              8192,
+              16
+            ]
+          }
+        ],
+        "exact": 45,
+        "max_regret_millinats": 38.5461300611496,
+        "mean_regret_millinats": 2.3314493894577026,
+        "n": 50
+      },
+      "complete_nll": {
+        "mae": 0.17975098813573517,
+        "mre_pct": 8.586567798602108,
+        "n": 50,
+        "r2": 0.04349456359859194,
+        "rmse": 0.2072937330761388
+      },
+      "compression_penalty": {
+        "mae": 0.1841554044156658,
+        "mre_pct": 74.95199114627975,
+        "n": 49,
+        "r2": -0.023402547308260857,
+        "rmse": 0.20966680848109007
+      },
+      "coverage": {
+        "mae": 0.21245686047607004,
+        "mre_pct": 57.36742005562324,
+        "n": 9,
+        "r2": -0.5786913124850737,
+        "rmse": 0.23116435469604138
+      },
+      "same_width_quantization": {
+        "mae": 0.016953579274316632,
+        "mre_pct": 321.40425264509105,
+        "n": 40,
+        "r2": 0.7565835806020862,
+        "rmse": 0.02767078525119834
+      }
+    },
+    "quant_scale_only": {
+      "budget": {
+        "choices": [
+          {
+            "ceiling_bytes": 350216,
+            "oracle": [
+              64,
+              2
+            ],
+            "regret": 0.0,
+            "selected": [
+              64,
+              2
+            ]
+          },
+          {
+            "ceiling_bytes": 497672,
+            "oracle": [
+              64,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              64,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 645128,
+            "oracle": [
+              64,
+              4
+            ],
+            "regret": 0.0,
+            "selected": [
+              64,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 700424,
+            "oracle": [
+              64,
+              4
+            ],
+            "regret": 0.0,
+            "selected": [
+              64,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 995336,
+            "oracle": [
+              128,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              128,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 1234952,
+            "oracle": [
+              128,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              128,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 1290248,
+            "oracle": [
+              128,
+              4
+            ],
+            "regret": 0.0,
+            "selected": [
+              128,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 1400840,
+            "oracle": [
+              128,
+              4
+            ],
+            "regret": 0.0,
+            "selected": [
+              128,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 1990664,
+            "oracle": [
+              256,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              256,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 2101256,
+            "oracle": [
+              256,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              256,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 2359304,
+            "oracle": [
+              256,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              256,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 2469896,
+            "oracle": [
+              256,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              256,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 2580488,
+            "oracle": [
+              256,
+              4
+            ],
+            "regret": 0.0,
+            "selected": [
+              256,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 2801672,
+            "oracle": [
+              256,
+              4
+            ],
+            "regret": 0.0,
+            "selected": [
+              256,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 2985992,
+            "oracle": [
+              384,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              384,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 3870728,
+            "oracle": [
+              384,
+              4
+            ],
+            "regret": 0.0,
+            "selected": [
+              384,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 3981320,
+            "oracle": [
+              512,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              512,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 4202504,
+            "oracle": [
+              512,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              512,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 4718600,
+            "oracle": [
+              512,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              512,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 4939784,
+            "oracle": [
+              512,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              512,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 5160968,
+            "oracle": [
+              512,
+              4
+            ],
+            "regret": 0.0,
+            "selected": [
+              512,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 5603336,
+            "oracle": [
+              512,
+              4
+            ],
+            "regret": 0.0,
+            "selected": [
+              512,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 5971976,
+            "oracle": [
+              768,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              768,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 7409672,
+            "oracle": [
+              768,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              768,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 7741448,
+            "oracle": [
+              768,
+              4
+            ],
+            "regret": 0.0,
+            "selected": [
+              768,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 7962632,
+            "oracle": [
+              1024,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              1024,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 9437192,
+            "oracle": [
+              1024,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              1024,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 9879560,
+            "oracle": [
+              1024,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              1024,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 10321928,
+            "oracle": [
+              1024,
+              4
+            ],
+            "regret": 0.0,
+            "selected": [
+              1024,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 11206664,
+            "oracle": [
+              1024,
+              4
+            ],
+            "regret": 0.0,
+            "selected": [
+              1024,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 14155784,
+            "oracle": [
+              1024,
+              4
+            ],
+            "regret": 0.0,
+            "selected": [
+              1024,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 14819336,
+            "oracle": [
+              1024,
+              4
+            ],
+            "regret": 0.0,
+            "selected": [
+              1024,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 15925256,
+            "oracle": [
+              2048,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              2048,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 18874376,
+            "oracle": [
+              2048,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              2048,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 19759112,
+            "oracle": [
+              2048,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              2048,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 20643848,
+            "oracle": [
+              2048,
+              4
+            ],
+            "regret": 0.0,
+            "selected": [
+              2048,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 22413320,
+            "oracle": [
+              2048,
+              4
+            ],
+            "regret": 0.0,
+            "selected": [
+              2048,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 28311560,
+            "oracle": [
+              2048,
+              4
+            ],
+            "regret": 0.0,
+            "selected": [
+              2048,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 31850504,
+            "oracle": [
+              4096,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              4096,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 37748744,
+            "oracle": [
+              4096,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              4096,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 39518216,
+            "oracle": [
+              4096,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              4096,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 41287688,
+            "oracle": [
+              4096,
+              4
+            ],
+            "regret": 0.0,
+            "selected": [
+              4096,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 44826632,
+            "oracle": [
+              4096,
+              4
+            ],
+            "regret": 0.0,
+            "selected": [
+              4096,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 63701000,
+            "oracle": [
+              8192,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              8192,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 75497480,
+            "oracle": [
+              8192,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              8192,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 79036424,
+            "oracle": [
+              8192,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              8192,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 82575368,
+            "oracle": [
+              8192,
+              4
+            ],
+            "regret": 0.0,
+            "selected": [
+              8192,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 150994952,
+            "oracle": [
+              8192,
+              4
+            ],
+            "regret": 0.0,
+            "selected": [
+              8192,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 158072840,
+            "oracle": [
+              8192,
+              4
+            ],
+            "regret": 0.00032364577054977417,
+            "selected": [
+              8192,
+              8
+            ]
+          },
+          {
+            "ceiling_bytes": 301989896,
+            "oracle": [
+              8192,
+              4
+            ],
+            "regret": 0.0006104335188865662,
+            "selected": [
+              8192,
+              16
+            ]
+          }
+        ],
+        "exact": 48,
+        "max_regret_millinats": 0.6104335188865662,
+        "mean_regret_millinats": 0.018681585788726807,
+        "n": 50
+      },
+      "complete_nll": {
+        "mae": 0.09344973800695001,
+        "mre_pct": 4.492132467582791,
+        "n": 50,
+        "r2": 0.6817642459262424,
+        "rmse": 0.11956854295019924
+      },
+      "compression_penalty": {
+        "mae": 0.20487311741538672,
+        "mre_pct": 62.10157228419166,
+        "n": 49,
+        "r2": -0.25773022451841743,
+        "rmse": 0.23243428382720688
+      },
+      "coverage": {
+        "mae": 0.2228648533395952,
+        "mre_pct": 58.72973546391811,
+        "n": 9,
+        "r2": -0.7556933615763783,
+        "rmse": 0.24377916836049174
+      },
+      "same_width_quantization": {
+        "mae": 0.00710998458823574,
+        "mre_pct": 181.4429766409627,
+        "n": 40,
+        "r2": 0.9492362000911578,
+        "rmse": 0.012636407156116662
+      }
+    },
+    "same_checkpoint_old_documents": {
+      "budget": {
+        "choices": [
+          {
+            "ceiling_bytes": 350216,
+            "oracle": [
+              64,
+              2
+            ],
+            "regret": 0.0,
+            "selected": [
+              64,
+              2
+            ]
+          },
+          {
+            "ceiling_bytes": 497672,
+            "oracle": [
+              64,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              64,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 645128,
+            "oracle": [
+              64,
+              4
+            ],
+            "regret": 0.0,
+            "selected": [
+              64,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 700424,
+            "oracle": [
+              64,
+              4
+            ],
+            "regret": 0.0,
+            "selected": [
+              64,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 995336,
+            "oracle": [
+              128,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              128,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 1234952,
+            "oracle": [
+              128,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              128,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 1290248,
+            "oracle": [
+              128,
+              4
+            ],
+            "regret": 0.0,
+            "selected": [
+              128,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 1400840,
+            "oracle": [
+              128,
+              4
+            ],
+            "regret": 0.0,
+            "selected": [
+              128,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 1990664,
+            "oracle": [
+              256,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              256,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 2101256,
+            "oracle": [
+              256,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              256,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 2359304,
+            "oracle": [
+              256,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              256,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 2469896,
+            "oracle": [
+              256,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              256,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 2580488,
+            "oracle": [
+              256,
+              4
+            ],
+            "regret": 0.0,
+            "selected": [
+              256,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 2801672,
+            "oracle": [
+              256,
+              4
+            ],
+            "regret": 0.0,
+            "selected": [
+              256,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 2985992,
+            "oracle": [
+              384,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              384,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 3870728,
+            "oracle": [
+              384,
+              4
+            ],
+            "regret": 0.0,
+            "selected": [
+              384,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 3981320,
+            "oracle": [
+              512,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              512,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 4202504,
+            "oracle": [
+              512,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              512,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 4718600,
+            "oracle": [
+              512,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              512,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 4939784,
+            "oracle": [
+              512,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              512,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 5160968,
+            "oracle": [
+              512,
+              4
+            ],
+            "regret": 0.0,
+            "selected": [
+              512,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 5603336,
+            "oracle": [
+              512,
+              4
+            ],
+            "regret": 0.0,
+            "selected": [
+              512,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 5971976,
+            "oracle": [
+              768,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              768,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 7409672,
+            "oracle": [
+              768,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              768,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 7741448,
+            "oracle": [
+              768,
+              4
+            ],
+            "regret": 0.0,
+            "selected": [
+              768,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 7962632,
+            "oracle": [
+              1024,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              1024,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 9437192,
+            "oracle": [
+              1024,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              1024,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 9879560,
+            "oracle": [
+              1024,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              1024,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 10321928,
+            "oracle": [
+              1024,
+              4
+            ],
+            "regret": 0.0,
+            "selected": [
+              1024,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 11206664,
+            "oracle": [
+              1024,
+              4
+            ],
+            "regret": 0.0,
+            "selected": [
+              1024,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 14155784,
+            "oracle": [
+              1024,
+              4
+            ],
+            "regret": 0.0,
+            "selected": [
+              1024,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 14819336,
+            "oracle": [
+              1024,
+              4
+            ],
+            "regret": 0.0,
+            "selected": [
+              1024,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 15925256,
+            "oracle": [
+              2048,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              2048,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 18874376,
+            "oracle": [
+              2048,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              2048,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 19759112,
+            "oracle": [
+              2048,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              2048,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 20643848,
+            "oracle": [
+              2048,
+              4
+            ],
+            "regret": 0.0,
+            "selected": [
+              2048,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 22413320,
+            "oracle": [
+              2048,
+              4
+            ],
+            "regret": 0.0,
+            "selected": [
+              2048,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 28311560,
+            "oracle": [
+              2048,
+              4
+            ],
+            "regret": 0.0,
+            "selected": [
+              2048,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 31850504,
+            "oracle": [
+              4096,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              4096,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 37748744,
+            "oracle": [
+              4096,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              4096,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 39518216,
+            "oracle": [
+              4096,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              4096,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 41287688,
+            "oracle": [
+              4096,
+              4
+            ],
+            "regret": 0.0,
+            "selected": [
+              4096,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 44826632,
+            "oracle": [
+              4096,
+              4
+            ],
+            "regret": 0.0,
+            "selected": [
+              4096,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 63701000,
+            "oracle": [
+              8192,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              8192,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 75497480,
+            "oracle": [
+              8192,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              8192,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 79036424,
+            "oracle": [
+              8192,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              8192,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 82575368,
+            "oracle": [
+              8192,
+              4
+            ],
+            "regret": 0.0,
+            "selected": [
+              8192,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 150994952,
+            "oracle": [
+              8192,
+              4
+            ],
+            "regret": 0.0,
+            "selected": [
+              8192,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 158072840,
+            "oracle": [
+              8192,
+              4
+            ],
+            "regret": 0.00032364577054977417,
+            "selected": [
+              8192,
+              8
+            ]
+          },
+          {
+            "ceiling_bytes": 301989896,
+            "oracle": [
+              8192,
+              4
+            ],
+            "regret": 0.0006104335188865662,
+            "selected": [
+              8192,
+              16
+            ]
+          }
+        ],
+        "exact": 48,
+        "max_regret_millinats": 0.6104335188865662,
+        "mean_regret_millinats": 0.018681585788726807,
+        "n": 50
+      },
+      "complete_nll": {
+        "mae": 0.08550251578291256,
+        "mre_pct": 4.124941927108452,
+        "n": 50,
+        "r2": 0.7166230358092816,
+        "rmse": 0.11283003503511461
+      },
+      "compression_penalty": {
+        "mae": 0.19258874811890983,
+        "mre_pct": 70.58714867943335,
+        "n": 49,
+        "r2": -0.10784735248126665,
+        "rmse": 0.21814557089656766
+      },
+      "coverage": {
+        "mae": 0.21344873585082855,
+        "mre_pct": 57.616000375759036,
+        "n": 9,
+        "r2": -0.591760121764282,
+        "rmse": 0.23211920139238987
+      },
+      "same_width_quantization": {
+        "mae": 0.00914670297255118,
+        "mre_pct": 189.93443258817192,
+        "n": 40,
+        "r2": 0.9287854460486753,
+        "rmse": 0.014966867993068051
+      }
+    },
+    "uncoupled": {
+      "budget": {
+        "choices": [
+          {
+            "ceiling_bytes": 350216,
+            "oracle": [
+              64,
+              2
+            ],
+            "regret": 0.0,
+            "selected": [
+              64,
+              2
+            ]
+          },
+          {
+            "ceiling_bytes": 497672,
+            "oracle": [
+              64,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              64,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 645128,
+            "oracle": [
+              64,
+              4
+            ],
+            "regret": 0.0,
+            "selected": [
+              64,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 700424,
+            "oracle": [
+              64,
+              4
+            ],
+            "regret": 0.0,
+            "selected": [
+              64,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 995336,
+            "oracle": [
+              128,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              128,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 1234952,
+            "oracle": [
+              128,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              128,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 1290248,
+            "oracle": [
+              128,
+              4
+            ],
+            "regret": 0.0,
+            "selected": [
+              128,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 1400840,
+            "oracle": [
+              128,
+              4
+            ],
+            "regret": 0.0,
+            "selected": [
+              128,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 1990664,
+            "oracle": [
+              256,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              256,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 2101256,
+            "oracle": [
+              256,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              256,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 2359304,
+            "oracle": [
+              256,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              256,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 2469896,
+            "oracle": [
+              256,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              256,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 2580488,
+            "oracle": [
+              256,
+              4
+            ],
+            "regret": 0.0,
+            "selected": [
+              256,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 2801672,
+            "oracle": [
+              256,
+              4
+            ],
+            "regret": 0.0,
+            "selected": [
+              256,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 2985992,
+            "oracle": [
+              384,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              384,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 3870728,
+            "oracle": [
+              384,
+              4
+            ],
+            "regret": 0.0,
+            "selected": [
+              384,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 3981320,
+            "oracle": [
+              512,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              512,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 4202504,
+            "oracle": [
+              512,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              512,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 4718600,
+            "oracle": [
+              512,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              512,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 4939784,
+            "oracle": [
+              512,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              512,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 5160968,
+            "oracle": [
+              512,
+              4
+            ],
+            "regret": 0.0,
+            "selected": [
+              512,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 5603336,
+            "oracle": [
+              512,
+              4
+            ],
+            "regret": 0.0,
+            "selected": [
+              512,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 5971976,
+            "oracle": [
+              768,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              768,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 7409672,
+            "oracle": [
+              768,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              768,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 7741448,
+            "oracle": [
+              768,
+              4
+            ],
+            "regret": 0.0,
+            "selected": [
+              768,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 7962632,
+            "oracle": [
+              1024,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              1024,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 9437192,
+            "oracle": [
+              1024,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              1024,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 9879560,
+            "oracle": [
+              1024,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              1024,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 10321928,
+            "oracle": [
+              1024,
+              4
+            ],
+            "regret": 0.0,
+            "selected": [
+              1024,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 11206664,
+            "oracle": [
+              1024,
+              4
+            ],
+            "regret": 0.0,
+            "selected": [
+              1024,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 14155784,
+            "oracle": [
+              1024,
+              4
+            ],
+            "regret": 0.0,
+            "selected": [
+              1024,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 14819336,
+            "oracle": [
+              1024,
+              4
+            ],
+            "regret": 0.0,
+            "selected": [
+              1024,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 15925256,
+            "oracle": [
+              2048,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              2048,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 18874376,
+            "oracle": [
+              2048,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              2048,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 19759112,
+            "oracle": [
+              2048,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              2048,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 20643848,
+            "oracle": [
+              2048,
+              4
+            ],
+            "regret": 0.0,
+            "selected": [
+              2048,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 22413320,
+            "oracle": [
+              2048,
+              4
+            ],
+            "regret": 0.0,
+            "selected": [
+              2048,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 28311560,
+            "oracle": [
+              2048,
+              4
+            ],
+            "regret": 0.0,
+            "selected": [
+              2048,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 31850504,
+            "oracle": [
+              4096,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              4096,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 37748744,
+            "oracle": [
+              4096,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              4096,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 39518216,
+            "oracle": [
+              4096,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              4096,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 41287688,
+            "oracle": [
+              4096,
+              4
+            ],
+            "regret": 0.0,
+            "selected": [
+              4096,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 44826632,
+            "oracle": [
+              4096,
+              4
+            ],
+            "regret": 0.0,
+            "selected": [
+              4096,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 63701000,
+            "oracle": [
+              8192,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              8192,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 75497480,
+            "oracle": [
+              8192,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              8192,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 79036424,
+            "oracle": [
+              8192,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              8192,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 82575368,
+            "oracle": [
+              8192,
+              4
+            ],
+            "regret": 0.0,
+            "selected": [
+              8192,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 150994952,
+            "oracle": [
+              8192,
+              4
+            ],
+            "regret": 0.0,
+            "selected": [
+              8192,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 158072840,
+            "oracle": [
+              8192,
+              4
+            ],
+            "regret": 0.00032364577054977417,
+            "selected": [
+              8192,
+              8
+            ]
+          },
+          {
+            "ceiling_bytes": 301989896,
+            "oracle": [
+              8192,
+              4
+            ],
+            "regret": 0.0006104335188865662,
+            "selected": [
+              8192,
+              16
+            ]
+          }
+        ],
+        "exact": 48,
+        "max_regret_millinats": 0.6104335188865662,
+        "mean_regret_millinats": 0.018681585788726807,
+        "n": 50
+      },
+      "complete_nll": {
+        "mae": 0.09344973800694971,
+        "mre_pct": 4.481817661210235,
+        "n": 50,
+        "r2": 0.6866748242253858,
+        "rmse": 0.11864244750551
+      },
+      "compression_penalty": {
+        "mae": 0.2045119983466441,
+        "mre_pct": 61.27586931561372,
+        "n": 49,
+        "r2": -0.2543682461462977,
+        "rmse": 0.23212342147936785
+      },
+      "coverage": {
+        "mae": 0.22286485333959463,
+        "mre_pct": 58.729735463918,
+        "n": 9,
+        "r2": -0.7556933615763692,
+        "rmse": 0.2437791683604911
+      },
+      "same_width_quantization": {
+        "mae": 0.0071923601436096,
+        "mre_pct": 171.65699181142497,
+        "n": 40,
+        "r2": 0.950667259820348,
+        "rmse": 0.012457020193791558
+      }
+    },
+    "width_only": {
+      "budget": {
+        "choices": [
+          {
+            "ceiling_bytes": 350216,
+            "oracle": [
+              64,
+              2
+            ],
+            "regret": 0.0,
+            "selected": [
+              64,
+              2
+            ]
+          },
+          {
+            "ceiling_bytes": 497672,
+            "oracle": [
+              64,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              64,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 645128,
+            "oracle": [
+              64,
+              4
+            ],
+            "regret": 0.0,
+            "selected": [
+              64,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 700424,
+            "oracle": [
+              64,
+              4
+            ],
+            "regret": 0.0,
+            "selected": [
+              64,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 995336,
+            "oracle": [
+              128,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              128,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 1234952,
+            "oracle": [
+              128,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              128,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 1290248,
+            "oracle": [
+              128,
+              4
+            ],
+            "regret": 0.0,
+            "selected": [
+              128,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 1400840,
+            "oracle": [
+              128,
+              4
+            ],
+            "regret": 0.0,
+            "selected": [
+              128,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 1990664,
+            "oracle": [
+              256,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              256,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 2101256,
+            "oracle": [
+              256,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              256,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 2359304,
+            "oracle": [
+              256,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              256,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 2469896,
+            "oracle": [
+              256,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              256,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 2580488,
+            "oracle": [
+              256,
+              4
+            ],
+            "regret": 0.0,
+            "selected": [
+              256,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 2801672,
+            "oracle": [
+              256,
+              4
+            ],
+            "regret": 0.0,
+            "selected": [
+              256,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 2985992,
+            "oracle": [
+              384,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              384,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 3870728,
+            "oracle": [
+              384,
+              4
+            ],
+            "regret": 0.0,
+            "selected": [
+              384,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 3981320,
+            "oracle": [
+              512,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              512,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 4202504,
+            "oracle": [
+              512,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              512,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 4718600,
+            "oracle": [
+              512,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              512,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 4939784,
+            "oracle": [
+              512,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              512,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 5160968,
+            "oracle": [
+              512,
+              4
+            ],
+            "regret": 0.0,
+            "selected": [
+              512,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 5603336,
+            "oracle": [
+              512,
+              4
+            ],
+            "regret": 0.0,
+            "selected": [
+              512,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 5971976,
+            "oracle": [
+              768,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              768,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 7409672,
+            "oracle": [
+              768,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              768,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 7741448,
+            "oracle": [
+              768,
+              4
+            ],
+            "regret": 0.0,
+            "selected": [
+              768,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 7962632,
+            "oracle": [
+              1024,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              1024,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 9437192,
+            "oracle": [
+              1024,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              1024,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 9879560,
+            "oracle": [
+              1024,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              1024,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 10321928,
+            "oracle": [
+              1024,
+              4
+            ],
+            "regret": 0.0,
+            "selected": [
+              1024,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 11206664,
+            "oracle": [
+              1024,
+              4
+            ],
+            "regret": 0.0,
+            "selected": [
+              1024,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 14155784,
+            "oracle": [
+              1024,
+              4
+            ],
+            "regret": 0.0,
+            "selected": [
+              1024,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 14819336,
+            "oracle": [
+              1024,
+              4
+            ],
+            "regret": 0.0,
+            "selected": [
+              1024,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 15925256,
+            "oracle": [
+              2048,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              2048,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 18874376,
+            "oracle": [
+              2048,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              2048,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 19759112,
+            "oracle": [
+              2048,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              2048,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 20643848,
+            "oracle": [
+              2048,
+              4
+            ],
+            "regret": 0.0,
+            "selected": [
+              2048,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 22413320,
+            "oracle": [
+              2048,
+              4
+            ],
+            "regret": 0.0,
+            "selected": [
+              2048,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 28311560,
+            "oracle": [
+              2048,
+              4
+            ],
+            "regret": 0.0,
+            "selected": [
+              2048,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 31850504,
+            "oracle": [
+              4096,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              4096,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 37748744,
+            "oracle": [
+              4096,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              4096,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 39518216,
+            "oracle": [
+              4096,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              4096,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 41287688,
+            "oracle": [
+              4096,
+              4
+            ],
+            "regret": 0.0,
+            "selected": [
+              4096,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 44826632,
+            "oracle": [
+              4096,
+              4
+            ],
+            "regret": 0.0,
+            "selected": [
+              4096,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 63701000,
+            "oracle": [
+              8192,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              8192,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 75497480,
+            "oracle": [
+              8192,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              8192,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 79036424,
+            "oracle": [
+              8192,
+              3
+            ],
+            "regret": 0.0,
+            "selected": [
+              8192,
+              3
+            ]
+          },
+          {
+            "ceiling_bytes": 82575368,
+            "oracle": [
+              8192,
+              4
+            ],
+            "regret": 0.0,
+            "selected": [
+              8192,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 150994952,
+            "oracle": [
+              8192,
+              4
+            ],
+            "regret": 0.0,
+            "selected": [
+              8192,
+              4
+            ]
+          },
+          {
+            "ceiling_bytes": 158072840,
+            "oracle": [
+              8192,
+              4
+            ],
+            "regret": 0.00032364577054977417,
+            "selected": [
+              8192,
+              8
+            ]
+          },
+          {
+            "ceiling_bytes": 301989896,
+            "oracle": [
+              8192,
+              4
+            ],
+            "regret": 0.0006104335188865662,
+            "selected": [
+              8192,
+              16
+            ]
+          }
+        ],
+        "exact": 48,
+        "max_regret_millinats": 0.6104335188865662,
+        "mean_regret_millinats": 0.018681585788726807,
+        "n": 50
+      },
+      "complete_nll": {
+        "mae": 0.08815275996958868,
+        "mre_pct": 4.255188710087815,
+        "n": 50,
+        "r2": 0.7087442170131324,
+        "rmse": 0.11438780593274872
+      },
+      "compression_penalty": {
+        "mae": 0.19157080972254628,
+        "mre_pct": 57.8064791358768,
+        "n": 49,
+        "r2": -0.1035356512345782,
+        "rmse": 0.21772064977028452
+      },
+      "coverage": {
+        "mae": 0.20877333683779897,
+        "mre_pct": 54.61579411312667,
+        "n": 9,
+        "r2": -0.5455972334778452,
+        "rmse": 0.22872857457282053
+      },
+      "same_width_quantization": {
+        "mae": 0.007192360143609511,
+        "mre_pct": 171.6569918114248,
+        "n": 40,
+        "r2": 0.9506672598203484,
+        "rmse": 0.012457020193791522
+      }
+    }
+  },
+  "n_test_sources": 8,
+  "test_identities": [
+    [
+      "gov_report",
+      11
+    ],
+    [
+      "gov_report",
+      12
+    ],
+    [
+      "hotpotqa",
+      9
+    ],
+    [
+      "hotpotqa",
+      10
+    ],
+    [
+      "narrativeqa",
+      11
+    ],
+    [
+      "narrativeqa",
+      12
+    ],
+    [
+      "qasper",
+      73
+    ],
+    [
+      "qasper",
+      113
+    ]
+  ]
+}

@@ -9,6 +9,7 @@ data/*
 !data/downstream.json
 !data/matched_scale_protocol.json
 !data/matched_scale_controls.json
+!data/paired_precision_controls.json
 !data/new_documents/
 data/new_documents/corpus_transfer/
 models/
@@ -19,3 +20,4 @@ results/*
 !results/allocator_curves.json
 !results/corpus_transfer.json
 !results/new_document_forecasts.json
+!results/frozen_source_control.json

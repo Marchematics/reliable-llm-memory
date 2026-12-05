@@ -1,0 +1,37 @@
+{
+  "protocol": "all prompt positions retained; same-source paired NLL differences",
+  "bits": 2,
+  "bootstrap_draws": 10000,
+  "families": {
+    "qwen": {
+      "small_mean_millinats": 282.4467321236928,
+      "large_mean_millinats": 59.05679613351822,
+      "ratio": 4.782628767824193,
+      "ci95": [
+        3.994108566848688,
+        5.694473158942167
+      ],
+      "denominator_ci95_millinats": [
+        49.33742849777143,
+        69.54837789138159
+      ],
+      "draws": 10000,
+      "denominator_resolved": true
+    },
+    "llama": {
+      "small_mean_millinats": 294.65030630429584,
+      "large_mean_millinats": 103.7883460521698,
+      "ratio": 2.8389536736252468,
+      "ci95": [
+        2.328448453149197,
+        3.4801525449233366
+      ],
+      "denominator_ci95_millinats": [
+        85.19504331052303,
+        123.58205852409203
+      ],
+      "draws": 10000,
+      "denominator_resolved": true
+    }
+  }
+}

@@ -82,3 +82,11 @@ python analysis/corpus_transfer.py --root data/new_documents
 ```
 
 The collection analysis calibrates three coefficients on 0.5B measurements and evaluates 3B with fixed exponents. Its primary source split uses separate calibration and test passages. `results/corpus_transfer.json` and `results/new_document_forecasts.json` contain the reported comparisons.
+
+`data/paired_precision_controls.json` records the full-position precision comparisons and paired intervals. Compare the unchanged forecasts on the same eight test sources used for collection calibration:
+
+```sh
+python analysis/frozen_source_control.py --root data/new_documents --out runs/frozen_source_control.json
+```
+
+The saved comparison is `results/frozen_source_control.json`.
