@@ -1,0 +1,100 @@
+{
+  "documents": [
+    {
+      "domain": "gov_report",
+      "doc_idx": 0
+    },
+    {
+      "domain": "gov_report",
+      "doc_idx": 1
+    },
+    {
+      "domain": "gov_report",
+      "doc_idx": 2
+    },
+    {
+      "domain": "gov_report",
+      "doc_idx": 3
+    },
+    {
+      "domain": "gov_report",
+      "doc_idx": 4
+    },
+    {
+      "domain": "gov_report",
+      "doc_idx": 7
+    },
+    {
+      "domain": "hotpotqa",
+      "doc_idx": 0
+    },
+    {
+      "domain": "hotpotqa",
+      "doc_idx": 1
+    },
+    {
+      "domain": "hotpotqa",
+      "doc_idx": 2
+    },
+    {
+      "domain": "hotpotqa",
+      "doc_idx": 3
+    },
+    {
+      "domain": "hotpotqa",
+      "doc_idx": 4
+    },
+    {
+      "domain": "hotpotqa",
+      "doc_idx": 5
+    },
+    {
+      "domain": "narrativeqa",
+      "doc_idx": 0
+    },
+    {
+      "domain": "narrativeqa",
+      "doc_idx": 1
+    },
+    {
+      "domain": "narrativeqa",
+      "doc_idx": 3
+    },
+    {
+      "domain": "narrativeqa",
+      "doc_idx": 4
+    },
+    {
+      "domain": "narrativeqa",
+      "doc_idx": 5
+    },
+    {
+      "domain": "narrativeqa",
+      "doc_idx": 6
+    },
+    {
+      "domain": "qasper",
+      "doc_idx": 13
+    },
+    {
+      "domain": "qasper",
+      "doc_idx": 15
+    },
+    {
+      "domain": "qasper",
+      "doc_idx": 16
+    },
+    {
+      "domain": "qasper",
+      "doc_idx": 27
+    },
+    {
+      "domain": "qasper",
+      "doc_idx": 35
+    },
+    {
+      "domain": "qasper",
+      "doc_idx": 54
+    }
+  ]
+}

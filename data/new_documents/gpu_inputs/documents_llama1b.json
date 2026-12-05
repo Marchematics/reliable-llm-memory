@@ -1,0 +1,211 @@
+{
+  "ctx_len": 8192,
+  "docs_per_domain": 4,
+  "documents": [
+    {
+      "context_sha256": "ca530752853c92b80037772e316dadc2ce46a082ff69e8da44b5c605c6f7f89b",
+      "doc_idx": 7,
+      "domain": "narrativeqa",
+      "token_prefix_sha256": "b45de8555e97816a7f123212ef54b77c044f5fa1d7e4d423e339622de7fb06d5"
+    },
+    {
+      "context_sha256": "994ea4ff500e7668190487704e3296a83410b5a247e46785aa350e36f0be7ad6",
+      "doc_idx": 10,
+      "domain": "narrativeqa",
+      "token_prefix_sha256": "86fc55e2b6da7b0d0431c26c187b55f9bc733e86d5281646cc79a34c390a6acb"
+    },
+    {
+      "context_sha256": "f9ed167a3111aa756aaf2d24648c45688cd1dea1b8c2efc368bf3b5fc71b9cad",
+      "doc_idx": 11,
+      "domain": "narrativeqa",
+      "token_prefix_sha256": "76692cfdb5f7c3e99833d6366f8438bda7424e0562aa73f619cabe0734ef86b3"
+    },
+    {
+      "context_sha256": "b4cec348685b1cf49d1e8fbf483f10ef19a4a4f3ec80a17d877080558c25ec21",
+      "doc_idx": 12,
+      "domain": "narrativeqa",
+      "token_prefix_sha256": "7b83806756cdd69aa029dbacc84ab1515ddf45ae5d0295f520ec1df00064397d"
+    },
+    {
+      "context_sha256": "f516b8cbc736654df312971860e962e4a1eba1e1e66eae2799f0306f5795d99d",
+      "doc_idx": 9,
+      "domain": "gov_report",
+      "token_prefix_sha256": "6df98956814164547c9f808d5f8e671d5aa045e1e7deaffdf454d2eecf7723c8"
+    },
+    {
+      "context_sha256": "e6b4d16fa9d65f5493150e618ab1fd75103a3a2e70206d637a45e0c68e93953c",
+      "doc_idx": 10,
+      "domain": "gov_report",
+      "token_prefix_sha256": "2a99d10cf31aad9eccbfdec54496465d498a3918b8d0a592b70d3204ce838d51"
+    },
+    {
+      "context_sha256": "5f5ee4ced69a80eccf9fb1dd8b8f575c28a1c668409f9891ca3fb96983efc2d6",
+      "doc_idx": 11,
+      "domain": "gov_report",
+      "token_prefix_sha256": "d037a606adf3ba950b262c9b0440db1703fc4d33476e2a63c6ed7bab81c138a2"
+    },
+    {
+      "context_sha256": "ec39a31e38257afbb124a209a635e09f4d67734ecf64a72d59fad231bc45b354",
+      "doc_idx": 12,
+      "domain": "gov_report",
+      "token_prefix_sha256": "04f52cbcb300f680e896b3655ad6eff676435a7d579e07640cf90085bbc11fe2"
+    },
+    {
+      "context_sha256": "d3ac91b457a20b96c61409bb192d21f4c5346bf726b0d24b3b0a4f237c3bb3b4",
+      "doc_idx": 57,
+      "domain": "qasper",
+      "token_prefix_sha256": "7e4ddb43fd7cc84b6bcc442fa3e3fd66286a198ec421c00fd8303795871dc8eb"
+    },
+    {
+      "context_sha256": "37b469fecf371cfcee61d7a24fdaca46dbcc80859fdfc55d8d85cada008690d2",
+      "doc_idx": 67,
+      "domain": "qasper",
+      "token_prefix_sha256": "58f584a1544d7075b47980664b1cdd3143ee9b9558298821ea3f99571a1aecd6"
+    },
+    {
+      "context_sha256": "c87fcae9f22ef7a1cd5b4acf598f1cbe0b8887fcd8e6aeb63c31c06845601ee6",
+      "doc_idx": 73,
+      "domain": "qasper",
+      "token_prefix_sha256": "19f557dcd3a61db9e89279213896e4987701aa65430a6c5ffe579820a7c23ef8"
+    },
+    {
+      "context_sha256": "7fd854666c9cb5da39607f85cd14bc2858476b05f03f93737d5e1c32978d6f09",
+      "doc_idx": 113,
+      "domain": "qasper",
+      "token_prefix_sha256": "75b0b1b4235565a4d58d1a96ecf7d690c522fc5e5d5803eb97d16eead3cd1767"
+    },
+    {
+      "context_sha256": "ad6cb36e7de595bf0162f3d87748d1873e58e3064508af573754f2b59fc9fdc5",
+      "doc_idx": 6,
+      "domain": "hotpotqa",
+      "token_prefix_sha256": "36c7a5a17bbeaa1edc39b32fff24571fc16053fae124e946e0dfb3f8dfa3947b"
+    },
+    {
+      "context_sha256": "2081d8d844c408521d89d111a929e1faeaf9c1c57c74e27d5b7ecadc0633e6be",
+      "doc_idx": 8,
+      "domain": "hotpotqa",
+      "token_prefix_sha256": "688e67cf69442fd3bfd3e54959f90e0550314ee79d6638529645322f6dc5d89f"
+    },
+    {
+      "context_sha256": "6cab4e766c26a23a1c03b292678b362784150cc3ed97750a38e6c71f6e30f4ca",
+      "doc_idx": 9,
+      "domain": "hotpotqa",
+      "token_prefix_sha256": "03337f5647c32b3c2e913e7843007b3d13556dbb2fab3e4cb7be62c4b767cf64"
+    },
+    {
+      "context_sha256": "39aecd2c50fb2fa81886a2299505ef507dcac11d903e841d0fac78c618fddc49",
+      "doc_idx": 10,
+      "domain": "hotpotqa",
+      "token_prefix_sha256": "55195dca81dc48a3a3769fe36cabc46d94c7fb07f2691dccee47103850d25553"
+    }
+  ],
+  "eval_len": 256,
+  "excluded_source_identities": [
+    {
+      "doc_idx": 0,
+      "domain": "gov_report"
+    },
+    {
+      "doc_idx": 1,
+      "domain": "gov_report"
+    },
+    {
+      "doc_idx": 2,
+      "domain": "gov_report"
+    },
+    {
+      "doc_idx": 3,
+      "domain": "gov_report"
+    },
+    {
+      "doc_idx": 4,
+      "domain": "gov_report"
+    },
+    {
+      "doc_idx": 7,
+      "domain": "gov_report"
+    },
+    {
+      "doc_idx": 0,
+      "domain": "hotpotqa"
+    },
+    {
+      "doc_idx": 1,
+      "domain": "hotpotqa"
+    },
+    {
+      "doc_idx": 2,
+      "domain": "hotpotqa"
+    },
+    {
+      "doc_idx": 3,
+      "domain": "hotpotqa"
+    },
+    {
+      "doc_idx": 4,
+      "domain": "hotpotqa"
+    },
+    {
+      "doc_idx": 5,
+      "domain": "hotpotqa"
+    },
+    {
+      "doc_idx": 0,
+      "domain": "narrativeqa"
+    },
+    {
+      "doc_idx": 1,
+      "domain": "narrativeqa"
+    },
+    {
+      "doc_idx": 3,
+      "domain": "narrativeqa"
+    },
+    {
+      "doc_idx": 4,
+      "domain": "narrativeqa"
+    },
+    {
+      "doc_idx": 5,
+      "domain": "narrativeqa"
+    },
+    {
+      "doc_idx": 6,
+      "domain": "narrativeqa"
+    },
+    {
+      "doc_idx": 13,
+      "domain": "qasper"
+    },
+    {
+      "doc_idx": 15,
+      "domain": "qasper"
+    },
+    {
+      "doc_idx": 16,
+      "domain": "qasper"
+    },
+    {
+      "doc_idx": 27,
+      "domain": "qasper"
+    },
+    {
+      "doc_idx": 35,
+      "domain": "qasper"
+    },
+    {
+      "doc_idx": 54,
+      "domain": "qasper"
+    }
+  ],
+  "padding": false,
+  "selector": "first four common qualifying sources per domain; exclude old row IDs, old contexts, old prefixes and repeated new sources",
+  "source_file_sha256": {
+    "gov_report": "d28112beb3a9b41d80aa390837fa1a31c9e3da84a5262009c97585cc49f597c4",
+    "hotpotqa": "a0005ab2a1bc2ac3a70352dccbf96cccc4e0aac6bb677f6a55180fa51b92ef6f",
+    "narrativeqa": "0fb8d08ba5cdad4b74244224b0dc2e8b41ee6b850d954a13eb2d282621ce2f71",
+    "qasper": "29aa07d2a63f36f4fb8e8cd200a3428ee3126d750bde6af1c8f9bc41c2366854"
+  },
+  "target_tokens": 255,
+  "token_pairing": "identical Qwen prefixes; Llama tokenizes the same source documents"
+}

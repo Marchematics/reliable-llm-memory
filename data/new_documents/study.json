@@ -1,0 +1,30 @@
+{
+  "domains": [
+    "narrativeqa",
+    "gov_report",
+    "qasper",
+    "hotpotqa"
+  ],
+  "n_sources": 16,
+  "sources_per_domain": 4,
+  "context_tokens": 8192,
+  "target_tokens": 255,
+  "main_weight_precision": "bfloat16",
+  "native_control_precision": "float32",
+  "native_gate": {
+    "nll_absolute_difference_max": 0.001,
+    "top1_agreement_min": 0.99
+  },
+  "retrospective_collection_calibration": true,
+  "calibration": {
+    "source_checkpoint": "Qwen2.5-0.5B-Instruct",
+    "target_checkpoint": "Qwen2.5-3B-Instruct",
+    "exponents": "old five-checkpoint fit excluding 3B; includes 32B",
+    "free_parameters": [
+      "corpus offset",
+      "coverage amplitude",
+      "quantization amplitude"
+    ],
+    "source_split": "first two selected sources per domain calibrate; remaining two test"
+  }
+}

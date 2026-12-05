@@ -57,3 +57,28 @@ python experiments/hw_tpot_benchmark.py --models "$MODEL" \
 `data/forecast_components.json` separates uncompressed loss, compression penalty, position loss and quantization increments. Each predicted penalty subtracts the forecast’s own Full BF16 value. `analysis/forecast.py` reports these errors from the stored predictions and contains the original smaller-model fitting procedures. The replay command also reports the component errors and budget choices at the 50 measured byte charges. The scalar file records which documents are shared across the training and test checkpoints.
 
 The forecast comparison includes copying the nearest measured 14B loss curve at each retained width and precision. The hybrid baseline combines the coupled Full forecast with that copied compression penalty. Complete NLL and compression penalties are reported separately.
+
+## Matched scale comparisons
+
+`data/matched_scale_controls.json` reports six checkpoint holdouts using a shared exponent grid and solver. Run the comparison on the experiment machine:
+
+```sh
+python analysis/matched_scale_controls.py --input data/extended_surfaces.json \
+  --protocol data/matched_scale_protocol.json --out runs/matched_scale
+```
+
+The variants separate cache-width dependence from the model-size dependence of quantization. The comparison includes nearest-checkpoint and hybrid transfer.
+
+## New document collections
+
+`data/new_documents/` contains sixteen distinct source identities, the fixed prediction curves, and paired scalar measurements at Qwen-0.5B, Qwen-3B and Llama-1B. The native-forward records include FP32 arithmetic checks and the BF16 comparisons. Run a model measurement with its matching manifest:
+
+```sh
+export PYTHONPATH="$PWD:$PWD/experiments:$PWD/analysis"
+python experiments/new_document_eval.py --role q3b --model "$MODEL" \
+  --data-dir "$DATA" --documents data/new_documents/gpu_inputs/documents_q3b.json \
+  --predictions data/new_documents/gpu_inputs/frozen_predictions.json --out runs/newdocs/q3b
+python analysis/corpus_transfer.py --root data/new_documents
+```
+
+The collection analysis calibrates three coefficients on 0.5B measurements and evaluates 3B with fixed exponents. Its primary source split uses separate calibration and test passages. `results/corpus_transfer.json` and `results/new_document_forecasts.json` contain the reported comparisons.

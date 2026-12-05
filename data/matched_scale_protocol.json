@@ -1,0 +1,81 @@
+{
+  "cpu_threads": 2,
+  "cpu_max_seconds": 1800,
+  "retrospective_only": true,
+  "training_response": "equally weighted configuration mean complete NLL",
+  "coefficient_constraint": "nonnegative amplitudes, same NNLS solver for every variant",
+  "shared_grid": {
+    "alpha_N": [
+      0.1,
+      0.125,
+      0.15,
+      0.175,
+      0.2,
+      0.25,
+      0.3,
+      0.35,
+      0.4,
+      0.45,
+      0.5
+    ],
+    "alpha_M": [
+      0.1,
+      0.125,
+      0.15,
+      0.175,
+      0.2,
+      0.25,
+      0.3,
+      0.35,
+      0.4,
+      0.45,
+      0.5,
+      0.55,
+      0.6
+    ],
+    "alpha_b": [
+      0.5,
+      0.75,
+      1.0,
+      1.25,
+      1.45,
+      1.5,
+      1.55
+    ],
+    "eta": [
+      0,
+      0.05,
+      0.1,
+      0.15,
+      0.2,
+      0.25,
+      0.3,
+      0.4,
+      0.5
+    ],
+    "delta": [
+      0,
+      0.1,
+      0.2,
+      0.3,
+      0.4,
+      0.5,
+      0.6
+    ]
+  },
+  "variants": [
+    "uncoupled",
+    "width_only",
+    "quant_scale_only",
+    "coupled",
+    "coverage_by_N"
+  ],
+  "folds": "six leave-one-checkpoint-out folds at 8K; the 32B fold is a retrospective matched-grid comparison; original frozen predictions unchanged",
+  "metrics": [
+    "complete_nll",
+    "compression_penalty",
+    "coverage",
+    "same_width_quantization",
+    "budget_regret"
+  ]
+}

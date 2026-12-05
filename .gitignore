@@ -7,9 +7,15 @@ data/*
 !data/frozen_fits.json
 !data/frozen32b.json
 !data/downstream.json
+!data/matched_scale_protocol.json
+!data/matched_scale_controls.json
+!data/new_documents/
+data/new_documents/corpus_transfer/
 models/
 runs/
 figures/
 results/*
 !results/summary.json
 !results/allocator_curves.json
+!results/corpus_transfer.json
+!results/new_document_forecasts.json
