@@ -1,0 +1,25 @@
+{
+  "batch_size": 1,
+  "context_tokens": 8192,
+  "cuda": "13.0",
+  "device": "NVIDIA RTX 6000D",
+  "documents_sha256": "085c79a1a310183a4c5c815112b8e619c144828d797d5f25e44bc8ef2f4b7d80",
+  "driver_sha256": "f02bfb506a33c1a860a67dc64d39b6b80a43ed7877743b7a96fff4303291c633",
+  "expected_model_id": "Qwen/Qwen2.5-14B-Instruct",
+  "free_memory_before_load_bytes": 88682790912,
+  "frozen_predictions_sha256": null,
+  "model_snapshot_name": "Qwen2.5-14B-Instruct",
+  "n_params": 14770033664,
+  "native_gate": {
+    "nll_absolute_difference_max": 0.015,
+    "top1_agreement_min": 0.95
+  },
+  "padding": false,
+  "role": "14b",
+  "started_utc": "2026-12-05T22:36:46.811942+00:00",
+  "target_tokens": 255,
+  "torch": "2.12.1+cu130",
+  "total_memory_bytes": 89173721088,
+  "transformers": "5.25.0",
+  "weight_dtype": "bfloat16"
+}

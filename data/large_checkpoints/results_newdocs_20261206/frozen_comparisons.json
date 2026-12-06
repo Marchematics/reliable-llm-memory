@@ -1,0 +1,516 @@
+{
+  "baseline_information": {
+    "matched": "Additional 14B measurements on the new shared source documents; no new 32B outcomes.",
+    "prior": "Published smaller-model cohort and original frozen laws."
+  },
+  "context_tokens": 8192,
+  "created_utc": "2026-12-05T22:41:11.661381+00:00",
+  "documents_sha256": "085c79a1a310183a4c5c815112b8e619c144828d797d5f25e44bc8ef2f4b7d80",
+  "points": [
+    {
+      "bits": 16,
+      "copy14b_matched": 2.044679492712021,
+      "copy14b_prior": 2.0594357947508493,
+      "hybrid14b_matched": 2.1195746592112954,
+      "hybrid14b_prior": 1.931071841220061,
+      "slots": 64,
+      "uncoupled": 1.9528,
+      "width_aware": 1.9192
+    },
+    {
+      "bits": 8,
+      "copy14b_matched": 2.0445601365395953,
+      "copy14b_prior": 2.0589456111192703,
+      "hybrid14b_matched": 2.11945530303887,
+      "hybrid14b_prior": 1.930581657588482,
+      "slots": 64,
+      "uncoupled": 1.9528,
+      "width_aware": 1.9192
+    },
+    {
+      "bits": 4,
+      "copy14b_matched": 2.046164389167513,
+      "copy14b_prior": 2.061105579137802,
+      "hybrid14b_matched": 2.121059555666787,
+      "hybrid14b_prior": 1.9327416256070138,
+      "slots": 64,
+      "uncoupled": 1.9555,
+      "width_aware": 1.9201
+    },
+    {
+      "bits": 3,
+      "copy14b_matched": 2.051604213459151,
+      "copy14b_prior": 2.0799131194750466,
+      "hybrid14b_matched": 2.1264993799584255,
+      "hybrid14b_prior": 1.9515491659442583,
+      "slots": 64,
+      "uncoupled": 1.9724,
+      "width_aware": 1.9259
+    },
+    {
+      "bits": 2,
+      "copy14b_matched": 2.1159916583980833,
+      "copy14b_prior": 2.1629759867986045,
+      "hybrid14b_matched": 2.1908868248973574,
+      "hybrid14b_prior": 2.034612033267816,
+      "slots": 64,
+      "uncoupled": 2.0991,
+      "width_aware": 1.9691
+    },
+    {
+      "bits": 16,
+      "copy14b_matched": 1.9599017884050096,
+      "copy14b_prior": 1.9991003274917603,
+      "hybrid14b_matched": 2.0347969549042837,
+      "hybrid14b_prior": 1.870736373960972,
+      "slots": 128,
+      "uncoupled": 1.885,
+      "width_aware": 1.8702
+    },
+    {
+      "bits": 8,
+      "copy14b_matched": 1.960019309605871,
+      "copy14b_prior": 1.9990589767694473,
+      "hybrid14b_matched": 2.034914476105145,
+      "hybrid14b_prior": 1.870695023238659,
+      "slots": 128,
+      "uncoupled": 1.885,
+      "width_aware": 1.8702
+    },
+    {
+      "bits": 4,
+      "copy14b_matched": 1.9614831847803933,
+      "copy14b_prior": 2.0006284515062966,
+      "hybrid14b_matched": 2.0363783512796676,
+      "hybrid14b_prior": 1.8722644979755083,
+      "slots": 128,
+      "uncoupled": 1.8877,
+      "width_aware": 1.8711
+    },
+    {
+      "bits": 3,
+      "copy14b_matched": 1.9656087841306413,
+      "copy14b_prior": 2.011314868927002,
+      "hybrid14b_matched": 2.0405039506299154,
+      "hybrid14b_prior": 1.8829509153962136,
+      "slots": 128,
+      "uncoupled": 1.9046,
+      "width_aware": 1.8768
+    },
+    {
+      "bits": 2,
+      "copy14b_matched": 2.025626242160797,
+      "copy14b_prior": 2.0958298494418464,
+      "hybrid14b_matched": 2.1005214086600716,
+      "hybrid14b_prior": 1.967465895911058,
+      "slots": 128,
+      "uncoupled": 2.0313,
+      "width_aware": 1.9201
+    },
+    {
+      "bits": 16,
+      "copy14b_matched": 1.8705939097063882,
+      "copy14b_prior": 1.941968560218811,
+      "hybrid14b_matched": 1.9454890762056627,
+      "hybrid14b_prior": 1.8136046066880227,
+      "slots": 256,
+      "uncoupled": 1.825,
+      "width_aware": 1.826
+    },
+    {
+      "bits": 8,
+      "copy14b_matched": 1.8701238823788506,
+      "copy14b_prior": 1.9424811154603958,
+      "hybrid14b_matched": 1.9450190488781252,
+      "hybrid14b_prior": 1.8141171619296075,
+      "slots": 256,
+      "uncoupled": 1.825,
+      "width_aware": 1.826
+    },
+    {
+      "bits": 4,
+      "copy14b_matched": 1.8738179015261787,
+      "copy14b_prior": 1.9427216698726018,
+      "hybrid14b_matched": 1.9487130680254527,
+      "hybrid14b_prior": 1.8143577163418136,
+      "slots": 256,
+      "uncoupled": 1.8276,
+      "width_aware": 1.8269
+    },
+    {
+      "bits": 3,
+      "copy14b_matched": 1.8815132890428816,
+      "copy14b_prior": 1.9502055943012238,
+      "hybrid14b_matched": 1.956408455542156,
+      "hybrid14b_prior": 1.8218416407704354,
+      "slots": 256,
+      "uncoupled": 1.8446,
+      "width_aware": 1.8327
+    },
+    {
+      "bits": 2,
+      "copy14b_matched": 1.9455189896481377,
+      "copy14b_prior": 2.0313491970300674,
+      "hybrid14b_matched": 2.020414156147412,
+      "hybrid14b_prior": 1.9029852434992791,
+      "slots": 256,
+      "uncoupled": 1.9712,
+      "width_aware": 1.8759
+    },
+    {
+      "bits": 16,
+      "copy14b_matched": 1.8246982651097434,
+      "copy14b_prior": 1.9078635672728221,
+      "hybrid14b_matched": 1.8995934316090175,
+      "hybrid14b_prior": 1.7794996137420336,
+      "slots": 384,
+      "uncoupled": 1.7931,
+      "width_aware": 1.8022
+    },
+    {
+      "bits": 8,
+      "copy14b_matched": 1.824222439101764,
+      "copy14b_prior": 1.9077554643154144,
+      "hybrid14b_matched": 1.8991176056010384,
+      "hybrid14b_prior": 1.779391510784626,
+      "slots": 384,
+      "uncoupled": 1.7931,
+      "width_aware": 1.8022
+    },
+    {
+      "bits": 4,
+      "copy14b_matched": 1.825763687491417,
+      "copy14b_prior": 1.9097923686107,
+      "hybrid14b_matched": 1.9006588539906912,
+      "hybrid14b_prior": 1.7814284150799118,
+      "slots": 384,
+      "uncoupled": 1.7957,
+      "width_aware": 1.8031
+    },
+    {
+      "bits": 3,
+      "copy14b_matched": 1.8369375893047877,
+      "copy14b_prior": 1.9199339250723522,
+      "hybrid14b_matched": 1.9118327558040618,
+      "hybrid14b_prior": 1.7915699715415636,
+      "slots": 384,
+      "uncoupled": 1.8127,
+      "width_aware": 1.8089
+    },
+    {
+      "bits": 2,
+      "copy14b_matched": 1.890054613351822,
+      "copy14b_prior": 2.0044999718666077,
+      "hybrid14b_matched": 1.9649497798510962,
+      "hybrid14b_prior": 1.8761360183358193,
+      "slots": 384,
+      "uncoupled": 1.9393,
+      "width_aware": 1.8521
+    },
+    {
+      "bits": 16,
+      "copy14b_matched": 1.7915567521538054,
+      "copy14b_prior": 1.8885397215684254,
+      "hybrid14b_matched": 1.8664519186530797,
+      "hybrid14b_prior": 1.7601757680376373,
+      "slots": 512,
+      "uncoupled": 1.7718,
+      "width_aware": 1.7861
+    },
+    {
+      "bits": 8,
+      "copy14b_matched": 1.7927129566669464,
+      "copy14b_prior": 1.8882583876450856,
+      "hybrid14b_matched": 1.8676081231662207,
+      "hybrid14b_prior": 1.7598944341142975,
+      "slots": 512,
+      "uncoupled": 1.7718,
+      "width_aware": 1.7861
+    },
+    {
+      "bits": 4,
+      "copy14b_matched": 1.7943259243454253,
+      "copy14b_prior": 1.8901717513799667,
+      "hybrid14b_matched": 1.8692210908446996,
+      "hybrid14b_prior": 1.7618077978491784,
+      "slots": 512,
+      "uncoupled": 1.7744,
+      "width_aware": 1.787
+    },
+    {
+      "bits": 3,
+      "copy14b_matched": 1.8027883959668023,
+      "copy14b_prior": 1.8993746389945347,
+      "hybrid14b_matched": 1.8776835624660768,
+      "hybrid14b_prior": 1.7710106854637466,
+      "slots": 512,
+      "uncoupled": 1.7914,
+      "width_aware": 1.7928
+    },
+    {
+      "bits": 2,
+      "copy14b_matched": 1.863416075706482,
+      "copy14b_prior": 1.9827878673871357,
+      "hybrid14b_matched": 1.9383112422057562,
+      "hybrid14b_prior": 1.8544239138563476,
+      "slots": 512,
+      "uncoupled": 1.918,
+      "width_aware": 1.8361
+    },
+    {
+      "bits": 16,
+      "copy14b_matched": 1.7536457819598061,
+      "copy14b_prior": 1.859086478749911,
+      "hybrid14b_matched": 1.8285409484590807,
+      "hybrid14b_prior": 1.7307225252191225,
+      "slots": 768,
+      "uncoupled": 1.7435,
+      "width_aware": 1.7647
+    },
+    {
+      "bits": 8,
+      "copy14b_matched": 1.7543924088988985,
+      "copy14b_prior": 1.8585135092337925,
+      "hybrid14b_matched": 1.8292875753981728,
+      "hybrid14b_prior": 1.7301495557030044,
+      "slots": 768,
+      "uncoupled": 1.7435,
+      "width_aware": 1.7647
+    },
+    {
+      "bits": 4,
+      "copy14b_matched": 1.7562940929617201,
+      "copy14b_prior": 1.861390545964241,
+      "hybrid14b_matched": 1.8311892594609944,
+      "hybrid14b_prior": 1.7330265924334527,
+      "slots": 768,
+      "uncoupled": 1.7462,
+      "width_aware": 1.7656
+    },
+    {
+      "bits": 3,
+      "copy14b_matched": 1.7640330429588045,
+      "copy14b_prior": 1.8706194361050923,
+      "hybrid14b_matched": 1.8389282094580788,
+      "hybrid14b_prior": 1.7422554825743042,
+      "slots": 768,
+      "uncoupled": 1.7631,
+      "width_aware": 1.7714
+    },
+    {
+      "bits": 2,
+      "copy14b_matched": 1.8206004351377487,
+      "copy14b_prior": 1.9504279394944508,
+      "hybrid14b_matched": 1.895495601637023,
+      "hybrid14b_prior": 1.8220639859636627,
+      "slots": 768,
+      "uncoupled": 1.8898,
+      "width_aware": 1.8146
+    },
+    {
+      "bits": 16,
+      "copy14b_matched": 1.7263184956141882,
+      "copy14b_prior": 1.8437692373991013,
+      "hybrid14b_matched": 1.8012136621134627,
+      "hybrid14b_prior": 1.715405283868313,
+      "slots": 1024,
+      "uncoupled": 1.7247,
+      "width_aware": 1.7502
+    },
+    {
+      "bits": 8,
+      "copy14b_matched": 1.7270773436341966,
+      "copy14b_prior": 1.844791869322459,
+      "hybrid14b_matched": 1.801972510133471,
+      "hybrid14b_prior": 1.7164279157916704,
+      "slots": 1024,
+      "uncoupled": 1.7247,
+      "width_aware": 1.7502
+    },
+    {
+      "bits": 4,
+      "copy14b_matched": 1.729343599506787,
+      "copy14b_prior": 1.8465543985366821,
+      "hybrid14b_matched": 1.8042387660060613,
+      "hybrid14b_prior": 1.7181904450058938,
+      "slots": 1024,
+      "uncoupled": 1.7273,
+      "width_aware": 1.7511
+    },
+    {
+      "bits": 3,
+      "copy14b_matched": 1.7326292800051826,
+      "copy14b_prior": 1.8558338632186253,
+      "hybrid14b_matched": 1.8075244465044566,
+      "hybrid14b_prior": 1.7274699096878372,
+      "slots": 1024,
+      "uncoupled": 1.7443,
+      "width_aware": 1.7569
+    },
+    {
+      "bits": 2,
+      "copy14b_matched": 1.790151100073542,
+      "copy14b_prior": 1.9250746021668117,
+      "hybrid14b_matched": 1.865046266572816,
+      "hybrid14b_prior": 1.7967106486360231,
+      "slots": 1024,
+      "uncoupled": 1.8709,
+      "width_aware": 1.8002
+    },
+    {
+      "bits": 16,
+      "copy14b_matched": 1.6581657486302512,
+      "copy14b_prior": 1.8191039860248566,
+      "hybrid14b_matched": 1.7330609151295253,
+      "hybrid14b_prior": 1.6907400324940682,
+      "slots": 2048,
+      "uncoupled": 1.683,
+      "width_aware": 1.7179
+    },
+    {
+      "bits": 8,
+      "copy14b_matched": 1.658043412225587,
+      "copy14b_prior": 1.8193412969509761,
+      "hybrid14b_matched": 1.732938578724861,
+      "hybrid14b_prior": 1.6909773434201876,
+      "slots": 2048,
+      "uncoupled": 1.683,
+      "width_aware": 1.7179
+    },
+    {
+      "bits": 4,
+      "copy14b_matched": 1.6605214178562164,
+      "copy14b_prior": 1.821867326895396,
+      "hybrid14b_matched": 1.7354165843554907,
+      "hybrid14b_prior": 1.6935033733646074,
+      "slots": 2048,
+      "uncoupled": 1.6856,
+      "width_aware": 1.7188
+    },
+    {
+      "bits": 3,
+      "copy14b_matched": 1.6664224926914488,
+      "copy14b_prior": 1.8284217019875844,
+      "hybrid14b_matched": 1.7413176591907231,
+      "hybrid14b_prior": 1.7000577484567962,
+      "slots": 2048,
+      "uncoupled": 1.7025,
+      "width_aware": 1.7246
+    },
+    {
+      "bits": 2,
+      "copy14b_matched": 1.7146891951560974,
+      "copy14b_prior": 1.8908845682938893,
+      "hybrid14b_matched": 1.7895843616553717,
+      "hybrid14b_prior": 1.7625206147631012,
+      "slots": 2048,
+      "uncoupled": 1.8292,
+      "width_aware": 1.7678
+    },
+    {
+      "bits": 16,
+      "copy14b_matched": 1.6071601467473167,
+      "copy14b_prior": 1.8007801150282223,
+      "hybrid14b_matched": 1.6820553132465907,
+      "hybrid14b_prior": 1.6724161614974342,
+      "slots": 4096,
+      "uncoupled": 1.646,
+      "width_aware": 1.6887
+    },
+    {
+      "bits": 8,
+      "copy14b_matched": 1.607231046472277,
+      "copy14b_prior": 1.8013279860218365,
+      "hybrid14b_matched": 1.682126212971551,
+      "hybrid14b_prior": 1.6729640324910484,
+      "slots": 4096,
+      "uncoupled": 1.646,
+      "width_aware": 1.6887
+    },
+    {
+      "bits": 4,
+      "copy14b_matched": 1.609454225216593,
+      "copy14b_prior": 1.8017141073942184,
+      "hybrid14b_matched": 1.6843493917158672,
+      "hybrid14b_prior": 1.6733501538634301,
+      "slots": 4096,
+      "uncoupled": 1.6486,
+      "width_aware": 1.6896
+    },
+    {
+      "bits": 3,
+      "copy14b_matched": 1.6150210074016027,
+      "copy14b_prior": 1.81023887048165,
+      "hybrid14b_matched": 1.6899161739008772,
+      "hybrid14b_prior": 1.6818749169508616,
+      "slots": 4096,
+      "uncoupled": 1.6656,
+      "width_aware": 1.6954
+    },
+    {
+      "bits": 2,
+      "copy14b_matched": 1.6681532795940126,
+      "copy14b_prior": 1.8725166469812393,
+      "hybrid14b_matched": 1.743048446093287,
+      "hybrid14b_prior": 1.744152693450451,
+      "slots": 4096,
+      "uncoupled": 1.7922,
+      "width_aware": 1.7387
+    },
+    {
+      "bits": 16,
+      "copy14b_matched": 1.5876048335007258,
+      "copy14b_prior": 1.7908639535307884,
+      "hybrid14b_matched": 1.6624999999999999,
+      "hybrid14b_prior": 1.6625,
+      "slots": 8192,
+      "uncoupled": 1.6132,
+      "width_aware": 1.6625
+    },
+    {
+      "bits": 8,
+      "copy14b_matched": 1.587096324988774,
+      "copy14b_prior": 1.7916634529829025,
+      "hybrid14b_matched": 1.6619914914880483,
+      "hybrid14b_prior": 1.6632994994521142,
+      "slots": 8192,
+      "uncoupled": 1.6132,
+      "width_aware": 1.6625
+    },
+    {
+      "bits": 4,
+      "copy14b_matched": 1.5885225172553743,
+      "copy14b_prior": 1.7910687327384949,
+      "hybrid14b_matched": 1.6634176837546486,
+      "hybrid14b_prior": 1.6627047792077065,
+      "slots": 8192,
+      "uncoupled": 1.6159,
+      "width_aware": 1.6634
+    },
+    {
+      "bits": 3,
+      "copy14b_matched": 1.5917687181915556,
+      "copy14b_prior": 1.7989522591233253,
+      "hybrid14b_matched": 1.66666388469083,
+      "hybrid14b_prior": 1.670588305592537,
+      "slots": 8192,
+      "uncoupled": 1.6328,
+      "width_aware": 1.6691
+    },
+    {
+      "bits": 2,
+      "copy14b_matched": 1.639046134693282,
+      "copy14b_prior": 1.8604359179735184,
+      "hybrid14b_matched": 1.7139413011925566,
+      "hybrid14b_prior": 1.73207196444273,
+      "slots": 8192,
+      "uncoupled": 1.7595,
+      "width_aware": 1.7124
+    }
+  ],
+  "refitting": false,
+  "smaller_summary_sha256": "d5ed097b61dd1e7e7e78eb4686f47792e98a75624e8345afe634f09c2b06c4d9",
+  "target_model": "Qwen/Qwen2.5-32B-Instruct",
+  "target_outcomes_used": false,
+  "target_tokens": 255
+}

@@ -90,3 +90,14 @@ python analysis/frozen_source_control.py --root data/new_documents --out runs/fr
 ```
 
 The saved comparison is `results/frozen_source_control.json`.
+
+## Paired 14B and 32B passages
+
+`data/large_checkpoints/` contains the paired scalar measurements and fixed comparison curves. The primary comparison uses 24 distinct texts absent from the original calibration sources. The report also includes all 26 distinct texts and the original 28 dataset rows. Run the source checks and paired analysis on the experiment machine:
+
+```sh
+python analysis/large_checkpoint_transfer.py --root data/large_checkpoints \
+  --data-dir "$DATA" --tokenizer "$MODEL14" --out runs/large_checkpoint_transfer.json
+```
+
+`results/large_checkpoint_transfer.json` contains component errors, paired source intervals and budget choices. `experiments/large_checkpoint_eval.py` repeats the original measured grid with `--role`, `--model`, `--data-dir`, `--documents`, `--predictions` and `--out`; add the repository and `experiments` to `PYTHONPATH`. The manifest fixes the selected rows.

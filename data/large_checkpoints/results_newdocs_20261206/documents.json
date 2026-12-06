@@ -1,0 +1,184 @@
+{
+  "ctx_len": 8192,
+  "docs_per_domain": 7,
+  "documents": [
+    {
+      "context_sha256": "ca530752853c92b80037772e316dadc2ce46a082ff69e8da44b5c605c6f7f89b",
+      "doc_idx": 7,
+      "domain": "narrativeqa",
+      "token_prefix_sha256": "04f03198cb7c9e54d2afde24a9840dd3e58b615201cf1864f54636bb40a5ae3c"
+    },
+    {
+      "context_sha256": "f63a545c58565c7685d42a22a242548bc5a40e64f5d9d8cb6522e8e0aed44eb2",
+      "doc_idx": 8,
+      "domain": "narrativeqa",
+      "token_prefix_sha256": "70ccb3b4dc803d7086b70bd8391eb893c5710f666502099ee9a17b05b0330ebc"
+    },
+    {
+      "context_sha256": "994ea4ff500e7668190487704e3296a83410b5a247e46785aa350e36f0be7ad6",
+      "doc_idx": 10,
+      "domain": "narrativeqa",
+      "token_prefix_sha256": "bdb374a035bc46d463c28405459a0319448591d29ee325a397187a96a8dcbc10"
+    },
+    {
+      "context_sha256": "f9ed167a3111aa756aaf2d24648c45688cd1dea1b8c2efc368bf3b5fc71b9cad",
+      "doc_idx": 11,
+      "domain": "narrativeqa",
+      "token_prefix_sha256": "1bd99a9a05954a8a633e49bab38f089a393410913e83ea78a5b8908ef9a59aff"
+    },
+    {
+      "context_sha256": "b4cec348685b1cf49d1e8fbf483f10ef19a4a4f3ec80a17d877080558c25ec21",
+      "doc_idx": 12,
+      "domain": "narrativeqa",
+      "token_prefix_sha256": "bed8a08c5432e003fc2ec5126746d2eb5a7889f304c0748557dccb3ec19b35ba"
+    },
+    {
+      "context_sha256": "083186ea580e18b77f6d8d8fb7ebf2a41b0fb9db280a6baf41e3c66d400c11b3",
+      "doc_idx": 13,
+      "domain": "narrativeqa",
+      "token_prefix_sha256": "94b60552f7265e2da72e60da14ab26d315b3d647b1173bba9d25ab4c2910e7ee"
+    },
+    {
+      "context_sha256": "083186ea580e18b77f6d8d8fb7ebf2a41b0fb9db280a6baf41e3c66d400c11b3",
+      "doc_idx": 14,
+      "domain": "narrativeqa",
+      "token_prefix_sha256": "94b60552f7265e2da72e60da14ab26d315b3d647b1173bba9d25ab4c2910e7ee"
+    },
+    {
+      "context_sha256": "f516b8cbc736654df312971860e962e4a1eba1e1e66eae2799f0306f5795d99d",
+      "doc_idx": 9,
+      "domain": "gov_report",
+      "token_prefix_sha256": "8aa7a1863d04f7425530f574e5302c6d47d6453fc5469732f764e85bee4716cf"
+    },
+    {
+      "context_sha256": "e6b4d16fa9d65f5493150e618ab1fd75103a3a2e70206d637a45e0c68e93953c",
+      "doc_idx": 10,
+      "domain": "gov_report",
+      "token_prefix_sha256": "9d4c773fced5aeaefd977db4053a4da6ae7ae9cfed31690d03f865cd6ce216e0"
+    },
+    {
+      "context_sha256": "5f5ee4ced69a80eccf9fb1dd8b8f575c28a1c668409f9891ca3fb96983efc2d6",
+      "doc_idx": 11,
+      "domain": "gov_report",
+      "token_prefix_sha256": "09c67f4a6902596b2ca2a55eac6e22beaa647b23015f83d46858b424890cf0a6"
+    },
+    {
+      "context_sha256": "ec39a31e38257afbb124a209a635e09f4d67734ecf64a72d59fad231bc45b354",
+      "doc_idx": 12,
+      "domain": "gov_report",
+      "token_prefix_sha256": "595c17f2485be5d17fc1d4d92d063fd9805aa8026914513a3acd0d00a59da27a"
+    },
+    {
+      "context_sha256": "4f421885198efec600cf2ba425aea78beb476ff86871dc6b024cbffe582dcadc",
+      "doc_idx": 13,
+      "domain": "gov_report",
+      "token_prefix_sha256": "4ed51820b1d137b7af4f708c486994b85b27d5509ef63339d2def462da367443"
+    },
+    {
+      "context_sha256": "cfc9279de7ccaee74c7a306a299d123211116553cd5897044b609987b33cef47",
+      "doc_idx": 14,
+      "domain": "gov_report",
+      "token_prefix_sha256": "8b67c7bab2abcb1e7ff8a4e8837f244e7faa2ce4985913c29959b45b79c9d0df"
+    },
+    {
+      "context_sha256": "4a910815cfc24adcc61fd7b85f799f9fca7c06f8ebb438ccd46e33410751a251",
+      "doc_idx": 17,
+      "domain": "gov_report",
+      "token_prefix_sha256": "63102189bfeae366780822cf89191877b6a7cbc8328e7af7e2cab1a91638f66e"
+    },
+    {
+      "context_sha256": "d3ac91b457a20b96c61409bb192d21f4c5346bf726b0d24b3b0a4f237c3bb3b4",
+      "doc_idx": 57,
+      "domain": "qasper",
+      "token_prefix_sha256": "a98f5d0c08c1f3d657f1d1f99322a997894adada6f5202f298e7d27bed185b81"
+    },
+    {
+      "context_sha256": "37b469fecf371cfcee61d7a24fdaca46dbcc80859fdfc55d8d85cada008690d2",
+      "doc_idx": 67,
+      "domain": "qasper",
+      "token_prefix_sha256": "ed52d1b162bf85d79629de5eefe5ff5bf5faf17416b173a669e0d0261faffc09"
+    },
+    {
+      "context_sha256": "c87fcae9f22ef7a1cd5b4acf598f1cbe0b8887fcd8e6aeb63c31c06845601ee6",
+      "doc_idx": 73,
+      "domain": "qasper",
+      "token_prefix_sha256": "879083a7638440e2157eeef478d00edae3b85b455b8174876438fed15181ccb5"
+    },
+    {
+      "context_sha256": "7fd854666c9cb5da39607f85cd14bc2858476b05f03f93737d5e1c32978d6f09",
+      "doc_idx": 113,
+      "domain": "qasper",
+      "token_prefix_sha256": "eef83d11a210f918de143c1849c8e02beffae0e1806f9bc7d7f32c5fc78e27d5"
+    },
+    {
+      "context_sha256": "21371768afd52107ed81a3fb1dc52ea59e9afae72dc23082f88ccf54c350386d",
+      "doc_idx": 118,
+      "domain": "qasper",
+      "token_prefix_sha256": "40e4a2b47dfec67e5d1500e73c1644bed38530548c2d8e01b5c791ac538647bc"
+    },
+    {
+      "context_sha256": "e725dd0f96582326cbbe78dae55375aad78ea6ee46c465a1fedd328bc14b3423",
+      "doc_idx": 178,
+      "domain": "qasper",
+      "token_prefix_sha256": "8c8f7b6185b37c49c2b47add31d90c889afaf055706632a728f8bd88489cadef"
+    },
+    {
+      "context_sha256": "c87fcae9f22ef7a1cd5b4acf598f1cbe0b8887fcd8e6aeb63c31c06845601ee6",
+      "doc_idx": 196,
+      "domain": "qasper",
+      "token_prefix_sha256": "879083a7638440e2157eeef478d00edae3b85b455b8174876438fed15181ccb5"
+    },
+    {
+      "context_sha256": "ad6cb36e7de595bf0162f3d87748d1873e58e3064508af573754f2b59fc9fdc5",
+      "doc_idx": 6,
+      "domain": "hotpotqa",
+      "token_prefix_sha256": "3a58abcf1d512e4f6d62995918e2a868459cf21a6ce7197d2c86fe4d577a4657"
+    },
+    {
+      "context_sha256": "2081d8d844c408521d89d111a929e1faeaf9c1c57c74e27d5b7ecadc0633e6be",
+      "doc_idx": 8,
+      "domain": "hotpotqa",
+      "token_prefix_sha256": "151c7c39648d543c886fb2c2fb07c9754d020b58f7b30cc5381419561365099d"
+    },
+    {
+      "context_sha256": "6cab4e766c26a23a1c03b292678b362784150cc3ed97750a38e6c71f6e30f4ca",
+      "doc_idx": 9,
+      "domain": "hotpotqa",
+      "token_prefix_sha256": "0db8661ce4ae659cad0b1be9daee7fe5326f5793a35b7a95d05cceb9ea6142f8"
+    },
+    {
+      "context_sha256": "39aecd2c50fb2fa81886a2299505ef507dcac11d903e841d0fac78c618fddc49",
+      "doc_idx": 10,
+      "domain": "hotpotqa",
+      "token_prefix_sha256": "28f862657f454897ee263f262b5e9e991a633e7879056436fd02142d1aac2ae3"
+    },
+    {
+      "context_sha256": "d2f1cf671fe34bd6f848636b85aaad3ff8945f144725a444d4be10fac740eba3",
+      "doc_idx": 11,
+      "domain": "hotpotqa",
+      "token_prefix_sha256": "592d2ee60316b7af304729699a0ce7ba3713694b4462e2b6ca50a8da9be1a666"
+    },
+    {
+      "context_sha256": "7c8311a7af1242a7e21f2f31212cc74aa5cb5df3ecbc8a0ba03950cbf88d8560",
+      "doc_idx": 12,
+      "domain": "hotpotqa",
+      "token_prefix_sha256": "0527619c3c75746ba5e9460f555a899eb22b03b8779163911f133bc526fd5510"
+    },
+    {
+      "context_sha256": "ef58d41d47727571aeb50b935d95bb58cd5c485c4143b470ff713d05ee73fbac",
+      "doc_idx": 13,
+      "domain": "hotpotqa",
+      "token_prefix_sha256": "e2fc9d0d6cb937c496394a7f9a17268e944cf0d56236eb397019915c235fcc0c"
+    }
+  ],
+  "eval_len": 256,
+  "padding": false,
+  "selector": "first seven common length-qualified rows per domain after excluding the original 24 identities",
+  "source_file_sha256": {
+    "gov_report": "d28112beb3a9b41d80aa390837fa1a31c9e3da84a5262009c97585cc49f597c4",
+    "hotpotqa": "a0005ab2a1bc2ac3a70352dccbf96cccc4e0aac6bb677f6a55180fa51b92ef6f",
+    "narrativeqa": "0fb8d08ba5cdad4b74244224b0dc2e8b41ee6b850d954a13eb2d282621ce2f71",
+    "qasper": "29aa07d2a63f36f4fb8e8cd200a3428ee3126d750bde6af1c8f9bc41c2366854"
+  },
+  "target_tokens": 255
+}

@@ -21,3 +21,6 @@ results/*
 !results/corpus_transfer.json
 !results/new_document_forecasts.json
 !results/frozen_source_control.json
+
+!data/large_checkpoints/
+!results/large_checkpoint_transfer.json

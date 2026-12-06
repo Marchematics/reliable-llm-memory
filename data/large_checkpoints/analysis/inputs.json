@@ -1,0 +1,77 @@
+[
+  {
+    "path": "results_newdocs_20261206/documents.json",
+    "bytes": 7630,
+    "sha256": "085c79a1a310183a4c5c815112b8e619c144828d797d5f25e44bc8ef2f4b7d80"
+  },
+  {
+    "path": "results_newdocs_20261206/frozen_comparisons.json",
+    "bytes": 14817,
+    "sha256": "dadf2f4b2dd064e41e68a1f269b60cb8b0635479cd0a655a6832c9eef19b1aca"
+  },
+  {
+    "path": "results_newdocs_20261206/14b/rows.jsonl",
+    "bytes": 367464,
+    "sha256": "f2a25698fcff0954f0dd8b0d087ff17880b0714bbb46de42af7a6ac4e3911b26"
+  },
+  {
+    "path": "results_newdocs_20261206/14b/summary.json",
+    "bytes": 19240,
+    "sha256": "d5ed097b61dd1e7e7e78eb4686f47792e98a75624e8345afe634f09c2b06c4d9"
+  },
+  {
+    "path": "results_newdocs_20261206/14b/run_metadata.json",
+    "bytes": 821,
+    "sha256": "ce1427383b155195375b088ff0516054856477041d71d0a3e71a7fbccf4ff307"
+  },
+  {
+    "path": "results_newdocs_20261206/14b/native_full_checks.jsonl",
+    "bytes": 8529,
+    "sha256": "f5bd011c0340040fc1a96bec4496f6d91e4145327cc85c3a16834eeb02fd4cda"
+  },
+  {
+    "path": "results_newdocs_20261206/14b/exit_status",
+    "bytes": 2,
+    "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+  },
+  {
+    "path": "results_newdocs_20261206/32b/rows.jsonl",
+    "bytes": 367620,
+    "sha256": "3cdda8af57ee5c4619fe53720c4c886facfa20233f4e9d07fda9e0f8445fe986"
+  },
+  {
+    "path": "results_newdocs_20261206/32b/summary.json",
+    "bytes": 19232,
+    "sha256": "e87ff3f1303d03e3d15f96319c12a1af57e9aa3633d3bb1a86980f3574f4cc32"
+  },
+  {
+    "path": "results_newdocs_20261206/32b/run_metadata.json",
+    "bytes": 883,
+    "sha256": "e015ae3bc9fd971fbb12e9911219c1d4b877b4c38c772f2cc261df74642d9c34"
+  },
+  {
+    "path": "results_newdocs_20261206/32b/native_full_checks.jsonl",
+    "bytes": 8488,
+    "sha256": "a020eccdc1a5ae33aa099d987f11744abdc65cf47d7404b514432e2d203179b8"
+  },
+  {
+    "path": "results_newdocs_20261206/32b/exit_status",
+    "bytes": 2,
+    "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+  },
+  {
+    "path": "frozen/excluded_documents.json",
+    "bytes": 1488,
+    "sha256": "9137cb98bbb3bfb19e1f6d1a43895580dbbb064e3f617a60a8c4ebf377031aff"
+  },
+  {
+    "path": "frozen/original_predictions32b.json",
+    "bytes": 5327,
+    "sha256": "3a623f6a06d3f43a766f8ba451b4eb23db11e9c768ee25ec0150aabf0ac10a34"
+  },
+  {
+    "path": "frozen/prior14b_curve.json",
+    "bytes": 4446,
+    "sha256": "15d163fbfe67d546738ae3f0537f344282f8fe3d33611011ee542028d7e3ff4a"
+  }
+]
