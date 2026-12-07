@@ -101,3 +101,15 @@ python analysis/large_checkpoint_transfer.py --root data/large_checkpoints \
 ```
 
 `results/large_checkpoint_transfer.json` contains component errors, paired source intervals and budget choices. `experiments/large_checkpoint_eval.py` repeats the original measured grid with `--role`, `--model`, `--data-dir`, `--documents`, `--predictions` and `--out`; add the repository and `experiments` to `PYTHONPATH`. The manifest fixes the selected rows.
+
+## Combining context and precision forecasts
+
+`analysis/component_transfer.py` combines measured 14B BF16 context costs with the frozen 32B precision increments. `results/component_transfer.json` retains the retrospective comparisons, all three source populations and paired text intervals. Run on the analysis machine:
+
+```sh
+python analysis/component_transfer.py --root data/large_checkpoints \
+  --reference-analysis analysis/large_checkpoint_transfer.py \
+  --reference-report results/large_checkpoint_transfer.json \
+  --out runs/component_transfer.json
+PYTHONPATH=analysis python -m unittest discover -s tests -p 'test_component_transfer.py'
+```

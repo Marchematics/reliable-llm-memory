@@ -24,3 +24,4 @@ results/*
 
 !data/large_checkpoints/
 !results/large_checkpoint_transfer.json
+!results/component_transfer.json
